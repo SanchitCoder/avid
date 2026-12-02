@@ -34,10 +34,8 @@ A missing value never produces a fake one. The feature hides or shows a fallback
 | Variable | Used for | When empty |
 |---|---|---|
 | `SITE_URL` | Canonicals, sitemap, hreflang, Open Graph | Vercel's production URL, else `localhost:3000` |
-| `LEAD_WEBHOOK_URL` | Receives contact, call-to-action band and pop-up leads | Those forms say the message was **not sent**; the pop-up offers the consultation form |
+| `LEAD_WEBHOOK_URL` | The one webhook that receives **every** form | Forms say the message was **not sent**; the pop-up offers the consultation form |
 | `LEAD_WEBHOOK_TOKEN` | Sent as `Authorization: Bearer …` | No header |
-| `CONSULTATION_WEBHOOK_URL` | Receives the "Book a consultation" franchise form | Falls back to `LEAD_WEBHOOK_URL` |
-| `CONSULTATION_WEBHOOK_TOKEN` | Bearer token for that webhook | No header |
 | `CONTACT_EMAIL`, `CONTACT_PHONE` | Footer, contact page, form fallback, JSON-LD | "To be confirmed" |
 | `WHATSAPP_NUMBER` | Floating button and contact link (include country code) | No button |
 | `OFFICE_STREET_ADDRESS`, `OFFICE_HOURS` | Contact page, JSON-LD | "Kathmandu, Nepal" and "To be confirmed" |
@@ -53,7 +51,9 @@ All of them are read in one place: [src/config/site.ts](src/config/site.ts).
 
 ## Leads, CRM and automation
 
-The three general forms (contact page, amber call-to-action band, pop-up) post to a server action that validates with zod, drops honeypot hits, rate-limits (5 per 10 minutes per IP) and forwards JSON to `LEAD_WEBHOOK_URL`:
+All forms send to **one webhook**, `LEAD_WEBHOOK_URL`. Use `source` to tell them apart: `consultation`, `contact`, `cta-band` or `popup`. It is set in `.env.local`, which is not committed: **add the same variable in Vercel, then deploy.** Running the site locally with that file present sends real submissions to the webhook.
+
+The three general forms (contact page, amber call-to-action band, pop-up) post to a server action that validates with zod, drops honeypot hits, rate-limits (5 per 10 minutes per IP) and forwards this JSON:
 
 ```json
 {
@@ -77,7 +77,7 @@ The rate limiter is held in memory, so each serverless instance counts separatel
 
 ## Book a consultation (franchise form)
 
-Every "Book a consultation" button opens one form with two routes, **Buy a franchise** and **Develop your own franchise**. It posts to `CONSULTATION_WEBHOOK_URL`. The address is set in `.env.local`, which is not committed: **add the same variable in Vercel before going live.**
+Every "Book a consultation" button opens one form with two routes, **Buy a franchise** and **Develop your own franchise**. It posts to the same webhook with this JSON:
 
 ```json
 {
@@ -138,10 +138,9 @@ Contact and integrations
 - [ ] Office hours
 - [ ] WhatsApp number
 - [ ] Booking link (Cal.com or Calendly), optional
-- [ ] `CONSULTATION_WEBHOOK_URL` added in Vercel, and one test submission checked in n8n
 - [ ] Approval of the franchise form options and wording
 - [ ] Google Maps embed URL
-- [ ] Lead webhook (n8n / Zapier / Make) and which CRM it feeds
+- [ ] `LEAD_WEBHOOK_URL` added in Vercel, one test submission checked in n8n, and which CRM the workflow feeds
 - [ ] Live chat provider and ID
 - [ ] GA4 and Hotjar IDs
 - [ ] Social profile URLs and, if wanted, a feed embed

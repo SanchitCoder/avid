@@ -1,5 +1,5 @@
 "use server";
-import { consultationWebhook } from "@/config/site";
+import { leadWebhook } from "@/config/site";
 import { consultationChoices, franchiseTypes, isFranchiseType, type ChoiceField } from "@/content/consultation";
 import { services } from "@/content/services";
 import { consultationSchemas, type ConsultationField } from "@/lib/consultation-schema";
@@ -31,7 +31,7 @@ export async function submitConsultation(_: ConsultationState, form: FormData): 
 
   if (!allow(`consultation:${await visitorIp()}`)) return { status: "rate" };
 
-  const hook = consultationWebhook();
+  const hook = leadWebhook();
   // Never claim success when there is nowhere to send the request.
   if (!hook.url) return { status: "unconfigured" };
 

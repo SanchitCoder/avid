@@ -62,17 +62,14 @@ export const siteConfig = {
   },
 };
 
-/** Webhook secrets are read at request time and never leave the server. */
+/**
+ * The one webhook that receives every form. Read on the server only; the address
+ * never reaches the browser.
+ */
 export const leadWebhook = () => ({
   url: process.env.LEAD_WEBHOOK_URL?.trim() || undefined,
   token: process.env.LEAD_WEBHOOK_TOKEN?.trim() || undefined,
 });
-
-/** The franchise consultation form. Falls back to the general lead webhook. */
-export const consultationWebhook = () => {
-  const url = process.env.CONSULTATION_WEBHOOK_URL?.trim();
-  return url ? { url, token: process.env.CONSULTATION_WEBHOOK_TOKEN?.trim() || undefined } : leadWebhook();
-};
 
 export const publicContact = () => ({
   email: optional(siteConfig.contact.email),
