@@ -28,7 +28,7 @@ export async function Footer({ locale }: { locale: Locale }) {
   ];
   return (
     <footer className="on-light border-t-4 border-amber bg-white">
-      <div className="wrap pt-16 pb-28 md:pb-12">
+      <div className="wrap pt-16 pb-28">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-3">
             <Logo className="h-40 w-auto" />
