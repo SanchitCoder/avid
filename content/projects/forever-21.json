@@ -1,0 +1,19 @@
+{
+  "key": "Forever 21",
+  "order": 460,
+  "name": "Forever 21",
+  "category": "retail",
+  "group": "fashion",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

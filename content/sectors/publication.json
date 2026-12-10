@@ -1,0 +1,109 @@
+{
+  "key": "Publication",
+  "order": 40,
+  "name": {
+    "en": "Publication",
+    "ne": "प्रकाशन"
+  },
+  "headline": {
+    "en": "Know the reader and the numbers before the print run.",
+    "ne": "छपाइअघि पाठक र अंक बुझ्नुहोस्।"
+  },
+  "intro": {
+    "en": "Advisory for publishing businesses: from the demand study and price point for a new title or venture to operating budgets and repositioning an established one.",
+    "ne": "प्रकाशन व्यवसायका लागि परामर्श: नयाँ प्रकाशन वा उद्यमको माग अध्ययन र मूल्यदेखि सञ्चालन बजेट र स्थापित प्रकाशनको पुनर्स्थापनसम्म।"
+  },
+  "image": "/uploads/sectors/publication/image.jpg",
+  "imageAlt": {
+    "en": "Printed sheets running through the rollers of a printing press",
+    "ne": "छापाखानाको रोलरबाट गुज्रिरहेका छापिएका पानाहरू"
+  },
+  "highlights": [
+    {
+      "en": "Market studies",
+      "ne": "बजार अध्ययन"
+    },
+    {
+      "en": "Price-point study",
+      "ne": "मूल्य बिन्दु अध्ययन"
+    },
+    {
+      "en": "Concept development",
+      "ne": "अवधारणा विकास"
+    },
+    {
+      "en": "Repositioning strategies",
+      "ne": "पुनर्स्थापन रणनीति"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Study & Concept",
+        "ne": "अध्ययन र अवधारणा"
+      },
+      "items": [
+        {
+          "en": "Market studies",
+          "ne": "बजार अध्ययन"
+        },
+        {
+          "en": "Demand study",
+          "ne": "माग अध्ययन"
+        },
+        {
+          "en": "Financial projections",
+          "ne": "वित्तीय प्रक्षेपण"
+        },
+        {
+          "en": "Price-point study",
+          "ne": "मूल्य बिन्दु अध्ययन"
+        },
+        {
+          "en": "Opportunity assessment",
+          "ne": "अवसर मूल्याङ्कन"
+        },
+        {
+          "en": "Concept development",
+          "ne": "अवधारणा विकास"
+        },
+        {
+          "en": "ROI analysis",
+          "ne": "लगानी प्रतिफल (ROI) विश्लेषण"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Market & Operations",
+        "ne": "बजार र सञ्चालन"
+      },
+      "items": [
+        {
+          "en": "Marketing",
+          "ne": "मार्केटिङ"
+        },
+        {
+          "en": "Operational support",
+          "ne": "सञ्चालन सहयोग"
+        },
+        {
+          "en": "Budget review",
+          "ne": "बजेट समीक्षा"
+        },
+        {
+          "en": "Repositioning strategies",
+          "ne": "पुनर्स्थापन रणनीति"
+        },
+        {
+          "en": "Revenue management",
+          "ne": "आम्दानी व्यवस्थापन"
+        }
+      ]
+    }
+  ],
+  "services": [
+    "strategic-planning",
+    "management-consulting"
+  ]
+}

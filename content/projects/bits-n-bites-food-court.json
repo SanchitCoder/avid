@@ -1,0 +1,19 @@
+{
+  "key": "Bits n Bites Food Court",
+  "order": 130,
+  "name": "Bits n Bites Food Court",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "City Center, Kamalpokhari",
+    "ne": "सिटी सेन्टर, कमलपोखरी"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

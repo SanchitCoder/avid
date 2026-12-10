@@ -1,0 +1,19 @@
+{
+  "key": "Burger King",
+  "order": 450,
+  "name": "Burger King",
+  "category": "retail",
+  "group": "food",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

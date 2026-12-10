@@ -1,0 +1,206 @@
+{
+  "key": "Residential",
+  "order": 20,
+  "name": {
+    "en": "Residential",
+    "ne": "आवासीय"
+  },
+  "headline": {
+    "en": "Homes, portfolios and land, handled properly.",
+    "ne": "घर, पोर्टफोलियो र जग्गा, व्यवस्थित रूपमा।"
+  },
+  "intro": {
+    "en": "For companies moving people into Kathmandu, developers bringing units to market and landowners deciding what to do next: we cover the search, the pricing, the negotiation and the paperwork.",
+    "ne": "काठमाडौंमा कर्मचारी सार्ने कम्पनी, एकाइ बजारमा ल्याउने विकासकर्ता र अर्को कदम सोच्दै गरेका जग्गाधनीका लागि: खोजी, मूल्य निर्धारण, वार्ता र कागजात हामी सम्हाल्छौं।"
+  },
+  "image": "/uploads/sectors/residential/image.jpg",
+  "imageAlt": {
+    "en": "Facade of a modern apartment building with staggered glass balconies",
+    "ne": "सिसाका बार्दली भएको आधुनिक अपार्टमेन्ट भवनको अग्रभाग"
+  },
+  "highlights": [
+    {
+      "en": "Corporate leasing",
+      "ne": "कर्पोरेट लिजिङ"
+    },
+    {
+      "en": "Relocation services",
+      "ne": "स्थानान्तरण सेवा"
+    },
+    {
+      "en": "Purchase & investment",
+      "ne": "खरिद र लगानी"
+    },
+    {
+      "en": "Landowner representation",
+      "ne": "जग्गाधनी प्रतिनिधित्व"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Corporate Leasing",
+        "ne": "कर्पोरेट लिजिङ"
+      },
+      "items": [
+        {
+          "en": "Location analysis",
+          "ne": "स्थान विश्लेषण"
+        },
+        {
+          "en": "Leasing services",
+          "ne": "लिजिङ सेवा"
+        },
+        {
+          "en": "Negotiation strategy",
+          "ne": "वार्ता रणनीति"
+        },
+        {
+          "en": "Portfolio administration",
+          "ne": "पोर्टफोलियो प्रशासन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Relocation Services",
+        "ne": "स्थानान्तरण सेवा"
+      },
+      "items": [
+        {
+          "en": "Orientation & city-cultural overview",
+          "ne": "सहर र संस्कृति परिचय"
+        },
+        {
+          "en": "House search & lease management",
+          "ne": "घर खोजी र लिज व्यवस्थापन"
+        },
+        {
+          "en": "Setting-in & utility services",
+          "ne": "बसोबास र उपयोगिता सेवा"
+        },
+        {
+          "en": "Temporary accommodation",
+          "ne": "अस्थायी आवास"
+        },
+        {
+          "en": "Departure services",
+          "ne": "प्रस्थान सेवा"
+        },
+        {
+          "en": "Administrative support",
+          "ne": "प्रशासनिक सहयोग"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Project Marketing",
+        "ne": "आयोजना मार्केटिङ"
+      },
+      "items": [
+        {
+          "en": "Marketing strategies",
+          "ne": "मार्केटिङ रणनीतिहरू"
+        },
+        {
+          "en": "Product positioning & pricing",
+          "ne": "उत्पादन स्थिति र मूल्य निर्धारण"
+        },
+        {
+          "en": "Sale / leasing plans",
+          "ne": "बिक्री / लिज योजना"
+        },
+        {
+          "en": "Liaison with tenants / buyers",
+          "ne": "भाडावाल / क्रेतासँग समन्वय"
+        },
+        {
+          "en": "Transaction management",
+          "ne": "कारोबार व्यवस्थापन"
+        },
+        {
+          "en": "Negotiation & documentation",
+          "ne": "वार्ता र कागजात"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Purchase & Investment",
+        "ne": "खरिद र लगानी"
+      },
+      "items": [
+        {
+          "en": "Purchase assessment",
+          "ne": "खरिद मूल्याङ्कन"
+        },
+        {
+          "en": "Location analysis",
+          "ne": "स्थान विश्लेषण"
+        },
+        {
+          "en": "Financial analysis",
+          "ne": "वित्तीय विश्लेषण"
+        },
+        {
+          "en": "Acquisition services",
+          "ne": "अधिग्रहण सेवा"
+        },
+        {
+          "en": "Negotiation strategy",
+          "ne": "वार्ता रणनीति"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Corporate Asset Disposition / Landowner Representation",
+        "ne": "कर्पोरेट सम्पत्ति निसर्ग / जग्गाधनी प्रतिनिधित्व"
+      },
+      "items": [
+        {
+          "en": "Portfolio assessment",
+          "ne": "पोर्टफोलियो मूल्याङ्कन"
+        },
+        {
+          "en": "Site visit & physical assessment",
+          "ne": "स्थलगत भ्रमण र भौतिक मूल्याङ्कन"
+        },
+        {
+          "en": "Property value assessment",
+          "ne": "सम्पत्ति मूल्य मूल्याङ्कन"
+        },
+        {
+          "en": "Leasing & disposition strategy",
+          "ne": "लिज र निसर्ग रणनीति"
+        },
+        {
+          "en": "Joint-development strategy",
+          "ne": "संयुक्त विकास रणनीति"
+        },
+        {
+          "en": "Sales strategy",
+          "ne": "बिक्री रणनीति"
+        },
+        {
+          "en": "Transaction management",
+          "ne": "कारोबार व्यवस्थापन"
+        },
+        {
+          "en": "Negotiation",
+          "ne": "वार्ता"
+        },
+        {
+          "en": "Documentation & registration",
+          "ne": "कागजात र दर्ता"
+        }
+      ]
+    }
+  ],
+  "services": [
+    "global-local-expansion",
+    "strategic-planning",
+    "large-business-setups"
+  ]
+}

@@ -104,3 +104,11 @@ All photos come from Unsplash or Pexels, are downloaded into `public/images/`, a
 ## 9. Stack
 
 Next.js (App Router), TypeScript, Tailwind CSS v4, `next-intl`, `zod`, `fuse.js` (loaded when search opens), `d3-geo` and `world-atlas` at build-script time only (maps are pre-projected into static SVG paths).
+
+## 10. Changes after client review
+
+- All content, photos and wording moved into a Keystatic CMS (`/keystatic`), with extra pages and testimonials.
+- "Book a consultation" is a six-field form: name, email, mobile, telephone (optional), country, message.
+- AI chat assistant in English and Nepali, with summaries sent to the lead webhook.
+- The logo always sits on white: the footer, menu header, pop-ups, social cards and favicon changed from slate.
+- Global hubs grew from five to ten.

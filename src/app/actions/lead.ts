@@ -2,7 +2,7 @@
 import { leadWebhook } from "@/config/site";
 import { allow } from "@/lib/rate-limit";
 import { deliver, visitorIp } from "@/lib/webhook";
-import { fieldNames, fullSchema, shortSchema, type ErrorCode, type FieldName } from "@/lib/lead-schema";
+import { fieldNames, leadSchema, type ErrorCode, type FieldName } from "@/lib/lead-schema";
 
 export type LeadState =
   | { status: "idle" }
@@ -14,10 +14,10 @@ export async function submitLead(_: LeadState, form: FormData): Promise<LeadStat
   // Honeypot: real visitors never see this field. Answer as if it worked.
   if (String(form.get("website") ?? "") !== "") return { status: "success" };
 
-  const source = ["contact", "popup", "cta-band"].includes(String(form.get("source"))) ? String(form.get("source")) : "contact";
+  const source = ["consultation", "contact", "popup", "cta-band"].includes(String(form.get("source"))) ? String(form.get("source")) : "contact";
   const values = Object.fromEntries(fieldNames.map((n) => [n, String(form.get(n) ?? "").slice(0, 4000)])) as Record<FieldName, string>;
 
-  const parsed = (source === "contact" ? fullSchema : shortSchema).safeParse(values);
+  const parsed = leadSchema(source).safeParse(values);
   if (!parsed.success) {
     const errors: Partial<Record<FieldName, ErrorCode>> = {};
     for (const issue of parsed.error.issues) {

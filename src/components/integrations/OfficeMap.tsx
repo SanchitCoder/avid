@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 import { getTranslations } from "next-intl/server";
-import { mapPoints } from "@/content/map-points";
+import { getNetwork } from "@/lib/content";
+import { project } from "@/lib/geo";
 import type { Locale } from "@/i18n/routing";
 import { LazyFrame } from "./LazyFrame";
 
@@ -8,7 +9,9 @@ import { LazyFrame } from "./LazyFrame";
 export async function OfficeMap({ locale, url }: { locale: Locale; url?: string }) {
   const t = await getTranslations({ locale, namespace: "contact" });
   if (url) return <LazyFrame src={url} title={t("mapFrame")} className="h-[26rem] bg-paper" />;
-  const k = mapPoints.nepal.kathmandu;
+  const regions = getNetwork().regions;
+  const hq = regions.find((r) => r.headquarters) ?? regions[0];
+  const k = project("nepal", hq.latitude, hq.longitude);
   return (
     <figure className="on-dark p-6 sm:p-10">
       <div className="relative aspect-[1000/560]">

@@ -8,16 +8,16 @@ export default function NotFound() {
   const t = useTranslations();
   const links = [["/", "nav.home"], ["/services", "nav.allServices"], ["/work", "nav.work"], ["/about", "nav.about"], ["/contact", "nav.contact"]] as const;
   return (
-    <section className="on-dark lattice overflow-hidden">
+    <section className="on-light overflow-hidden bg-white">
       <title>{`${t("notFound.code")} | Avid Partners`}</title>
       <div className="wrap section grid items-center gap-12 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <p className="label text-amber">{t("notFound.code")}</p>
+          <p className="label">{t("notFound.code")}</p>
           <h1 className="display t-1 mt-5 max-w-[13ch]">{t("notFound.title")}</h1>
           <p className="lede mt-6">{t("notFound.body")}</p>
-          <ul className="mt-8 border-b border-slate-600">
+          <ul className="mt-8 border-b border-slate">
             {links.map(([href, key]) => (
-              <li key={href} className="border-t border-slate-600"><Link href={href} className="display t-4 flex min-h-16 items-center justify-between gap-4 py-3 hover:text-amber">{t(key)} <Arrow /></Link></li>
+              <li key={href} className="border-t border-slate"><Link href={href} className="display t-4 flex min-h-16 items-center justify-between gap-4 py-3 hover:bg-amber">{t(key)} <Arrow /></Link></li>
             ))}
           </ul>
         </div>

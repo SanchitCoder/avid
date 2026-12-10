@@ -3,24 +3,24 @@
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { useTranslations } from "next-intl";
 
-export type MapPlace = { id: string; name: string; x: number; y: number; hq?: boolean };
+export type MapPlace = { id: string; name: string; x: number; y: number; hq?: boolean; anchor: string };
 type View = "nepal" | "world";
 
 const W = 1000;
 const H = 560;
 
-/* Label placement relative to each point, chosen to keep neighbours apart. */
+/* Server and browser disagree in the last digits of atan2 and hypot, which React
+   reports as a hydration mismatch. Two decimals are identical on both. */
+const round = (n: number) => Math.round(n * 100) / 100;
+
+/* Label placement relative to each point, set per city in the CMS. */
 type Anchor = "n" | "s" | "e" | "w" | "ne" | "nw" | "se" | "sw";
-const anchors: Record<View, Record<string, Anchor>> = {
-  nepal: { kathmandu: "ne", pokhara: "n", narayanghat: "sw", hetauda: "se", birgunj: "s", bhairahawa: "sw", nepalgunj: "n", biratnagar: "sw", jhapa: "ne", itahari: "n" },
-  world: { kathmandu: "ne", newYork: "sw", boston: "ne", helsinki: "n", delhi: "nw", kolkata: "se" },
-};
 const place: Record<Anchor, string> = {
   n: "-translate-x-1/2 -translate-y-[170%]", s: "-translate-x-1/2 translate-y-[70%]", e: "translate-x-3 -translate-y-1/2", w: "-translate-x-[calc(100%+0.75rem)] -translate-y-1/2",
   ne: "translate-x-2 -translate-y-[130%]", nw: "-translate-x-[calc(100%+0.5rem)] -translate-y-[130%]", se: "translate-x-2 translate-y-[30%]", sw: "-translate-x-[calc(100%+0.5rem)] translate-y-[30%]",
 };
 
-export function NetworkMap({ nepal, world }: { nepal: MapPlace[]; world: MapPlace[] }) {
+export function NetworkMap({ nepal, world, counts }: { nepal: MapPlace[]; world: MapPlace[]; counts: Record<View, string> }) {
   const t = useTranslations("network");
   const [view, setView] = useState<View>("nepal");
   const [active, setActive] = useState<string | null>(null);
@@ -64,7 +64,8 @@ export function NetworkMap({ nepal, world }: { nepal: MapPlace[]; world: MapPlac
       transform: shown ? "none" : which === "nepal" ? `translate(${dx}%, ${dy}%) scale(0.08)` : `translate(${-dx}%, ${-dy}%) scale(5)`,
       opacity: shown ? 1 : 0,
     };
-    const spokes = places.filter((p) => !p.hq).sort((a, b) => Math.hypot(a.x - hq.x, a.y - hq.y) - Math.hypot(b.x - hq.x, b.y - hq.y));
+    const distance = (p: MapPlace) => round(Math.hypot(p.x - hq.x, p.y - hq.y));
+    const spokes = places.filter((p) => !p.hq).sort((a, b) => distance(a) - distance(b));
     const progress = (i: number): string =>
       which === "nepal" ? `clamp(0, calc(var(--p, 1) * 2.2 - ${(i * 0.14).toFixed(2)}), 1)` : shown ? "1" : "0";
     const delay = (i: number) => (which === "world" && shown ? `${700 + i * 160}ms` : "0ms");
@@ -73,8 +74,8 @@ export function NetworkMap({ nepal, world }: { nepal: MapPlace[]; world: MapPlac
         <img src={`/maps/${which}.svg`} alt="" width={W} height={H} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full" />
         <svg viewBox={`0 0 ${W} ${H}`} className="absolute inset-0 h-full w-full overflow-visible">
           {spokes.map((p, i) => {
-            const len = Math.hypot(p.x - hq.x, p.y - hq.y);
-            const angle = (Math.atan2(p.y - hq.y, p.x - hq.x) * 180) / Math.PI;
+            const len = distance(p);
+            const angle = round((Math.atan2(p.y - hq.y, p.x - hq.x) * 180) / Math.PI);
             const hot = active === p.id;
             return (
               <g key={p.id} transform={`translate(${hq.x} ${hq.y}) rotate(${angle})`}>
@@ -89,7 +90,7 @@ export function NetworkMap({ nepal, world }: { nepal: MapPlace[]; world: MapPlac
         </svg>
         <ul aria-hidden="true">
           {places.map((p) => (
-            <li key={p.id} className={`absolute whitespace-nowrap px-1.5 py-0.5 text-[0.7rem] font-semibold leading-tight sm:text-[0.8rem] ${place[anchors[which][p.id]]} ${p.hq || active === p.id ? "z-10 bg-amber text-slate" : "hidden bg-slate-ink/85 text-white sm:block"}`} style={{ left: `${p.x / 10}%`, top: `${(p.y / H) * 100}%` }}>
+            <li key={p.id} className={`absolute whitespace-nowrap px-1.5 py-0.5 text-[0.7rem] font-semibold leading-tight sm:text-[0.8rem] ${place[(p.anchor as Anchor) in place ? (p.anchor as Anchor) : "ne"]} ${p.hq || active === p.id ? "z-10 bg-amber text-slate" : "hidden bg-slate-ink/85 text-white sm:block"}`} style={{ left: `${p.x / 10}%`, top: `${(p.y / H) * 100}%` }}>
               {p.name}
             </li>
           ))}
@@ -120,7 +121,7 @@ export function NetworkMap({ nepal, world }: { nepal: MapPlace[]; world: MapPlac
       <div role="group" aria-label={t("viewLabel")} className="mb-6 inline-flex border-[1.5px] border-slate-400">
         {(["nepal", "world"] as const).map((v) => (
           <button key={v} type="button" aria-pressed={view === v} onClick={() => { setView(v); setActive(null); }} className="min-h-12 cursor-pointer px-5 text-left font-semibold leading-tight aria-pressed:bg-amber aria-pressed:text-slate">
-            {t(v)} <span className="block text-xs font-normal">{t(v === "nepal" ? "nepalCount" : "worldCount")}</span>
+            {t(v)} <span className="block text-xs font-normal">{t(v === "nepal" ? "nepalCount" : "worldCount", { count: counts[v] })}</span>
           </button>
         ))}
       </div>

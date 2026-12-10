@@ -1,0 +1,19 @@
+{
+  "key": "Krispy Kreme",
+  "order": 400,
+  "name": "Krispy Kreme",
+  "category": "retail",
+  "group": "food",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

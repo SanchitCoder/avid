@@ -1,14 +1,14 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
-import { usps } from "@/content/company";
+import { getCompany } from "@/lib/content";
 import { Arrow } from "@/components/ui/Arrow";
 import { SectionHead } from "@/components/ui/SectionHead";
-import { markTriangles } from "@/lib/triangles";
 import { num } from "@/lib/localize";
 
 export async function WhyAvid({ locale, index }: { locale: Locale; index: number }) {
   const t = await getTranslations({ locale, namespace: "why" });
+  const { usps } = getCompany();
   const spec = [["program", "programValue"], ["fee", "feeValue"], ["delivery", "deliveryValue"], ["price", "priceValue"]] as const;
   return (
     <section aria-labelledby="why-title" className="section bg-paper">
@@ -25,12 +25,9 @@ export async function WhyAvid({ locale, index }: { locale: Locale; index: number
         </article>
 
         <article className="on-dark cut-corner relative mt-16 overflow-hidden px-6 py-12 sm:px-12 lg:px-16 lg:py-20">
-          <svg aria-hidden="true" viewBox="0 0 640 554" className="pointer-events-none absolute -right-24 -bottom-16 w-[34rem] max-w-none opacity-[0.14]">
-            {markTriangles.map((p) => <polygon key={p} points={p} fill="#ffab01" />)}
-          </svg>
           <div className="relative grid gap-x-8 gap-y-8 lg:grid-cols-12">
             <h3 className="label flex items-center gap-3 lg:col-span-12"><span aria-hidden="true">{num("02", locale)}</span>{usps.success.title[locale]}</h3>
-            {/* TODO: confirm success-fee model with client */}
+            {/* TODO: confirm success-fee model with client. No percentages or terms are stated. */}
             <p className="display t-1 max-w-[14ch] text-amber lg:col-span-8">{usps.success.statement[locale]}</p>
             <div className="lg:col-span-6">
               <p className="lede text-slate-300">{usps.success.body[locale]}</p>

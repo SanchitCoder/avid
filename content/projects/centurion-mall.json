@@ -1,0 +1,19 @@
+{
+  "key": "Centurion Mall",
+  "order": 90,
+  "name": "Centurion Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

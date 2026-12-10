@@ -1,0 +1,19 @@
+{
+  "key": "Uniqlo",
+  "order": 510,
+  "name": "Uniqlo",
+  "category": "retail",
+  "group": "fashion",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

@@ -12,3 +12,6 @@ next-env.d.ts
 /animation-libraries
 /frontend-design
 /web-design
+
+# n8n workflow export: contains personal email addresses and a phone number
+/n8n

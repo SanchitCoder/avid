@@ -1,0 +1,19 @@
+{
+  "key": "People",
+  "order": 430,
+  "name": "People",
+  "category": "retail",
+  "group": "fashion",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

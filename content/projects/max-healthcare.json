@@ -1,0 +1,19 @@
+{
+  "key": "Max Healthcare",
+  "order": 290,
+  "name": "Max Healthcare",
+  "category": "international",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "healthcare"
+  ]
+}

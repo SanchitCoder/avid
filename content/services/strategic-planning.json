@@ -1,0 +1,212 @@
+{
+  "key": "Strategic Planning",
+  "order": 20,
+  "name": {
+    "en": "Strategic Planning",
+    "ne": "रणनीतिक योजना"
+  },
+  "line": {
+    "en": "Demand, numbers and sequence, tested before you spend.",
+    "ne": "खर्चअघि माग, अंक र क्रम परीक्षण।"
+  },
+  "headline": {
+    "en": "Decide with the numbers on the table.",
+    "ne": "अंक सामुन्ने राखेर निर्णय गर्नुहोस्।"
+  },
+  "intro": {
+    "en": "Market and demand studies, financial projections and ROI analysis, turned into a sequence of decisions you can actually take.",
+    "ne": "बजार र माग अध्ययन, वित्तीय प्रक्षेपण र ROI विश्लेषण, तपाईंले साँच्चै लिन सक्ने निर्णयको क्रममा।"
+  },
+  "image": "/uploads/services/strategic-planning/image.jpg",
+  "imageAlt": {
+    "en": "Two pairs of hands checking printed architectural floor plans with a calculator",
+    "ne": "क्याल्कुलेटरसहित छापिएका भवन नक्सा जाँच्दै गरेका हातहरू"
+  },
+  "problemTitle": {
+    "en": "A confident idea is not yet a plan.",
+    "ne": "आत्मविश्वासी विचार अझै योजना होइन।"
+  },
+  "problemBody": {
+    "en": "Land is bought, leases are signed and equipment is ordered on instinct. By the time the demand picture is clear, the money is committed.",
+    "ne": "अनुमानकै भरमा जग्गा किनिन्छ, लिज सही हुन्छ र उपकरण मगाइन्छ। माग स्पष्ट हुँदा पैसा लगानी भइसकेको हुन्छ।"
+  },
+  "problemPoints": [
+    {
+      "en": "No tested view of demand or price point",
+      "ne": "माग र मूल्य बिन्दुको परीक्षण नभएको"
+    },
+    {
+      "en": "Projections that exist only to satisfy a lender",
+      "ne": "ऋणदाताका लागि मात्र बनाइएका प्रक्षेपण"
+    },
+    {
+      "en": "Several possible directions and no way to rank them",
+      "ne": "धेरै विकल्प, तर प्राथमिकता तय गर्ने आधार छैन"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Study",
+        "ne": "अध्ययन"
+      },
+      "items": [
+        {
+          "en": "Market studies",
+          "ne": "बजार अध्ययन"
+        },
+        {
+          "en": "Demand study",
+          "ne": "माग अध्ययन"
+        },
+        {
+          "en": "Price-point study",
+          "ne": "मूल्य बिन्दु अध्ययन"
+        },
+        {
+          "en": "Location analysis",
+          "ne": "स्थान विश्लेषण"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Model",
+        "ne": "मोडेल"
+      },
+      "items": [
+        {
+          "en": "Financial projections",
+          "ne": "वित्तीय प्रक्षेपण"
+        },
+        {
+          "en": "Financial analysis",
+          "ne": "वित्तीय विश्लेषण"
+        },
+        {
+          "en": "ROI analysis",
+          "ne": "लगानी प्रतिफल (ROI) विश्लेषण"
+        },
+        {
+          "en": "Valuation",
+          "ne": "मूल्याङ्कन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Decide",
+        "ne": "निर्णय"
+      },
+      "items": [
+        {
+          "en": "Opportunity assessment",
+          "ne": "अवसर मूल्याङ्कन"
+        },
+        {
+          "en": "Concept development",
+          "ne": "अवधारणा विकास"
+        },
+        {
+          "en": "Repositioning strategies",
+          "ne": "पुनर्स्थापन रणनीति"
+        },
+        {
+          "en": "Investment advice & transactions",
+          "ne": "लगानी परामर्श र कारोबार"
+        }
+      ]
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Frame the decision",
+        "ne": "निर्णय स्पष्ट पार्ने"
+      },
+      "body": {
+        "en": "What has to be decided, by when, and what would change your mind.",
+        "ne": "के निर्णय गर्नुपर्ने, कहिलेसम्म, र के कुराले सोच बदल्न सक्छ।"
+      }
+    },
+    {
+      "title": {
+        "en": "Go and look",
+        "ne": "गएर हेर्ने"
+      },
+      "body": {
+        "en": "Field work at the actual location: footfall, competitors, rents and access.",
+        "ne": "वास्तविक स्थानमै अध्ययन: आवतजावत, प्रतिस्पर्धी, भाडा र पहुँच।"
+      }
+    },
+    {
+      "title": {
+        "en": "Model the options",
+        "ne": "विकल्पको मोडेल"
+      },
+      "body": {
+        "en": "Each route gets its numbers, assumptions in plain view.",
+        "ne": "हरेक विकल्पका अंक, अनुमान स्पष्टसहित।"
+      }
+    },
+    {
+      "title": {
+        "en": "Set the sequence",
+        "ne": "क्रम तय गर्ने"
+      },
+      "body": {
+        "en": "A dated plan of actions, owners and the checkpoints where you can stop or accelerate.",
+        "ne": "काम, जिम्मेवार व्यक्ति र रोक्ने वा तीव्र पार्ने बिन्दुसहितको मितिबद्ध योजना।"
+      }
+    }
+  ],
+  "sectors": [
+    "hospitality",
+    "retail",
+    "publication",
+    "healthcare"
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you study a location outside Kathmandu?",
+        "ne": "के काठमाडौं बाहिरको स्थान अध्ययन गर्न सकिन्छ?"
+      },
+      "a": {
+        "en": "Yes. Our network covers ten regions of Nepal, including Pokhara, Narayanghat, Birgunj, Nepalgunj and Biratnagar.",
+        "ne": "सकिन्छ। हाम्रो सञ्जाल पोखरा, नारायणघाट, वीरगन्ज, नेपालगन्ज र विराटनगरसहित नेपालका दस क्षेत्रमा छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "What do we receive at the end?",
+        "ne": "अन्त्यमा हामीले के पाउँछौं?"
+      },
+      "a": {
+        "en": "The study, the model with its assumptions, and a sequenced plan. If you want us to carry it out, the same engagement continues.",
+        "ne": "अध्ययन, अनुमानसहितको मोडेल र क्रमबद्ध योजना। कार्यान्वयन पनि चाहिए उही काम अगाडि बढ्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do success-based payments work?",
+        "ne": "सफलतामा आधारित भुक्तानी कसरी काम गर्छ?"
+      },
+      "a": {
+        "en": "Part of our fee is tied to results. What counts as a result, and how it is measured, is worked out for your engagement before the work begins.",
+        "ne": "हाम्रो शुल्कको एक भाग नतिजासँग जोडिएको हुन्छ। नतिजा के मानिने र कसरी मापन गर्ने भन्ने काम सुरु हुनुअघि तपाईंको कामअनुसार तय गरिन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "We are a small business. Is this for us?",
+        "ne": "हामी सानो व्यवसाय हौँ। के यो हाम्रा लागि हो?"
+      },
+      "a": {
+        "en": "Yes. Our clients range from the owner of a single retail store to mall developers and large conglomerates. The programme is scoped to your business and your budget.",
+        "ne": "हो। एउटा खुद्रा पसलका धनीदेखि मल विकासकर्ता र ठूला व्यावसायिक समूहसम्म हाम्रा ग्राहक हुन्। कार्यक्रम तपाईंको व्यवसाय र बजेटअनुसार तय हुन्छ।"
+      }
+    }
+  ],
+  "gallery": []
+}

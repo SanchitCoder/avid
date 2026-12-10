@@ -11,7 +11,7 @@ import { SearchDialog } from "./SearchDialog";
 
 export type NavItem = { href: string; name: string; line?: string };
 
-export function Header({ services, sectors }: { services: NavItem[]; sectors: NavItem[] }) {
+export function Header({ services, sectors, pages }: { services: NavItem[]; sectors: NavItem[]; pages: NavItem[] }) {
   const t = useTranslations("nav");
   const locale = useLocale() as Locale;
   const pathname = usePathname();
@@ -53,6 +53,13 @@ export function Header({ services, sectors }: { services: NavItem[]; sectors: Na
   }, [panel]);
 
   const closeSearch = useCallback(() => setSearch(false), []);
+  const links: NavItem[] = [
+    { href: "/work", name: t("work") },
+    { href: "/testimonials", name: t("testimonials") },
+    ...pages,
+    { href: "/about", name: t("about") },
+    { href: "/contact", name: t("contact") },
+  ];
   const active = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
   const linkClass = "inline-flex min-h-11 items-center gap-2 px-3 font-semibold decoration-amber decoration-2 underline-offset-8 hover:underline aria-[current]:underline";
 
@@ -104,8 +111,8 @@ export function Header({ services, sectors }: { services: NavItem[]; sectors: Na
           {panelFor("services", services)}
           {disclosure("sectors")}
           {panelFor("sectors", sectors)}
-          {(["work", "about", "contact"] as const).map((key) => (
-            <Link key={key} href={`/${key}`} aria-current={active(`/${key}`) ? "page" : undefined} className={linkClass}>{t(key)}</Link>
+          {links.map((item) => (
+            <Link key={item.href} href={item.href} aria-current={active(item.href) ? "page" : undefined} className={linkClass}>{item.name}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-1 sm:gap-3">
@@ -121,9 +128,11 @@ export function Header({ services, sectors }: { services: NavItem[]; sectors: Na
 
       <dialog ref={menu} aria-label={t("menu")} className="sheet on-ink">
         <div className="lattice flex h-full flex-col overflow-y-auto">
-          <div className="wrap flex h-[5.5rem] shrink-0 items-center justify-between border-b border-slate-700">
-            <Logo tone="dark" className="h-[4.4rem] w-auto" />
-            <button type="button" onClick={() => menu.current?.close()} className="btn btn-line !min-h-11">{t("close")}</button>
+          <div className="on-light shrink-0 bg-white">
+            <div className="wrap flex h-[5.5rem] items-center justify-between">
+              <Logo className="h-[4.4rem] w-auto" />
+              <button type="button" onClick={() => menu.current?.close()} className="btn btn-line !min-h-11">{t("close")}</button>
+            </div>
           </div>
           <nav aria-label={t("primary")} className="wrap grow py-8">
             <Link href="/services" onClick={() => menu.current?.close()} className="label inline-flex min-h-11 items-center text-amber">{t("services")}</Link>
@@ -144,8 +153,8 @@ export function Header({ services, sectors }: { services: NavItem[]; sectors: Na
               ))}
             </ul>
             <ul className="mt-8 border-t border-slate-700">
-              {(["work", "about", "contact"] as const).map((key) => (
-                <li key={key} className="border-b border-slate-700"><Link href={`/${key}`} onClick={() => menu.current?.close()} className="display flex min-h-14 items-center py-2 text-[2rem]">{t(key)}</Link></li>
+              {links.map((item) => (
+                <li key={item.href} className="border-b border-slate-700"><Link href={item.href} onClick={() => menu.current?.close()} className="display flex min-h-14 items-center py-2 text-[2rem]">{item.name}</Link></li>
               ))}
             </ul>
           </nav>

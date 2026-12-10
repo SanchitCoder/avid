@@ -1,0 +1,19 @@
+{
+  "key": "Third Eye Restaurant",
+  "order": 210,
+  "name": "Third Eye Restaurant",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

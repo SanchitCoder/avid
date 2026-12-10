@@ -1,0 +1,85 @@
+{
+  "key": "terms",
+  "title": {
+    "en": "Terms of Use",
+    "ne": "प्रयोगका सर्त"
+  },
+  "intro": {
+    "en": "The terms that apply when you use this website.",
+    "ne": "यो वेबसाइट प्रयोग गर्दा लागू हुने सर्त।"
+  },
+  "sections": [
+    {
+      "heading": {
+        "en": "Use of the site",
+        "ne": "साइटको प्रयोग"
+      },
+      "paragraphs": [
+        {
+          "en": "You may use this website for lawful purposes. Do not attempt to disrupt it, gain unauthorised access or send unlawful or misleading material through its forms.",
+          "ne": "यो वेबसाइट कानुनसम्मत उद्देश्यका लागि प्रयोग गर्नुहोस्। अवरोध, अनधिकृत पहुँच वा गैरकानुनी र भ्रामक सामग्री पठाउने प्रयास नगर्नुहोस्।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "No professional advice",
+        "ne": "पेशेवर सल्लाह होइन"
+      },
+      "paragraphs": [
+        {
+          "en": "Content here is general information. Advice is given only under a written engagement.",
+          "ne": "यहाँको सामग्री सामान्य जानकारी हो। सल्लाह लिखित सम्झौताअन्तर्गत मात्र दिइन्छ।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Fees and engagements",
+        "ne": "शुल्क र काम"
+      },
+      "paragraphs": [
+        {
+          "en": "Fees, including any success-based component, are set out in the written agreement for each engagement. Nothing on this website is an offer.",
+          "ne": "सफलतामा आधारित अंशसहितका शुल्क हरेक कामको लिखित सम्झौतामा तोकिन्छ। यस वेबसाइटको कुनै कुरा प्रस्ताव होइन।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Names and trademarks",
+        "ne": "नाम र ट्रेडमार्क"
+      },
+      "paragraphs": [
+        {
+          "en": "Client and brand names belong to their owners and are shown for identification. Their appearance does not imply endorsement.",
+          "ne": "ग्राहक र ब्रान्डका नाम सम्बन्धित धनीका हुन् र पहिचानका लागि देखाइएका हुन्। यसले अनुमोदन जनाउँदैन।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Liability",
+        "ne": "दायित्व"
+      },
+      "paragraphs": [
+        {
+          "en": "To the extent permitted by law, we are not liable for loss arising from reliance on the website or from third-party services linked to it.",
+          "ne": "कानुनले अनुमति दिएसम्म वेबसाइटमाथिको भर वा जोडिएका तेस्रो पक्ष सेवाबाट हुने क्षतिको दायित्व हामी लिँदैनौँ।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Governing law",
+        "ne": "लागू कानुन"
+      },
+      "paragraphs": [
+        {
+          "en": "These terms are governed by the laws of Nepal, and disputes are subject to the courts of Kathmandu.",
+          "ne": "यी सर्त नेपालको कानुनअनुसार हुनेछन् र विवाद काठमाडौंको अदालतको क्षेत्राधिकारमा पर्नेछ।"
+        }
+      ]
+    }
+  ]
+}

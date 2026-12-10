@@ -1,0 +1,19 @@
+{
+  "key": "Central Mall",
+  "order": 80,
+  "name": "Central Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "Biratnagar",
+    "ne": "विराटनगर"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

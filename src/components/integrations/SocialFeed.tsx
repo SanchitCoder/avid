@@ -7,7 +7,7 @@ export function SocialFeed({ title }: { title: string }) {
   if (!url) return null;
   return (
     <section className="mt-16">
-      <h2 className="label mb-4 text-amber">{title}</h2>
+      <h2 className="label mb-4">{title}</h2>
       <LazyFrame src={url} title={title} className="h-96 bg-slate" />
     </section>
   );

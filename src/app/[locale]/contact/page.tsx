@@ -8,8 +8,8 @@ import { ContactForm } from "@/components/pages/ContactForm";
 import { KathmanduTime } from "@/components/pages/KathmanduTime";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { Arrow } from "@/components/ui/Arrow";
-import { franchiseTypes } from "@/content/consultation";
 import { budgetOptions, serviceOptions } from "@/lib/options";
+import { getSettings } from "@/lib/content";
 import { resolveLocale } from "@/lib/params";
 import { num } from "@/lib/localize";
 import { pageMetadata } from "@/lib/seo";
@@ -26,6 +26,7 @@ export default async function Contact({ params }: Props) {
   const locale = await resolveLocale(params);
   const t = await getTranslations({ locale });
   const c = publicContact();
+  const settings = getSettings();
   const pending = <span className="text-slate-300">{t("contact.pending")}</span>;
   const rows: [string, React.ReactNode][] = [
     [t("contact.address"), <>{c.streetAddress ? <>{c.streetAddress}<br /></> : null}{t("hero.place")}{!c.streetAddress && <><br />{pending}</>}</>],
@@ -37,7 +38,7 @@ export default async function Contact({ params }: Props) {
   ];
   return (
     <>
-      <PageHero locale={locale} crumbs={[{ name: t("nav.contact") }]} kicker={t("contact.kicker")} title={t("contact.title")} intro={t("contact.intro")} image="contact">
+      <PageHero locale={locale} crumbs={[{ name: t("nav.contact") }]} kicker={t("contact.kicker")} title={t("contact.title")} intro={t("contact.intro")} image={{ src: settings.contactImage, alt: settings.contactImageAlt[locale] }}>
         <div className="mt-8 flex flex-wrap gap-x-8">
           <a href="#enquiry" className="textlink">{t("contact.formTitle")}</a>
           <a href="#booking" className="textlink">{t("contact.bookingTitle")}</a>
@@ -65,19 +66,8 @@ export default async function Contact({ params }: Props) {
         <SectionHead index={2} locale={locale} kicker={t("contact.kicker")} title={t("contact.bookingTitle")} id="booking-title" />
         <div className="mt-10 lg:ml-[25%]">
           <p className="lede max-w-[48ch]">{t("consult.sectionBody")}</p>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
-            {franchiseTypes.map((option) => (
-              <li key={option.id}>
-                {/* Without JavaScript these lead to the enquiry form above. */}
-                <a href="#enquiry" data-consultation={option.id} data-track="cta_click" data-label={`contact-${option.id}`} className="cut-corner group flex h-full flex-col gap-3 bg-paper p-6 hover:bg-amber sm:p-8">
-                  <span aria-hidden="true" className="tri" />
-                  <span className="display t-3">{option.label[locale]}</span>
-                  <span>{option.body[locale]}</span>
-                  <span className="mt-auto flex items-center gap-3 pt-3 font-semibold">{t("nav.book")} <Arrow /></span>
-                </a>
-              </li>
-            ))}
-          </ul>
+          {/* Without JavaScript this leads to the enquiry form above. */}
+          <a href="#enquiry" data-consultation="" data-track="cta_click" data-label="contact-book" className="btn btn-amber mt-6">{t("nav.book")} <Arrow /></a>
           <Booking url={optional(siteConfig.integrations.bookingUrl)} />
         </div>
       </section>

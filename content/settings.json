@@ -1,0 +1,32 @@
+{
+  "tagline": {
+    "en": "Planned with rigour. Opened with you.",
+    "ne": "गहिरो योजना। सँगै उद्घाटन।"
+  },
+  "yearsInPractice": "10+",
+  "email": "",
+  "phone": "",
+  "whatsapp": "",
+  "address": "",
+  "officeHours": "",
+  "heroImage": "/uploads/settings/heroImage.jpg",
+  "heroImageAlt": {
+    "en": "Aerial view of dense, colourful commercial buildings in Kathmandu",
+    "ne": "काठमाडौंका बाक्ला, रंगीन व्यावसायिक भवनहरूको हवाई दृश्य"
+  },
+  "aboutImage": "/uploads/settings/aboutImage.jpg",
+  "aboutImageAlt": {
+    "en": "Terraced Nepali hillsides below a long line of Himalayan peaks in morning light",
+    "ne": "बिहानको घाममा हिमालय शृङ्खलामुनि नेपालका गरा परेका पहाड"
+  },
+  "contactImage": "/uploads/settings/contactImage.jpg",
+  "contactImageAlt": {
+    "en": "Tiered temple roofs and tightly packed buildings in Kathmandu",
+    "ne": "काठमाडौंका तहगत मन्दिरका छाना र बाक्ला भवनहरू"
+  },
+  "workImage": "/uploads/settings/workImage.jpg",
+  "workImageAlt": {
+    "en": "Kathmandu spread across the valley floor with hills and Himalayan snow peaks behind",
+    "ne": "पछाडि पहाड र हिमशिखर सहित उपत्यकाभरि फैलिएको काठमाडौं"
+  }
+}

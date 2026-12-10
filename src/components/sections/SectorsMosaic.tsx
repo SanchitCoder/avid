@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
-import { sectors } from "@/content/sectors";
+import { getSectors } from "@/lib/content";
 import { Arrow } from "@/components/ui/Arrow";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHead } from "@/components/ui/SectionHead";
@@ -23,10 +23,10 @@ export async function SectorsMosaic({ locale, index }: { locale: Locale; index: 
     <section aria-labelledby="sectors-title" className="section wrap">
       <SectionHead index={index} locale={locale} kicker={t("kicker")} title={t("title")} id="sectors-title" />
       <ul className="mt-16 grid grid-cols-1 gap-x-8 gap-y-16 md:grid-cols-12">
-        {sectors.map((s, i) => (
-          <li key={s.slug} className={layout[i].col}>
+        {getSectors().map((s, i) => (
+          <li key={s.slug} className={layout[i % layout.length].col}>
             <article className="group relative">
-              <Photo name={s.image} locale={locale} sizes={`(min-width: 48rem) ${layout[i].w}, 100vw`} className={`cut-corner ${layout[i].ratio}`} />
+              <Photo src={s.image} alt={s.imageAlt[locale]} sizes={`(min-width: 48rem) ${layout[i % layout.length].w}, 100vw`} className={`cut-corner ${layout[i % layout.length].ratio}`} />
               <div className="mt-5 flex items-baseline gap-4 border-b border-slate pb-3">
                 <span aria-hidden="true" className="label">{num(String(i + 1).padStart(2, "0"), locale)}</span>
                 <h3 className="display t-3">
@@ -34,7 +34,7 @@ export async function SectorsMosaic({ locale, index }: { locale: Locale; index: 
                 </h3>
               </div>
               <ul className="tri-list mt-4 grid gap-x-6 gap-y-1 sm:grid-cols-2">
-                {s.highlights.map((h) => <li key={h.en}>{h[locale]}</li>)}
+                {s.highlights.map((h, n) => <li key={n}>{h[locale]}</li>)}
               </ul>
               <p aria-hidden="true" className="textlink mt-3">{t("explore")} <Arrow /></p>
             </article>

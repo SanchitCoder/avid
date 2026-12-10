@@ -1,0 +1,19 @@
+{
+  "key": "KFC / Pizza Hut",
+  "order": 180,
+  "name": "KFC / Pizza Hut",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

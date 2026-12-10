@@ -1,0 +1,17 @@
+{
+  "key": "The Factory",
+  "order": 200,
+  "name": "The Factory",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": []
+}

@@ -1,0 +1,19 @@
+{
+  "key": "KL Tower",
+  "order": 40,
+  "name": "KL Tower",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

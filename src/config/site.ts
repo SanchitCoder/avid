@@ -5,6 +5,7 @@
  * Server-only: client components receive what they need as props.
  */
 import "server-only";
+import { getSettings } from "@/lib/content";
 
 const read = (value: string | undefined, placeholder: `TODO_${string}`): string => value?.trim() || placeholder;
 
@@ -53,8 +54,6 @@ export const siteConfig = {
   },
 
   flags: {
-    /** TODO: client to supply people & photos, then set true and fill src/content/team.ts */
-    showTeam: false,
     /** TODO: client approval of the tagline */
     taglineApproved: false,
     /** TODO: confirm success-fee model with client */
@@ -71,15 +70,30 @@ export const leadWebhook = () => ({
   token: process.env.LEAD_WEBHOOK_TOKEN?.trim() || undefined,
 });
 
-export const publicContact = () => ({
-  email: optional(siteConfig.contact.email),
-  phone: optional(siteConfig.contact.phone),
-  whatsapp: optional(siteConfig.contact.whatsapp),
-  streetAddress: optional(siteConfig.contact.streetAddress),
-  officeHours: optional(siteConfig.contact.officeHours),
+/** Values typed in the CMS win; environment variables are the fallback. */
+export const publicContact = () => {
+  const s = getSettings();
+  return {
+    email: s.email || optional(siteConfig.contact.email),
+    phone: s.phone || optional(siteConfig.contact.phone),
+    whatsapp: s.whatsapp || optional(siteConfig.contact.whatsapp),
+    streetAddress: s.address || optional(siteConfig.contact.streetAddress),
+    officeHours: s.officeHours || optional(siteConfig.contact.officeHours),
+  };
+};
+
+/** The AI assistant is on when a Gemini API key is present. */
+export const chatConfig = () => ({
+  enabled: Boolean(process.env.GEMINI_API_KEY?.trim()),
+  model: process.env.CHAT_MODEL?.trim() || "gemini-3.5-flash-lite",
+  dailyLimit: Number(process.env.CHAT_DAILY_LIMIT) || 500,
 });
 
-export const socialLinks = () =>
-  Object.entries(siteConfig.social)
-    .filter(([, url]) => isSet(url))
-    .map(([label, url]) => ({ label, url }));
+export const socialLinks = () => {
+  const s = getSettings();
+  const fromCms: Record<string, string | null | undefined> = { LinkedIn: s.linkedin, Facebook: s.facebook, Instagram: s.instagram, YouTube: s.youtube };
+  return Object.entries(siteConfig.social).flatMap(([label, fallback]) => {
+    const url = fromCms[label] || optional(fallback);
+    return url ? [{ label, url }] : [];
+  });
+};

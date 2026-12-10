@@ -1,0 +1,19 @@
+{
+  "key": "Ying Yang Restaurant",
+  "order": 220,
+  "name": "Ying Yang Restaurant",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

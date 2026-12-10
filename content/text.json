@@ -1,0 +1,1070 @@
+{
+  "meta": {
+    "siteTitle": {
+      "en": "Avid Partners | Management, retail & real-estate consulting, Kathmandu",
+      "ne": "एभिड पार्टनर्स | व्यवस्थापन, रिटेल र घरजग्गा परामर्श, काठमाडौं"
+    },
+    "siteDescription": {
+      "en": "Kathmandu consulting firm for management, retail, real-estate and hospitality projects. Tailor-made programs, success-based payments and a network from Nepal to New York and Singapore.",
+      "ne": "व्यवस्थापन, रिटेल, घरजग्गा र आतिथ्य आयोजनाका लागि काठमाडौंको परामर्श संस्था। ग्राहकअनुसारका कार्यक्रम, सफलतामा आधारित भुक्तानी र नेपालदेखि न्यूयोर्क र सिंगापुरसम्मको सञ्जाल।"
+    },
+    "homeTitle": {
+      "en": "Management, retail & real-estate consulting in Kathmandu",
+      "ne": "काठमाडौंमा व्यवस्थापन, रिटेल र घरजग्गा परामर्श"
+    },
+    "aboutTitle": {
+      "en": "About",
+      "ne": "हाम्रोबारे"
+    },
+    "aboutDescription": {
+      "en": "Ten-plus years of consulting from Kathmandu: our vision, mission, values and network in Nepal and abroad.",
+      "ne": "काठमाडौंबाट दस वर्षभन्दा बढीको परामर्श: दृष्टिकोण, ध्येय, मूल्य र सञ्जाल।"
+    },
+    "servicesTitle": {
+      "en": "Services",
+      "ne": "सेवाहरू"
+    },
+    "servicesDescription": {
+      "en": "Six services from management consulting to large business setups, each carried through to implementation.",
+      "ne": "व्यवस्थापन परामर्शदेखि ठूला व्यवसाय स्थापनासम्म छ सेवा, कार्यान्वयनसम्म।"
+    },
+    "workTitle": {
+      "en": "Work and portfolio",
+      "ne": "काम र पोर्टफोलियो"
+    },
+    "workDescription": {
+      "en": "Mall projects, national and international clients and retail brand liaison.",
+      "ne": "मल आयोजना, स्वदेशी र विदेशी ग्राहक र रिटेल ब्रान्ड समन्वय।"
+    },
+    "contactTitle": {
+      "en": "Contact and book a consultation",
+      "ne": "सम्पर्क र परामर्श बुकिङ"
+    },
+    "contactDescription": {
+      "en": "Book a consultation with Avid Partners in Kathmandu, or send us an enquiry.",
+      "ne": "काठमाडौंस्थित एभिड पार्टनर्ससँग परामर्श बुक गर्नुहोस् वा सोधपुछ पठाउनुहोस्।"
+    },
+    "testimonialsTitle": {
+      "en": "Testimonials",
+      "ne": "ग्राहकका भनाइ"
+    },
+    "testimonialsDescription": {
+      "en": "What clients say about working with Avid Partners.",
+      "ne": "एभिड पार्टनर्ससँग काम गरेका ग्राहक के भन्छन्।"
+    }
+  },
+  "nav": {
+    "services": {
+      "en": "Services",
+      "ne": "सेवाहरू"
+    },
+    "sectors": {
+      "en": "Sectors",
+      "ne": "क्षेत्रहरू"
+    },
+    "work": {
+      "en": "Work",
+      "ne": "काम"
+    },
+    "about": {
+      "en": "About",
+      "ne": "हाम्रोबारे"
+    },
+    "contact": {
+      "en": "Contact",
+      "ne": "सम्पर्क"
+    },
+    "home": {
+      "en": "Home",
+      "ne": "गृहपृष्ठ"
+    },
+    "book": {
+      "en": "Book a consultation",
+      "ne": "परामर्श बुक गर्नुहोस्"
+    },
+    "menu": {
+      "en": "Menu",
+      "ne": "मेनु"
+    },
+    "close": {
+      "en": "Close",
+      "ne": "बन्द गर्नुहोस्"
+    },
+    "search": {
+      "en": "Search",
+      "ne": "खोज"
+    },
+    "allServices": {
+      "en": "All services",
+      "ne": "सबै सेवा"
+    },
+    "skip": {
+      "en": "Skip to main content",
+      "ne": "मुख्य सामग्रीमा जानुहोस्"
+    },
+    "primary": {
+      "en": "Primary",
+      "ne": "मुख्य"
+    },
+    "language": {
+      "en": "Language",
+      "ne": "भाषा"
+    },
+    "testimonials": {
+      "en": "Testimonials",
+      "ne": "ग्राहकका भनाइ"
+    }
+  },
+  "hero": {
+    "kicker": {
+      "en": "Management, retail & real-estate consulting · Kathmandu",
+      "ne": "व्यवस्थापन, रिटेल र घरजग्गा परामर्श · काठमाडौं"
+    },
+    "sub": {
+      "en": "Every programme is built around one client. Part of our fee is tied to the result. And a network from ten regions of Nepal to ten cities abroad stands behind the work.",
+      "ne": "हरेक कार्यक्रम एक ग्राहकका लागि बन्छ। हाम्रो शुल्कको एक भाग नतिजासँग जोडिन्छ। र नेपालका दस क्षेत्रदेखि विदेशका दस सहरसम्मको सञ्जाल कामको पछाडि छ।"
+    },
+    "primary": {
+      "en": "Book a consultation",
+      "ne": "परामर्श बुक गर्नुहोस्"
+    },
+    "secondary": {
+      "en": "See our work",
+      "ne": "हाम्रो काम हेर्नुहोस्"
+    },
+    "statsLabel": {
+      "en": "Avid Partners in numbers",
+      "ne": "अंकमा एभिड पार्टनर्स"
+    },
+    "place": {
+      "en": "Kathmandu, Nepal",
+      "ne": "काठमाडौं, नेपाल"
+    }
+  },
+  "trust": {
+    "title": {
+      "en": "On the ground with",
+      "ne": "धरातलमा हामीसँग"
+    },
+    "malls": {
+      "en": "Current mall projects",
+      "ne": "हालका मल आयोजना"
+    },
+    "clients": {
+      "en": "Selected clients",
+      "ne": "चयनित ग्राहक"
+    },
+    "pause": {
+      "en": "Pause motion",
+      "ne": "गति रोक्नुहोस्"
+    },
+    "play": {
+      "en": "Resume motion",
+      "ne": "गति सुरु गर्नुहोस्"
+    }
+  },
+  "services": {
+    "kicker": {
+      "en": "What we do",
+      "ne": "हामी के गर्छौं"
+    },
+    "title": {
+      "en": "Six services. One habit: we finish.",
+      "ne": "छ सेवा। एउटै बानी: काम पूरा गर्ने।"
+    },
+    "intro": {
+      "en": "Each engagement is scoped to you and carried past the recommendation into leasing, setup, opening and operations.",
+      "ne": "हरेक काम तपाईंअनुसार तय हुन्छ र सुझावभन्दा अघि लिजिङ, स्थापना, उद्घाटन र सञ्चालनसम्म पुग्छ।"
+    },
+    "view": {
+      "en": "View service",
+      "ne": "सेवा हेर्नुहोस्"
+    }
+  },
+  "why": {
+    "kicker": {
+      "en": "Why Avid",
+      "ne": "किन एभिड"
+    },
+    "title": {
+      "en": "Big-firm rigour, on-the-ground execution, a mid-market price.",
+      "ne": "ठूला संस्थाको गहिराइ, धरातलीय कार्यान्वयन, मध्यम व्यवसायले धान्ने मूल्य।"
+    },
+    "terms": {
+      "en": "What that looks like",
+      "ne": "व्यवहारमा यसको अर्थ"
+    },
+    "program": {
+      "en": "Programme",
+      "ne": "कार्यक्रम"
+    },
+    "programValue": {
+      "en": "Built around your business",
+      "ne": "तपाईंको व्यवसायअनुसार"
+    },
+    "fee": {
+      "en": "Fee",
+      "ne": "शुल्क"
+    },
+    "feeValue": {
+      "en": "Part of it tied to results",
+      "ne": "एक भाग नतिजासँग जोडिएको"
+    },
+    "delivery": {
+      "en": "Delivery",
+      "ne": "कार्य"
+    },
+    "deliveryValue": {
+      "en": "Carried through implementation",
+      "ne": "कार्यान्वयनसम्म"
+    },
+    "price": {
+      "en": "Scale",
+      "ne": "आकार"
+    },
+    "priceValue": {
+      "en": "Scoped for mid-market budgets",
+      "ne": "मध्यम व्यवसायको बजेटअनुसार"
+    },
+    "cta": {
+      "en": "Talk about your fee structure",
+      "ne": "शुल्क संरचनाबारे कुरा गरौँ"
+    }
+  },
+  "network": {
+    "kicker": {
+      "en": "The network",
+      "ne": "सञ्जाल"
+    },
+    "title": {
+      "en": "Kathmandu at the centre.",
+      "ne": "केन्द्रमा काठमाडौं।"
+    },
+    "intro": {
+      "en": "Headquartered in Kathmandu, working across ten regions of Nepal, connected to ten cities abroad.",
+      "ne": "काठमाडौंमा मुख्यालय, नेपालका दस क्षेत्रमा काम, विदेशका दस सहरसँग जोडिएको।"
+    },
+    "nepal": {
+      "en": "Nepal",
+      "ne": "नेपाल"
+    },
+    "world": {
+      "en": "World",
+      "ne": "विश्व"
+    },
+    "nepalCount": {
+      "en": "{count} regions",
+      "ne": "{count} क्षेत्र"
+    },
+    "worldCount": {
+      "en": "{count} global hubs",
+      "ne": "{count} विश्वव्यापी केन्द्र"
+    },
+    "viewLabel": {
+      "en": "Choose map",
+      "ne": "नक्सा छान्नुहोस्"
+    },
+    "listNepal": {
+      "en": "Regions in Nepal",
+      "ne": "नेपालका क्षेत्र"
+    },
+    "listWorld": {
+      "en": "Global hubs, connected to Kathmandu",
+      "ne": "काठमाडौंसँग जोडिएका विश्वव्यापी केन्द्र"
+    },
+    "mapNepal": {
+      "en": "Map of Nepal showing lines from Kathmandu to the other regions",
+      "ne": "काठमाडौंबाट अन्य क्षेत्रसम्म रेखा देखाउने नेपालको नक्सा"
+    },
+    "mapWorld": {
+      "en": "World map showing lines from Kathmandu to our cities abroad",
+      "ne": "काठमाडौंबाट विदेशका सहरसम्म रेखा देखाउने विश्व नक्सा"
+    },
+    "hq": {
+      "en": "Headquarters",
+      "ne": "मुख्यालय"
+    },
+    "zoomOut": {
+      "en": "Zoom out to the world",
+      "ne": "विश्वसम्म फैलाउनुहोस्"
+    },
+    "zoomIn": {
+      "en": "Back to Nepal",
+      "ne": "नेपालमा फर्कनुहोस्"
+    }
+  },
+  "sectors": {
+    "kicker": {
+      "en": "Sectors",
+      "ne": "क्षेत्रहरू"
+    },
+    "title": {
+      "en": "Six sectors we know from the inside of the project.",
+      "ne": "आयोजनाभित्रैबाट बुझेका छ क्षेत्र।"
+    },
+    "explore": {
+      "en": "Explore sector",
+      "ne": "क्षेत्र हेर्नुहोस्"
+    },
+    "capabilities": {
+      "en": "Full capabilities",
+      "ne": "पूर्ण क्षमता"
+    },
+    "relatedServices": {
+      "en": "Services for this sector",
+      "ne": "यस क्षेत्रका सेवा"
+    },
+    "label": {
+      "en": "Sector",
+      "ne": "क्षेत्र"
+    }
+  },
+  "work": {
+    "kicker": {
+      "en": "Featured work",
+      "ne": "चयनित काम"
+    },
+    "title": {
+      "en": "Where the plans meet the pavement.",
+      "ne": "योजना जहाँ धरातलसँग भेटिन्छ।"
+    },
+    "intro": {
+      "en": "Mall projects across Nepal and liaison with retail brands from home and abroad.",
+      "ne": "नेपालभरिका मल आयोजना र स्वदेशी तथा विदेशी रिटेल ब्रान्डसँगको समन्वय।"
+    },
+    "malls": {
+      "en": "Mall projects",
+      "ne": "मल आयोजना"
+    },
+    "brands": {
+      "en": "Retail brand liaison",
+      "ne": "रिटेल ब्रान्ड समन्वय"
+    },
+    "national": {
+      "en": "National clients",
+      "ne": "स्वदेशी ग्राहक"
+    },
+    "international": {
+      "en": "International clients",
+      "ne": "विदेशी ग्राहक"
+    },
+    "retail": {
+      "en": "Retail liaison",
+      "ne": "रिटेल समन्वय"
+    },
+    "all": {
+      "en": "All",
+      "ne": "सबै"
+    },
+    "filter": {
+      "en": "Filter the portfolio",
+      "ne": "पोर्टफोलियो छान्नुहोस्"
+    },
+    "showing": {
+      "en": "{count, plural, one {{shown} entry} other {{shown} entries}} shown",
+      "ne": "{shown} प्रविष्टि देखाइएको"
+    },
+    "full": {
+      "en": "See the full portfolio",
+      "ne": "पूरा पोर्टफोलियो हेर्नुहोस्"
+    },
+    "caseStudy": {
+      "en": "Case study",
+      "ne": "केस स्टडी"
+    },
+    "challenge": {
+      "en": "Challenge",
+      "ne": "चुनौती"
+    },
+    "approach": {
+      "en": "Approach",
+      "ne": "तरिका"
+    },
+    "outcome": {
+      "en": "Outcome",
+      "ne": "नतिजा"
+    },
+    "pageTitle": {
+      "en": "A portfolio built shop floor by shop floor.",
+      "ne": "एक-एक पसल र तलाबाट बनेको पोर्टफोलियो।"
+    },
+    "pageIntro": {
+      "en": "Names we can show today. Detailed case studies will be added as clients approve them.",
+      "ne": "आज देखाउन सकिने नामहरू। ग्राहकको स्वीकृतिपछि विस्तृत केस स्टडी थपिनेछन्।"
+    },
+    "trademarks": {
+      "en": "Names and marks belong to their respective owners.",
+      "ne": "नाम र चिन्ह सम्बन्धित धनीका हुन्।"
+    },
+    "whatWeDid": {
+      "en": "What we did",
+      "ne": "हामीले के गर्यौँ"
+    },
+    "groupFashion": {
+      "en": "Fashion & apparel",
+      "ne": "फेसन र पहिरन"
+    },
+    "groupFood": {
+      "en": "Food & beverage",
+      "ne": "खाद्य र पेय"
+    },
+    "groupLifestyle": {
+      "en": "Beauty, accessories & lifestyle",
+      "ne": "सौन्दर्य, सहायक सामग्री र जीवनशैली"
+    }
+  },
+  "process": {
+    "kicker": {
+      "en": "How an engagement runs",
+      "ne": "काम कसरी चल्छ"
+    },
+    "title": {
+      "en": "We plan it, then we open it with you.",
+      "ne": "योजना बनाउँछौं, अनि सँगै खोल्छौं।"
+    },
+    "output": {
+      "en": "You get",
+      "ne": "तपाईंले पाउने"
+    }
+  },
+  "video": {
+    "kicker": {
+      "en": "In motion",
+      "ne": "गतिमा"
+    },
+    "title": {
+      "en": "See how we work.",
+      "ne": "हामी कसरी काम गर्छौं, हेर्नुहोस्।"
+    },
+    "play": {
+      "en": "Play video",
+      "ne": "भिडियो चलाउनुहोस्"
+    },
+    "pending": {
+      "en": "Video to follow",
+      "ne": "भिडियो चाँडै"
+    },
+    "iframeTitle": {
+      "en": "Avid Partners video",
+      "ne": "एभिड पार्टनर्स भिडियो"
+    }
+  },
+  "cta": {
+    "kicker": {
+      "en": "Start here",
+      "ne": "यहाँबाट सुरु"
+    },
+    "title": {
+      "en": "Bring us the site, the idea or the problem.",
+      "ne": "स्थान, विचार वा समस्या ल्याउनुहोस्।"
+    },
+    "body": {
+      "en": "Tell us a little and we will come back with questions worth answering.",
+      "ne": "थोरै बताउनुहोस्, हामी उत्तर दिन लायक प्रश्नसहित फर्कनेछौं।"
+    },
+    "book": {
+      "en": "Book a consultation",
+      "ne": "परामर्श बुक गर्नुहोस्"
+    },
+    "contact": {
+      "en": "Go to the full enquiry form",
+      "ne": "पूरा सोधपुछ फारममा जानुहोस्"
+    }
+  },
+  "form": {
+    "name": {
+      "en": "Your name",
+      "ne": "तपाईंको नाम"
+    },
+    "company": {
+      "en": "Company",
+      "ne": "कम्पनी"
+    },
+    "role": {
+      "en": "Your role",
+      "ne": "तपाईंको पद"
+    },
+    "email": {
+      "en": "Email",
+      "ne": "इमेल"
+    },
+    "phone": {
+      "en": "Phone",
+      "ne": "फोन"
+    },
+    "country": {
+      "en": "Country",
+      "ne": "देश"
+    },
+    "service": {
+      "en": "Service of interest",
+      "ne": "इच्छित सेवा"
+    },
+    "budget": {
+      "en": "Budget band",
+      "ne": "बजेट श्रेणी"
+    },
+    "message": {
+      "en": "Message",
+      "ne": "सन्देश"
+    },
+    "optional": {
+      "en": "optional",
+      "ne": "ऐच्छिक"
+    },
+    "choose": {
+      "en": "Choose one",
+      "ne": "एउटा छान्नुहोस्"
+    },
+    "unsure": {
+      "en": "Not sure yet",
+      "ne": "अझै निश्चित छैन"
+    },
+    "send": {
+      "en": "Send enquiry",
+      "ne": "सोधपुछ पठाउनुहोस्"
+    },
+    "sending": {
+      "en": "Sending…",
+      "ne": "पठाउँदै…"
+    },
+    "consent": {
+      "en": "By sending this form you agree to our",
+      "ne": "फारम पठाएर तपाईं हाम्रो नीतिमा सहमत हुनुहुन्छ:"
+    },
+    "privacy": {
+      "en": "Privacy Policy",
+      "ne": "गोपनीयता नीति"
+    },
+    "successTitle": {
+      "en": "Thank you. Your enquiry is in.",
+      "ne": "धन्यवाद। तपाईंको सोधपुछ प्राप्त भयो।"
+    },
+    "successBody": {
+      "en": "We have received your details.",
+      "ne": "तपाईंको विवरण हामीले पायौँ।"
+    },
+    "errorSummary": {
+      "en": "Please correct the highlighted fields.",
+      "ne": "कृपया देखाइएका फिल्ड सच्याउनुहोस्।"
+    },
+    "failed": {
+      "en": "Something went wrong and your enquiry was not sent. Please try again.",
+      "ne": "केही गडबड भयो र सोधपुछ पठाइएन। फेरि प्रयास गर्नुहोस्।"
+    },
+    "rate": {
+      "en": "Too many attempts. Please wait a few minutes and try again.",
+      "ne": "धेरै पटक प्रयास भयो। केही मिनेटपछि फेरि प्रयास गर्नुहोस्।"
+    },
+    "unconfigured": {
+      "en": "Online enquiries are not connected yet, so your message was not sent.",
+      "ne": "अनलाइन सोधपुछ अझै जोडिएको छैन, त्यसैले सन्देश पठाइएन।"
+    },
+    "alternative": {
+      "en": "You can reach us directly:",
+      "ne": "सिधै सम्पर्क गर्न सक्नुहुन्छ:"
+    },
+    "errors": {
+      "required": {
+        "en": "This field is required.",
+        "ne": "यो फिल्ड आवश्यक छ।"
+      },
+      "email": {
+        "en": "Enter a valid email address.",
+        "ne": "मान्य इमेल ठेगाना लेख्नुहोस्।"
+      },
+      "phone": {
+        "en": "Enter a valid phone number.",
+        "ne": "मान्य फोन नम्बर लेख्नुहोस्।"
+      },
+      "short": {
+        "en": "Please add a little more detail (at least 10 characters).",
+        "ne": "अलि बढी विवरण लेख्नुहोस् (कम्तीमा १० अक्षर)।"
+      },
+      "long": {
+        "en": "This is too long.",
+        "ne": "यो धेरै लामो भयो।"
+      },
+      "choose": {
+        "en": "Choose an option.",
+        "ne": "एउटा विकल्प छान्नुहोस्।"
+      }
+    },
+    "mobile": {
+      "en": "Mobile number",
+      "ne": "मोबाइल नम्बर"
+    },
+    "telephone": {
+      "en": "Telephone",
+      "ne": "टेलिफोन"
+    }
+  },
+  "popup": {
+    "title": {
+      "en": "Before you go: have a site or an idea in mind?",
+      "ne": "जानुअघि: कुनै स्थान वा विचार मनमा छ?"
+    },
+    "body": {
+      "en": "Leave your details and tell us what you are planning.",
+      "ne": "आफ्नो विवरण छोडेर के योजना गर्दै हुनुहुन्छ बताउनुहोस्।"
+    },
+    "bodyLink": {
+      "en": "Book a consultation and tell us what you are planning.",
+      "ne": "परामर्श बुक गरेर के योजना गर्दै हुनुहुन्छ बताउनुहोस्।"
+    },
+    "dismiss": {
+      "en": "No thanks",
+      "ne": "पर्दैन"
+    },
+    "close": {
+      "en": "Close this window",
+      "ne": "यो झ्याल बन्द गर्नुहोस्"
+    }
+  },
+  "contact": {
+    "kicker": {
+      "en": "Contact",
+      "ne": "सम्पर्क"
+    },
+    "title": {
+      "en": "Tell us what you are building.",
+      "ne": "के बनाउँदै हुनुहुन्छ, बताउनुहोस्।"
+    },
+    "intro": {
+      "en": "Send an enquiry, book a time, or find us in Kathmandu.",
+      "ne": "सोधपुछ पठाउनुहोस्, समय बुक गर्नुहोस् वा काठमाडौंमा भेट्नुहोस्।"
+    },
+    "formTitle": {
+      "en": "Enquiry",
+      "ne": "सोधपुछ"
+    },
+    "bookingTitle": {
+      "en": "Book an appointment",
+      "ne": "भेटघाट बुक गर्नुहोस्"
+    },
+    "bookingFrame": {
+      "en": "Appointment booking calendar",
+      "ne": "भेटघाट बुकिङ क्यालेन्डर"
+    },
+    "bookingOpen": {
+      "en": "Open the calendar in a new tab",
+      "ne": "क्यालेन्डर नयाँ ट्याबमा खोल्नुहोस्"
+    },
+    "bookingLoad": {
+      "en": "The calendar loads as you reach it.",
+      "ne": "यहाँ पुग्दा क्यालेन्डर लोड हुन्छ।"
+    },
+    "directTitle": {
+      "en": "Reach us directly",
+      "ne": "सिधै सम्पर्क"
+    },
+    "officeTitle": {
+      "en": "Kathmandu office",
+      "ne": "काठमाडौं कार्यालय"
+    },
+    "mapFrame": {
+      "en": "Map showing the Avid Partners office in Kathmandu",
+      "ne": "काठमाडौंस्थित एभिड पार्टनर्स कार्यालय देखाउने नक्सा"
+    },
+    "mapPending": {
+      "en": "Exact office address to be confirmed.",
+      "ne": "कार्यालयको ठ्याक्कै ठेगाना पुष्टि हुन बाँकी।"
+    },
+    "mapLink": {
+      "en": "Open Kathmandu in Google Maps",
+      "ne": "Google Maps मा काठमाडौं खोल्नुहोस्"
+    },
+    "email": {
+      "en": "Email",
+      "ne": "इमेल"
+    },
+    "phone": {
+      "en": "Phone",
+      "ne": "फोन"
+    },
+    "whatsapp": {
+      "en": "WhatsApp",
+      "ne": "WhatsApp"
+    },
+    "address": {
+      "en": "Address",
+      "ne": "ठेगाना"
+    },
+    "hours": {
+      "en": "Office hours",
+      "ne": "कार्यालय समय"
+    },
+    "hoursPending": {
+      "en": "To be confirmed",
+      "ne": "पुष्टि हुन बाँकी"
+    },
+    "timeNow": {
+      "en": "Time in Kathmandu now",
+      "ne": "अहिले काठमाडौंको समय"
+    },
+    "pending": {
+      "en": "To be confirmed",
+      "ne": "पुष्टि हुन बाँकी"
+    },
+    "toForm": {
+      "en": "Go to the enquiry form",
+      "ne": "सोधपुछ फारममा जानुहोस्"
+    },
+    "whatsappShort": {
+      "en": "WhatsApp",
+      "ne": "WhatsApp"
+    }
+  },
+  "about": {
+    "kicker": {
+      "en": "About Avid Partners",
+      "ne": "एभिड पार्टनर्सबारे"
+    },
+    "title": {
+      "en": "Kathmandu-born. Globally networked.",
+      "ne": "काठमाडौंमा जन्मेको। विश्वसँग जोडिएको।"
+    },
+    "story": {
+      "en": "The firm",
+      "ne": "संस्था"
+    },
+    "vision": {
+      "en": "Vision",
+      "ne": "दृष्टिकोण"
+    },
+    "mission": {
+      "en": "Mission",
+      "ne": "ध्येय"
+    },
+    "values": {
+      "en": "Core values",
+      "ne": "मूल मूल्य"
+    },
+    "valuesTitle": {
+      "en": "Four things we hold to.",
+      "ne": "हामी अडिग रहने चार कुरा।"
+    },
+    "team": {
+      "en": "Team",
+      "ne": "टोली"
+    },
+    "years": {
+      "en": "10+ years in practice",
+      "ne": "१०+ वर्षको अनुभव"
+    }
+  },
+  "servicePage": {
+    "kicker": {
+      "en": "Service",
+      "ne": "सेवा"
+    },
+    "problem": {
+      "en": "The problem",
+      "ne": "समस्या"
+    },
+    "included": {
+      "en": "What is included",
+      "ne": "के-के समावेश छ"
+    },
+    "how": {
+      "en": "How we work",
+      "ne": "हाम्रो काम गर्ने तरिका"
+    },
+    "sectors": {
+      "en": "Relevant sectors",
+      "ne": "सम्बन्धित क्षेत्र"
+    },
+    "portfolio": {
+      "en": "From our portfolio",
+      "ne": "हाम्रो पोर्टफोलियोबाट"
+    },
+    "portfolioNote": {
+      "en": "Selected names from our portfolio in related fields.",
+      "ne": "सम्बन्धित विधाका हाम्रा पोर्टफोलियोका चयनित नाम।"
+    },
+    "faq": {
+      "en": "Questions we are asked",
+      "ne": "प्रायः सोधिने प्रश्न"
+    },
+    "others": {
+      "en": "Other services",
+      "ne": "अन्य सेवा"
+    }
+  },
+  "overview": {
+    "kicker": {
+      "en": "Services",
+      "ne": "सेवाहरू"
+    },
+    "title": {
+      "en": "From first study to opening day.",
+      "ne": "पहिलो अध्ययनदेखि उद्घाटनसम्म।"
+    },
+    "intro": {
+      "en": "Six core services, each tailor-made, each carried into implementation.",
+      "ne": "छ मुख्य सेवा, हरेक ग्राहकअनुसार, हरेक कार्यान्वयनसम्म।"
+    },
+    "wider": {
+      "en": "Wider capability index",
+      "ne": "विस्तृत क्षमता सूची"
+    }
+  },
+  "footer": {
+    "services": {
+      "en": "Services",
+      "ne": "सेवाहरू"
+    },
+    "firm": {
+      "en": "Firm",
+      "ne": "संस्था"
+    },
+    "network": {
+      "en": "Offices & partners",
+      "ne": "कार्यालय र साझेदार"
+    },
+    "nepal": {
+      "en": "Nepal",
+      "ne": "नेपाल"
+    },
+    "global": {
+      "en": "Global",
+      "ne": "विश्वव्यापी"
+    },
+    "contact": {
+      "en": "Contact",
+      "ne": "सम्पर्क"
+    },
+    "social": {
+      "en": "Follow",
+      "ne": "पछ्याउनुहोस्"
+    },
+    "legal": {
+      "en": "Legal",
+      "ne": "कानुनी"
+    },
+    "privacy": {
+      "en": "Privacy Policy",
+      "ne": "गोपनीयता नीति"
+    },
+    "terms": {
+      "en": "Terms of Use",
+      "ne": "प्रयोगका सर्त"
+    },
+    "cookies": {
+      "en": "Cookie Policy",
+      "ne": "कुकी नीति"
+    },
+    "cookieSettings": {
+      "en": "Cookie settings",
+      "ne": "कुकी सेटिङ"
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "ne": "सर्वाधिकार सुरक्षित।"
+    },
+    "feed": {
+      "en": "Latest from our channels",
+      "ne": "हाम्रा च्यानलबाट ताजा"
+    },
+    "follow": {
+      "en": "Follow us",
+      "ne": "हामीलाई पछ्याउनुहोस्"
+    }
+  },
+  "search": {
+    "title": {
+      "en": "Search the site",
+      "ne": "साइटमा खोज्नुहोस्"
+    },
+    "placeholder": {
+      "en": "Search services, sectors, clients…",
+      "ne": "सेवा, क्षेत्र, ग्राहक खोज्नुहोस्…"
+    },
+    "empty": {
+      "en": "Nothing matched. Try “mall”, “hotel” or “Pokhara”.",
+      "ne": "केही भेटिएन। “मल”, “होटल” वा “पोखरा” प्रयास गर्नुहोस्।"
+    },
+    "loading": {
+      "en": "Loading…",
+      "ne": "लोड हुँदै…"
+    },
+    "error": {
+      "en": "Search could not load. Please try again.",
+      "ne": "खोज लोड हुन सकेन। फेरि प्रयास गर्नुहोस्।"
+    },
+    "hint": {
+      "en": "↑ ↓ to move · Enter to open · Esc to close",
+      "ne": "↑ ↓ सार्न · Enter खोल्न · Esc बन्द गर्न"
+    },
+    "results": {
+      "en": "{count, plural, one {{shown} result} other {{shown} results}}",
+      "ne": "{shown} नतिजा"
+    },
+    "pages": {
+      "en": "Page",
+      "ne": "पृष्ठ"
+    },
+    "service": {
+      "en": "Service",
+      "ne": "सेवा"
+    },
+    "sector": {
+      "en": "Sector",
+      "ne": "क्षेत्र"
+    },
+    "portfolio": {
+      "en": "Portfolio",
+      "ne": "पोर्टफोलियो"
+    }
+  },
+  "consent": {
+    "title": {
+      "en": "Cookies for analytics",
+      "ne": "विश्लेषणका लागि कुकी"
+    },
+    "body": {
+      "en": "We would like to use analytics cookies to see how the site is used. Nothing loads unless you accept.",
+      "ne": "साइट कसरी प्रयोग हुन्छ बुझ्न हामी विश्लेषण कुकी प्रयोग गर्न चाहन्छौँ। स्वीकार नगरी केही लोड हुँदैन।"
+    },
+    "accept": {
+      "en": "Accept",
+      "ne": "स्वीकार"
+    },
+    "decline": {
+      "en": "Decline",
+      "ne": "अस्वीकार"
+    },
+    "policy": {
+      "en": "Cookie Policy",
+      "ne": "कुकी नीति"
+    }
+  },
+  "whatsapp": {
+    "label": {
+      "en": "Message us on WhatsApp",
+      "ne": "WhatsApp मा सन्देश पठाउनुहोस्"
+    },
+    "prefill": {
+      "en": "Hello Avid Partners, I would like to discuss a project.",
+      "ne": "नमस्ते एभिड पार्टनर्स, म एउटा आयोजनाबारे कुरा गर्न चाहन्छु।"
+    }
+  },
+  "legal": {
+    "kicker": {
+      "en": "Legal",
+      "ne": "कानुनी"
+    },
+    "draft": {
+      "en": "Draft template pending legal review.",
+      "ne": "कानुनी समीक्षा बाँकी रहेको मस्यौदा।"
+    }
+  },
+  "notFound": {
+    "code": {
+      "en": "404",
+      "ne": "४०४"
+    },
+    "title": {
+      "en": "This plot has not been built on.",
+      "ne": "यो जग्गामा केही बनेको छैन।"
+    },
+    "body": {
+      "en": "The page you were looking for is not here. These are:",
+      "ne": "तपाईंले खोजेको पृष्ठ यहाँ छैन। यी चाहिँ छन्:"
+    }
+  },
+  "breadcrumb": {
+    "en": "Breadcrumb",
+    "ne": "ब्रेडक्रम्ब"
+  },
+  "consult": {
+    "title": {
+      "en": "Book a consultation",
+      "ne": "परामर्श बुक गर्नुहोस्"
+    },
+    "intro": {
+      "en": "Leave your details and a short message, and we will get back to you.",
+      "ne": "आफ्नो विवरण र छोटो सन्देश छोड्नुहोस्, हामी सम्पर्क गर्नेछौं।"
+    },
+    "close": {
+      "en": "Close this form",
+      "ne": "यो फारम बन्द गर्नुहोस्"
+    },
+    "sectionBody": {
+      "en": "Tell us who you are and what you have in mind. We will arrange the time with you.",
+      "ne": "तपाईं को हुनुहुन्छ र के सोच्दै हुनुहुन्छ बताउनुहोस्। समय हामी तपाईंसँग मिलाउनेछौं।"
+    }
+  },
+  "testimonials": {
+    "kicker": {
+      "en": "Testimonials",
+      "ne": "ग्राहकका भनाइ"
+    },
+    "title": {
+      "en": "In our clients’ words.",
+      "ne": "हाम्रा ग्राहकका शब्दमा।"
+    },
+    "intro": {
+      "en": "Pictures and short films from the people we have worked with.",
+      "ne": "हामीसँग काम गरेका मानिसका तस्बिर र छोटा भिडियो।"
+    },
+    "empty": {
+      "en": "Client stories will appear here.",
+      "ne": "ग्राहकका अनुभव यहाँ देखिनेछन्।"
+    },
+    "watch": {
+      "en": "Watch the video",
+      "ne": "भिडियो हेर्नुहोस्"
+    }
+  },
+  "chat": {
+    "open": {
+      "en": "Ask Avid",
+      "ne": "एभिडलाई सोध्नुहोस्"
+    },
+    "title": {
+      "en": "Avid assistant",
+      "ne": "एभिड सहायक"
+    },
+    "close": {
+      "en": "Close chat",
+      "ne": "च्याट बन्द गर्नुहोस्"
+    },
+    "input": {
+      "en": "Your message",
+      "ne": "तपाईंको सन्देश"
+    },
+    "placeholder": {
+      "en": "Ask in English or नेपाली…",
+      "ne": "नेपाली वा English मा सोध्नुहोस्…"
+    },
+    "send": {
+      "en": "Send",
+      "ne": "पठाउनुहोस्"
+    },
+    "typing": {
+      "en": "Writing a reply…",
+      "ne": "जवाफ लेख्दै…"
+    },
+    "notice": {
+      "en": "This is an AI assistant and can make mistakes. A summary of this chat is sent to the Avid Partners team so they can follow up.",
+      "ne": "यो एआई सहायक हो र गल्ती गर्न सक्छ। सम्पर्क गर्न सकियोस् भनेर यस कुराकानीको सारांश एभिड पार्टनर्सको टोलीलाई पठाइन्छ।"
+    },
+    "error": {
+      "en": "I could not reply just now. Please try again, or use the consultation form.",
+      "ne": "अहिले जवाफ दिन सकिएन। फेरि प्रयास गर्नुहोस् वा परामर्श फारम प्रयोग गर्नुहोस्।"
+    },
+    "limit": {
+      "en": "We have reached the chat limit for now. Please use the consultation form.",
+      "ne": "अहिलेका लागि च्याट सीमा पुग्यो। कृपया परामर्श फारम प्रयोग गर्नुहोस्।"
+    },
+    "you": {
+      "en": "You",
+      "ne": "तपाईं"
+    },
+    "assistant": {
+      "en": "Assistant",
+      "ne": "सहायक"
+    }
+  }
+}

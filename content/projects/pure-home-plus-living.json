@@ -1,0 +1,19 @@
+{
+  "key": "Pure Home + Living",
+  "order": 490,
+  "name": "Pure Home + Living",
+  "category": "retail",
+  "group": "lifestyle",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

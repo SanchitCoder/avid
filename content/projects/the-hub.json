@@ -1,0 +1,19 @@
+{
+  "key": "The Hub",
+  "order": 60,
+  "name": "The Hub",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "Narayanghat",
+    "ne": "नारायणघाट"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

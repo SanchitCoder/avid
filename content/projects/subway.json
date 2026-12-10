@@ -1,0 +1,19 @@
+{
+  "key": "Subway",
+  "order": 500,
+  "name": "Subway",
+  "category": "retail",
+  "group": "food",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

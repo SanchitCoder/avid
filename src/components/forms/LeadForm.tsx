@@ -11,19 +11,21 @@ export type Option = { value: string; label: string };
 export type DirectContact = { email?: string; phone?: string };
 
 type Props = {
-  source: "contact" | "popup" | "cta-band";
-  services: Option[];
+  source: "consultation" | "contact" | "popup" | "cta-band";
+  services?: Option[];
   budgets?: Option[];
   contact?: DirectContact;
   defaultService?: string;
+  onSuccess?: () => void;
 };
 
-export function LeadForm({ source, services, budgets = [], contact, defaultService = "" }: Props) {
+export function LeadForm({ source, services = [], budgets = [], contact, defaultService = "", onSuccess }: Props) {
   const t = useTranslations("form");
   const locale = useLocale();
   const pathname = usePathname();
   const id = useId();
   const full = source === "contact";
+  const booking = source === "consultation";
   const [state, action, pending] = useActionState<LeadState, FormData>(submitLead, { status: "idle" });
   const form = useRef<HTMLFormElement>(null);
   const done = useRef<HTMLDivElement>(null);
@@ -32,10 +34,11 @@ export function LeadForm({ source, services, budgets = [], contact, defaultServi
     if (state.status === "success") {
       done.current?.focus();
       track("form_submit", { source });
+      onSuccess?.();
     } else if (state.status === "invalid") {
       form.current?.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus();
     }
-  }, [state, source]);
+  }, [state, source, onSuccess]);
 
   if (state.status === "success") {
     return (
@@ -106,13 +109,24 @@ export function LeadForm({ source, services, budgets = [], contact, defaultServi
       </div>
       {field("name", { required: true, autoComplete: "name" })}
       {field("email", { required: true, type: "email", autoComplete: "email" })}
-      {full && field("company", { autoComplete: "organization" })}
-      {full && field("role", { autoComplete: "organization-title" })}
-      {field("phone", { type: "tel", autoComplete: "tel", wide: !full })}
-      {full && field("country", { required: true, autoComplete: "country-name" })}
-      {field("service", { required: full, options: serviceOptions, wide: !full })}
-      {full && field("budget", { required: true, options: budgets })}
-      {field("message", { required: full, area: true, wide: true })}
+      {booking ? (
+        <>
+          {field("mobile", { required: true, type: "tel", autoComplete: "tel" })}
+          {field("telephone", { type: "tel" })}
+          {field("country", { required: true, autoComplete: "country-name", wide: true })}
+          {field("message", { required: true, area: true, wide: true })}
+        </>
+      ) : (
+        <>
+          {full && field("company", { autoComplete: "organization" })}
+          {full && field("role", { autoComplete: "organization-title" })}
+          {field("phone", { type: "tel", autoComplete: "tel", wide: !full })}
+          {full && field("country", { required: true, autoComplete: "country-name" })}
+          {field("service", { required: full, options: serviceOptions, wide: !full })}
+          {full && field("budget", { required: true, options: budgets })}
+          {field("message", { required: full, area: true, wide: true })}
+        </>
+      )}
       <div className="sm:col-span-2">
         <div role="alert">
           {state.status === "invalid" && <p className="error mb-4">{t("errorSummary")}</p>}

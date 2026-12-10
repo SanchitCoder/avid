@@ -1,0 +1,234 @@
+{
+  "key": "Large Business Setups",
+  "order": 60,
+  "name": {
+    "en": "Large Business Setups",
+    "ne": "ठूला व्यवसाय स्थापना"
+  },
+  "line": {
+    "en": "Malls, hospitals and complex ventures, from concept to commissioning.",
+    "ne": "मल, अस्पताल र जटिल उद्यम, अवधारणादेखि कमिसनिङसम्म।"
+  },
+  "headline": {
+    "en": "Big setups fail in the handovers. We manage the handovers.",
+    "ne": "ठूला आयोजना हस्तान्तरणमै अड्किन्छन्। हामी त्यही सम्हाल्छौं।"
+  },
+  "intro": {
+    "en": "For developers and groups building something with many moving parts: planning, procurement, commissioning, operations and joint-development partners.",
+    "ne": "धेरै पक्ष भएका आयोजना बनाउने विकासकर्ता र समूहका लागि: योजना, खरिद, कमिसनिङ, सञ्चालन र संयुक्त विकास साझेदार।"
+  },
+  "image": "/uploads/services/large-business-setups/image.jpg",
+  "imageAlt": {
+    "en": "Tower cranes working on top of a high-rise building under construction",
+    "ne": "निर्माणाधीन अग्लो भवनमाथि काम गरिरहेका टावर क्रेन"
+  },
+  "problemTitle": {
+    "en": "Twenty contractors, no single owner of opening day.",
+    "ne": "बीस ठेकेदार, तर उद्घाटनको जिम्मा कसैको होइन।"
+  },
+  "problemBody": {
+    "en": "Design, construction, equipment, hiring and operations are bought separately and meet too late. Delay and rework are the price.",
+    "ne": "डिजाइन, निर्माण, उपकरण, भर्ना र सञ्चालन अलग-अलग किनिन्छन् र ढिलो भेटिन्छन्। मूल्य हो ढिलाइ र दोहोर्‍याउनुपर्ने काम।"
+  },
+  "problemPoints": [
+    {
+      "en": "Operating requirements discovered after construction",
+      "ne": "निर्माणपछि मात्र थाहा हुने सञ्चालन आवश्यकता"
+    },
+    {
+      "en": "Equipment and fit-out ordered out of sequence",
+      "ne": "क्रम बिग्रेको उपकरण र फिट-आउट खरिद"
+    },
+    {
+      "en": "No transition plan from project team to operators",
+      "ne": "आयोजना टोलीबाट सञ्चालकसम्म संक्रमण योजना नहुनु"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Plan",
+        "ne": "योजना"
+      },
+      "items": [
+        {
+          "en": "Clinical visioning",
+          "ne": "क्लिनिकल दृष्टिकोण निर्माण"
+        },
+        {
+          "en": "Hospital planning & design",
+          "ne": "अस्पताल योजना र डिजाइन"
+        },
+        {
+          "en": "Pre-design / pre-construction consulting",
+          "ne": "डिजाइन र निर्माणपूर्व परामर्श"
+        },
+        {
+          "en": "Concept development",
+          "ne": "अवधारणा विकास"
+        },
+        {
+          "en": "Financial projections",
+          "ne": "वित्तीय प्रक्षेपण"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Build",
+        "ne": "निर्माण"
+      },
+      "items": [
+        {
+          "en": "Procurement & execution",
+          "ne": "खरिद र कार्यान्वयन"
+        },
+        {
+          "en": "Medical equipment planning & procurement",
+          "ne": "चिकित्सा उपकरण योजना र खरिद"
+        },
+        {
+          "en": "Project monitoring",
+          "ne": "आयोजना अनुगमन"
+        },
+        {
+          "en": "Retail fit-out management",
+          "ne": "रिटेल फिट-आउट व्यवस्थापन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Commission & operate",
+        "ne": "कमिसनिङ र सञ्चालन"
+      },
+      "items": [
+        {
+          "en": "Pre-operational consulting",
+          "ne": "सञ्चालनपूर्व परामर्श"
+        },
+        {
+          "en": "Hospital commissioning & start-up",
+          "ne": "अस्पताल कमिसनिङ र सुरुवात"
+        },
+        {
+          "en": "Transition management",
+          "ne": "संक्रमण व्यवस्थापन"
+        },
+        {
+          "en": "Hospital operations management",
+          "ne": "अस्पताल सञ्चालन व्यवस्थापन"
+        },
+        {
+          "en": "Asset & facilities management",
+          "ne": "सम्पत्ति र सुविधा व्यवस्थापन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Capital & partners",
+        "ne": "पुँजी र साझेदार"
+      },
+      "items": [
+        {
+          "en": "Joint-development options with domestic & international mall developers",
+          "ne": "स्वदेशी र अन्तर्राष्ट्रिय मल विकासकर्तासँग संयुक्त विकास विकल्प"
+        },
+        {
+          "en": "Joint-development strategy",
+          "ne": "संयुक्त विकास रणनीति"
+        },
+        {
+          "en": "Single-asset sale for upcoming and operational malls",
+          "ne": "आगामी र सञ्चालित मलको एकल सम्पत्ति बिक्री"
+        },
+        {
+          "en": "Sale of partially leased mall space",
+          "ne": "आंशिक रूपमा भाडामा गएको मल क्षेत्रको बिक्री"
+        }
+      ]
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Define the finished thing",
+        "ne": "अन्तिम स्वरूप परिभाषित गर्ने"
+      },
+      "body": {
+        "en": "What operates on day one, for whom, and what it must earn.",
+        "ne": "पहिलो दिन के, कसका लागि चल्छ र कति कमाउनुपर्छ।"
+      }
+    },
+    {
+      "title": {
+        "en": "Build one programme",
+        "ne": "एउटै कार्यक्रम"
+      },
+      "body": {
+        "en": "Design, procurement, hiring and operations on a single schedule.",
+        "ne": "डिजाइन, खरिद, भर्ना र सञ्चालन एउटै तालिकामा।"
+      }
+    },
+    {
+      "title": {
+        "en": "Monitor and unblock",
+        "ne": "अनुगमन र अवरोध हटाउने"
+      },
+      "body": {
+        "en": "Progress is checked on site and decisions are pushed to the person who can make them.",
+        "ne": "प्रगति स्थलमै जाँचिन्छ र निर्णय सही व्यक्तिसम्म पुर्‍याइन्छ।"
+      }
+    },
+    {
+      "title": {
+        "en": "Commission and transfer",
+        "ne": "कमिसनिङ र हस्तान्तरण"
+      },
+      "body": {
+        "en": "Start-up, training and a managed transition to your operating team.",
+        "ne": "सुरुवात, तालिम र सञ्चालन टोलीमा व्यवस्थित हस्तान्तरण।"
+      }
+    }
+  ],
+  "sectors": [
+    "healthcare",
+    "retail",
+    "hospitality",
+    "residential"
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do you advise on hospital projects?",
+        "ne": "के अस्पताल आयोजनामा सल्लाह दिनुहुन्छ?"
+      },
+      "a": {
+        "en": "Yes: clinical visioning, planning and design, equipment planning and procurement, commissioning, operations, training and quality consulting.",
+        "ne": "हो: क्लिनिकल दृष्टिकोण, योजना र डिजाइन, उपकरण योजना र खरिद, कमिसनिङ, सञ्चालन, तालिम र गुणस्तर परामर्श।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can you find a joint-development partner?",
+        "ne": "के संयुक्त विकास साझेदार खोज्न सक्नुहुन्छ?"
+      },
+      "a": {
+        "en": "Retail capital markets and landowner representation include joint-development options and strategy, including domestic and international mall developers.",
+        "ne": "रिटेल पुँजी बजार र जग्गाधनी प्रतिनिधित्वमा स्वदेशी तथा अन्तर्राष्ट्रिय मल विकासकर्तासहित संयुक्त विकास विकल्प र रणनीति पर्छन्।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do success-based payments work?",
+        "ne": "सफलतामा आधारित भुक्तानी कसरी काम गर्छ?"
+      },
+      "a": {
+        "en": "Part of our fee is tied to results. What counts as a result, and how it is measured, is worked out for your engagement before the work begins.",
+        "ne": "हाम्रो शुल्कको एक भाग नतिजासँग जोडिएको हुन्छ। नतिजा के मानिने र कसरी मापन गर्ने भन्ने काम सुरु हुनुअघि तपाईंको कामअनुसार तय गरिन्छ।"
+      }
+    }
+  ],
+  "gallery": []
+}

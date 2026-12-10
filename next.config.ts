@@ -5,6 +5,10 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Stops `next dev` writing agent-instruction files into the repository.
+  agentRules: false,
+  // Pages and server actions read content/ from disk, so ship it with them.
+  outputFileTracingIncludes: { "/*": ["./content/**/*"] },
   images: {
     formats: ["image/avif", "image/webp"],
     qualities: [60, 75],

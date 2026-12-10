@@ -1,0 +1,19 @@
+{
+  "key": "The International Club",
+  "order": 170,
+  "name": "The International Club",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "Kathmandu Recreation Center",
+    "ne": "काठमाडौं रिक्रिएसन सेन्टर"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

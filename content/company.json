@@ -1,0 +1,207 @@
+{
+  "story": [
+    {
+      "en": "Avid Partners is a management, retail and real-estate consulting firm headquartered in Kathmandu, with more than ten years in operation. Our clients are in Nepal and abroad: store owners, restaurateurs, mall developers, institutions and large business groups.",
+      "ne": "एभिड पार्टनर्स काठमाडौंमा मुख्यालय रहेको, दस वर्षभन्दा बढीदेखि सञ्चालित व्यवस्थापन, रिटेल तथा घरजग्गा परामर्श संस्था हो। हाम्रा ग्राहक नेपाल र विदेश दुवैमा छन्: पसल धनी, रेस्टुरेन्ट सञ्चालक, मल विकासकर्ता, संस्था र ठूला व्यावसायिक समूह।"
+    },
+    {
+      "en": "We were built to close a gap. Mid-market businesses need big-firm rigour at a price they can afford, and they need someone who will still be there when the plan has to be carried out in Narayanghat or Biratnagar.",
+      "ne": "हामी एउटा खाडल पूर्ति गर्न बनेका हौँ। मध्यम व्यवसायलाई ठूला परामर्श संस्थाको जस्तो गहिराइ धान्न सक्ने मूल्यमा चाहिन्छ, र नारायणघाट वा विराटनगरमा योजना लागू गर्ने बेला पनि साथ रहने साझेदार चाहिन्छ।"
+    },
+    {
+      "en": "So we combine a network that reaches ten cities abroad, from New York to Singapore, with execution on the ground across ten regions of Nepal.",
+      "ne": "त्यसैले हामी न्यूयोर्कदेखि सिंगापुरसम्म विदेशका दस सहरमा पुग्ने सञ्जाललाई नेपालका दस क्षेत्रको धरातलीय कार्यान्वयनसँग जोड्छौं।"
+    }
+  ],
+  "vision": {
+    "en": "To be the world's preferred consulting firm, providing the most creative and innovative services on a consistent basis. To be the best at what we do.",
+    "ne": "निरन्तर रूपमा सबैभन्दा रचनात्मक र नवीन सेवा दिँदै विश्वको रोजाइको परामर्श संस्था बन्ने। आफ्नो काममा सर्वोत्कृष्ट हुने।"
+  },
+  "mission": {
+    "en": "To mobilise and deliver our knowledge, resources and talent, networked throughout the world, so our clients can make the right decisions.",
+    "ne": "विश्वभर सञ्जालमा रहेको हाम्रो ज्ञान, स्रोत र प्रतिभा परिचालन गरी ग्राहकलाई सही निर्णय लिन सक्षम बनाउने।"
+  },
+  "values": [
+    {
+      "title": {
+        "en": "Integrity & Respect",
+        "ne": "इमानदारी र सम्मान"
+      },
+      "body": {
+        "en": "Our foremost standards of conduct.",
+        "ne": "हाम्रो आचरणका सर्वोपरि मापदण्ड।"
+      }
+    },
+    {
+      "title": {
+        "en": "Collaboration & Trust",
+        "ne": "सहकार्य र विश्वास"
+      },
+      "body": {
+        "en": "A culture of collaboration, trust and shared information.",
+        "ne": "सहकार्य, विश्वास र साझा जानकारीको संस्कृति।"
+      }
+    },
+    {
+      "title": {
+        "en": "Confidence",
+        "ne": "आत्मविश्वास"
+      },
+      "body": {
+        "en": "Confidence in each other to deliver the most creative and innovative services.",
+        "ne": "सबैभन्दा रचनात्मक र नवीन सेवा दिन एकअर्कामाथिको भरोसा।"
+      }
+    },
+    {
+      "title": {
+        "en": "Mentorship",
+        "ne": "मेन्टरसिप"
+      },
+      "body": {
+        "en": "Attracting and developing the most talented professionals.",
+        "ne": "सबैभन्दा प्रतिभावान् पेशेवर आकर्षित र विकास गर्ने।"
+      }
+    }
+  ],
+  "usps": {
+    "tailor": {
+      "title": {
+        "en": "Tailor-made programs",
+        "ne": "ग्राहकअनुसारका कार्यक्रम"
+      },
+      "statement": {
+        "en": "No off-the-shelf frameworks.",
+        "ne": "तयारी ढाँचा होइन।"
+      },
+      "body": {
+        "en": "A single store in Itahari and a shopping centre in Kathmandu do not need the same deck. Every engagement is built around the client: the question, the site, the budget and the team that has to carry it.",
+        "ne": "इटहरीको एउटा पसल र काठमाडौंको सपिङ सेन्टरलाई एउटै योजना चाहिँदैन। हरेक काम ग्राहकको प्रश्न, स्थान, बजेट र लागू गर्ने टोलीअनुसार बन्छ।"
+      }
+    },
+    "success": {
+      "title": {
+        "en": "Success-based payments",
+        "ne": "सफलतामा आधारित भुक्तानी"
+      },
+      "statement": {
+        "en": "Part of our fee rides on your result.",
+        "ne": "हाम्रो शुल्कको एक भाग तपाईंको नतिजामा निर्भर।"
+      },
+      "body": {
+        "en": "A conventional consulting fee falls due whether or not anything changes. We tie part of ours to results, so we have a reason to stay until the plan works.",
+        "ne": "परम्परागत परामर्श शुल्क परिवर्तन भए पनि नभए पनि तिर्नुपर्छ। हामी शुल्कको एक भाग नतिजासँग जोड्छौं, त्यसैले योजना सफल नहुँदासम्म साथ रहने कारण हामीसँग हुन्छ।"
+      }
+    },
+    "network": {
+      "title": {
+        "en": "Global network",
+        "ne": "विश्वव्यापी सञ्जाल"
+      },
+      "statement": {
+        "en": "Ten cities abroad. Ten regions at home.",
+        "ne": "विदेशमा दस सहर। स्वदेशमा दस क्षेत्र।"
+      },
+      "body": {
+        "en": "Offices and partners in New York, Boston, Helsinki, Zurich, Delhi, Ahmedabad, Kolkata, Dhaka, Guangzhou and Singapore bring outside experience in. Ten regions across Nepal put it to work on the ground.",
+        "ne": "न्यूयोर्क, बोस्टन, हेलसिन्की, ज्युरिख, दिल्ली, अहमदाबाद, कोलकाता, ढाका, ग्वाङ्झाउ र सिंगापुरका कार्यालय तथा साझेदारले बाहिरको अनुभव ल्याउँछन्। नेपालका दस क्षेत्रले त्यसलाई धरातलमा उतार्छन्।"
+      }
+    }
+  },
+  "process": [
+    {
+      "title": {
+        "en": "Diagnose",
+        "ne": "निदान"
+      },
+      "body": {
+        "en": "We walk the site, read your numbers and talk to the people who run the business. The brief is rewritten until it names the real problem.",
+        "ne": "हामी स्थल हेर्छौं, तपाईंका अंक पढ्छौं र व्यवसाय चलाउने मानिससँग कुरा गर्छौं। वास्तविक समस्या नभेटिँदासम्म कार्यविवरण परिमार्जन हुन्छ।"
+      },
+      "output": {
+        "en": "Findings and a sharpened brief",
+        "ne": "निष्कर्ष र स्पष्ट कार्यविवरण"
+      },
+      "highlight": false
+    },
+    {
+      "title": {
+        "en": "Plan",
+        "ne": "योजना"
+      },
+      "body": {
+        "en": "Demand, tenant mix, operator options or channel design, with the financial case and a dated sequence.",
+        "ne": "माग, भाडावाल मिश्रण, सञ्चालक विकल्प वा च्यानल डिजाइन, वित्तीय आधार र मितिबद्ध क्रमसहित।"
+      },
+      "output": {
+        "en": "A plan with owners and dates",
+        "ne": "जिम्मेवारी र मितिसहितको योजना"
+      },
+      "highlight": false
+    },
+    {
+      "title": {
+        "en": "Implement",
+        "ne": "कार्यान्वयन"
+      },
+      "body": {
+        "en": "This is where most advice stops and where we keep going: leasing, procurement, fit-out, hiring, commissioning and opening.",
+        "ne": "धेरै सल्लाह यहीँ रोकिन्छ; हामी अगाडि बढ्छौं: लिजिङ, खरिद, फिट-आउट, भर्ना, कमिसनिङ र उद्घाटन।"
+      },
+      "output": {
+        "en": "A business that is open and working",
+        "ne": "खुलेको र चलिरहेको व्यवसाय"
+      },
+      "highlight": true
+    },
+    {
+      "title": {
+        "en": "Measure",
+        "ne": "मापन"
+      },
+      "body": {
+        "en": "Results are checked against the measures agreed at the start, and the success-linked part of our fee follows them.",
+        "ne": "सुरुमा सहमत सूचकसँग नतिजा जाँचिन्छ, र सफलतासँग जोडिएको शुल्क त्यसैअनुसार हुन्छ।"
+      },
+      "output": {
+        "en": "Evidence, adjustments and handover",
+        "ne": "प्रमाण, समायोजन र हस्तान्तरण"
+      },
+      "highlight": false
+    }
+  ],
+  "widerCapabilities": [
+    {
+      "en": "Capital Markets",
+      "ne": "पुँजी बजार"
+    },
+    {
+      "en": "Consulting",
+      "ne": "परामर्श"
+    },
+    {
+      "en": "Corporate Occupier & Investor Services",
+      "ne": "कर्पोरेट प्रयोगकर्ता र लगानीकर्ता सेवा"
+    },
+    {
+      "en": "Office Transaction",
+      "ne": "कार्यालय कारोबार"
+    },
+    {
+      "en": "Valuation & Advisory",
+      "ne": "मूल्याङ्कन र सल्लाह"
+    },
+    {
+      "en": "M.I.C.E.",
+      "ne": "M.I.C.E."
+    },
+    {
+      "en": "Technology",
+      "ne": "प्रविधि"
+    },
+    {
+      "en": "Print",
+      "ne": "मुद्रण"
+    }
+  ],
+  "team": []
+}

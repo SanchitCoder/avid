@@ -1,0 +1,19 @@
+{
+  "key": "Gorkha Kitchen",
+  "order": 150,
+  "name": "Gorkha Kitchen",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "Gorkha Department Store, Itahari",
+    "ne": "गोर्खा डिपार्टमेन्ट स्टोर, इटहरी"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

@@ -66,9 +66,9 @@ export function LeadPopup({ canSend, services, contact }: { canSend: boolean; se
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
       }}
     >
-      <div className="flex items-center justify-between gap-4 bg-amber px-6 py-3">
-        <Logo variant="mark" title="" className="h-7 w-auto [&_polygon]:fill-slate [&>g]:fill-slate" />
-        <button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label={t("close")} className="textlink !decoration-slate text-sm">{nav("close")}</button>
+      <div className="flex items-center justify-between gap-4 border-b-4 border-amber bg-white px-6 py-3">
+        <Logo className="h-14 w-auto" />
+        <button type="button" autoFocus onClick={() => dialog.current?.close()} aria-label={t("close")} className="textlink text-sm">{nav("close")}</button>
       </div>
       <div className="p-6 sm:p-8">
         <h2 id={`${id}-title`} className="display t-3">{t("title")}</h2>

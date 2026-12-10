@@ -1,0 +1,19 @@
+{
+  "key": "McDonald's",
+  "order": 550,
+  "name": "McDonald's",
+  "category": "retail",
+  "group": "food",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

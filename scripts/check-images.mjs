@@ -1,42 +1,45 @@
-// Verifies the image set: every file exists, is credited, has alt text in both
-// languages, and (with --online) its source download link still answers 200.
-import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+// Every photo referenced by the content exists and has a description in both languages.
+// With --online, the credited source links of the starter photos are also checked.
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
 
-const root = new URL("../", import.meta.url);
-const read = (p) => readFileSync(new URL(p, root), "utf8");
-const manifest = read("src/content/image-manifest.ts");
-const alts = read("src/content/images.ts");
-const credits = read("public/images/CREDITS.md");
-const online = process.argv.includes("--online");
+const root = path.resolve(import.meta.dirname, "..");
 const problems = [];
+let count = 0;
 
-const files = readdirSync(new URL("public/images/", root)).filter((f) => /\.(jpe?g|png|webp|avif)$/i.test(f));
-for (const file of files) {
-  const key = file.replace(/\.\w+$/, "");
-  if (statSync(new URL(`public/images/${file}`, root)).size < 5000) problems.push(`${file}: suspiciously small`);
-  if (!manifest.includes(`/images/${file}`)) problems.push(`${file}: missing from image-manifest.ts`);
-  if (!new RegExp(`(^|\\s)"?${key}"?:\\s*l\\(\\s*"[^"]{20,}",\\s*"[^"]{10,}"`, "m").test(alts)) problems.push(`${file}: missing alt text`);
-  if (!credits.includes(`\`${file}\``)) problems.push(`${file}: missing from CREDITS.md`);
-}
-for (const [, src] of manifest.matchAll(/"src": "([^"]+)"/g)) {
-  if (!existsSync(new URL(`public${src}`, root))) problems.push(`${src}: listed but not on disk`);
-}
+const json = (file) => JSON.parse(readFileSync(file, "utf8"));
+const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]));
+const described = (alt) => Boolean(alt?.en?.trim()) && Boolean(alt?.ne?.trim());
 
-const sources = [...credits.matchAll(/\| `([^`]+)` \|.*?(https:\/\/unsplash\.com\/photos\/[\w-]+)/g)];
-if (sources.length !== files.length) problems.push(`CREDITS.md lists ${sources.length} sources for ${files.length} files`);
-if (online) {
-  for (const [, file, url] of sources) {
-    const res = await fetch(`${url}/download?force=true&w=64`);
-    await res.arrayBuffer();
-    const ok = res.status === 200 && res.headers.get("content-type")?.startsWith("image/");
-    console.log(`${ok ? "200" : res.status}  ${file}  ${url}`);
-    if (!ok) problems.push(`${file}: source returned ${res.status}`);
+/** Pairs each image field with its description field: image/alt, image/imageAlt, heroImage/heroImageAlt. */
+function visit(node, file) {
+  if (Array.isArray(node)) return node.forEach((n) => visit(n, file));
+  if (!node || typeof node !== "object") return;
+  for (const [key, value] of Object.entries(node)) {
+    if (typeof value === "string" && value.startsWith("/uploads/")) {
+      count++;
+      if (!existsSync(path.join(root, "public", value))) problems.push(`${file}: ${value} is missing`);
+      // Logos and portraits are described by the name beside them.
+      if (key !== "logo" && key !== "photo" && key !== "videoFile" && !described(node[`${key}Alt`] ?? node.alt)) problems.push(`${file}: ${key} has no description in both languages`);
+    } else visit(value, file);
   }
 }
 
-console.log(`${files.length} images checked${online ? " (including source links)" : ""}.`);
+for (const file of walk(path.join(root, "content"))) visit(json(file), path.relative(root, file));
+
+if (process.argv.includes("--online")) {
+  const credits = readFileSync(path.join(root, "IMAGE_CREDITS.md"), "utf8");
+  for (const [, url] of credits.matchAll(/(https:\/\/unsplash\.com\/photos\/[\w-]+)/g)) {
+    const res = await fetch(`${url}/download?force=true&w=64`);
+    await res.arrayBuffer();
+    console.log(res.status, url);
+    if (res.status !== 200) problems.push(`${url} returned ${res.status}`);
+  }
+}
+
+console.log(`${count} image references checked.`);
 if (problems.length) {
   console.error(problems.join("\n"));
   process.exit(1);
 }
-console.log("All images present, credited and described.");
+console.log("All images present and described.");

@@ -1,0 +1,61 @@
+{
+  "key": "cookies",
+  "title": {
+    "en": "Cookie Policy",
+    "ne": "कुकी नीति"
+  },
+  "intro": {
+    "en": "What this website stores in your browser, and your choices.",
+    "ne": "यो वेबसाइटले ब्राउजरमा के राख्छ र तपाईंका विकल्प।"
+  },
+  "sections": [
+    {
+      "heading": {
+        "en": "Essential storage",
+        "ne": "आवश्यक भण्डारण"
+      },
+      "paragraphs": [
+        {
+          "en": "We remember your cookie choice and whether you have already seen our enquiry pop-up in this session. A language preference cookie may be set.",
+          "ne": "तपाईंको कुकी रोजाइ र यस सत्रमा सोधपुछ पपअप देखिसकेको कुरा सम्झिन्छौँ। भाषा रोजाइको कुकी पनि राखिन सक्छ।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Analytics, only with consent",
+        "ne": "विश्लेषण, सहमतिपछि मात्र"
+      },
+      "paragraphs": [
+        {
+          "en": "If analytics is enabled and you accept, Google Analytics 4 and Hotjar are loaded to help us understand how the site is used. If you decline, they are not loaded.",
+          "ne": "विश्लेषण सक्रिय भई तपाईंले स्वीकार गरेमा साइट प्रयोग बुझ्न Google Analytics 4 र Hotjar लोड हुन्छन्। अस्वीकार गरेमा लोड हुँदैनन्।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Embedded services",
+        "ne": "इम्बेड गरिएका सेवा"
+      },
+      "paragraphs": [
+        {
+          "en": "Booking calendars, maps, video and live chat come from third parties and may set their own cookies when they load.",
+          "ne": "बुकिङ क्यालेन्डर, नक्सा, भिडियो र लाइभ च्याट तेस्रो पक्षका हुन् र लोड हुँदा आफ्नै कुकी राख्न सक्छन्।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Changing your choice",
+        "ne": "रोजाइ परिवर्तन"
+      },
+      "paragraphs": [
+        {
+          "en": "Use “Cookie settings” in the footer when analytics is enabled, or clear this site's data in your browser.",
+          "ne": "विश्लेषण सक्रिय हुँदा फुटरको “कुकी सेटिङ” प्रयोग गर्नुहोस् वा ब्राउजरबाट साइट डेटा हटाउनुहोस्।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "key": "Finnmap FM-International",
+  "order": 270,
+  "name": "Finnmap FM-International",
+  "category": "international",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": []
+}

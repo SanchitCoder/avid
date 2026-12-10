@@ -57,7 +57,7 @@ function Panel({ cards, tab }: { cards: Card[]; tab: Tab }) {
         ))}
       </div>
       <div id="portfolio-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
-        <p role="status" className="py-4 text-sm text-slate-600">{t("showing", { count: shown.length })}</p>
+        <p role="status" className="py-4 text-sm text-slate-600">{t("showing", { count: shown.length, shown: num(shown.length, locale) })}</p>
         {categories.map((category) => {
           const items = shown.filter((c) => c.category === category);
           if (!items.length) return null;

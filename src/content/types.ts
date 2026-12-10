@@ -1,6 +1,5 @@
-/** A bilingual string. `ne` is a draft: NEEDS NATIVE REVIEW. */
+/** A bilingual string, as the CMS stores it. */
 export type L = { readonly en: string; readonly ne: string };
-export const l = (en: string, ne: string): L => ({ en, ne });
 
 export type Localized<T> = T extends L
   ? string

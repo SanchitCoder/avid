@@ -4,13 +4,15 @@ import { useLocale, useTranslations } from "next-intl";
 import type Fuse from "fuse.js";
 import { useRouter } from "@/i18n/navigation";
 import { track } from "@/lib/analytics";
+import { num } from "@/lib/localize";
+import type { Locale } from "@/i18n/routing";
 import type { SearchEntry } from "@/lib/search-index";
 
 /** ⌘K command palette. The index and Fuse.js are fetched only when it first opens. */
 export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const t = useTranslations("search");
   const nav = useTranslations("nav");
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
   const router = useRouter();
   const id = useId();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -89,7 +91,7 @@ export function SearchDialog({ open, onClose }: { open: boolean; onClose: () => 
           }}
         />
         <p role="status" className="min-h-8 pt-2 text-sm text-slate-600">
-          {failed ? t("error") : !fuse ? t("loading") : query.trim() ? (results.length ? t("results", { count: results.length }) : t("empty")) : ""}
+          {failed ? t("error") : !fuse ? t("loading") : query.trim() ? (results.length ? t("results", { count: results.length, shown: num(results.length, locale) }) : t("empty")) : ""}
         </p>
       </div>
       <ul ref={list} id={`${id}-list`} role="listbox" aria-label={t("title")} className="max-h-[46vh] overflow-y-auto px-2">

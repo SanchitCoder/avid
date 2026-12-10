@@ -1,0 +1,110 @@
+{
+  "key": "Healthcare",
+  "order": 60,
+  "name": {
+    "en": "Healthcare",
+    "ne": "स्वास्थ्य सेवा"
+  },
+  "headline": {
+    "en": "Hospitals planned for the first patient and the ten-thousandth.",
+    "ne": "पहिलो बिरामीदेखि हजारौँपछिका बिरामीसम्म सोचेर योजना गरिएका अस्पताल।"
+  },
+  "intro": {
+    "en": "From clinical visioning and equipment planning to commissioning, staffing advice and day-to-day operations, we take a hospital project from intent to a working institution.",
+    "ne": "क्लिनिकल दृष्टिकोण र उपकरण योजनादेखि कमिसनिङ, जनशक्ति परामर्श र दैनिक सञ्चालनसम्म, हामी अस्पताल आयोजनालाई सोचबाट चालु संस्थासम्म पुर्‍याउँछौं।"
+  },
+  "image": "/uploads/sectors/healthcare/image.jpg",
+  "imageAlt": {
+    "en": "A clean, empty hospital corridor with waiting benches",
+    "ne": "प्रतीक्षा बेन्चसहितको सफा, खाली अस्पताल करिडोर"
+  },
+  "highlights": [
+    {
+      "en": "Hospital planning & design",
+      "ne": "अस्पताल योजना र डिजाइन"
+    },
+    {
+      "en": "Medical equipment planning & procurement",
+      "ne": "चिकित्सा उपकरण योजना र खरिद"
+    },
+    {
+      "en": "Hospital commissioning & start-up",
+      "ne": "अस्पताल कमिसनिङ र सुरुवात"
+    },
+    {
+      "en": "Quality consulting",
+      "ne": "गुणस्तर परामर्श"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Plan & Design",
+        "ne": "योजना र डिजाइन"
+      },
+      "items": [
+        {
+          "en": "Clinical visioning",
+          "ne": "क्लिनिकल दृष्टिकोण निर्माण"
+        },
+        {
+          "en": "Hospital planning & design",
+          "ne": "अस्पताल योजना र डिजाइन"
+        },
+        {
+          "en": "Medical equipment planning & procurement",
+          "ne": "चिकित्सा उपकरण योजना र खरिद"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Open",
+        "ne": "सुरुवात"
+      },
+      "items": [
+        {
+          "en": "Hospital commissioning & start-up",
+          "ne": "अस्पताल कमिसनिङ र सुरुवात"
+        },
+        {
+          "en": "HR advisory",
+          "ne": "मानव संसाधन परामर्श"
+        },
+        {
+          "en": "IT & telemedicine",
+          "ne": "सूचना प्रविधि र टेलिमेडिसिन"
+        },
+        {
+          "en": "Training",
+          "ne": "तालिम"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Operate",
+        "ne": "सञ्चालन"
+      },
+      "items": [
+        {
+          "en": "Hospital operations management",
+          "ne": "अस्पताल सञ्चालन व्यवस्थापन"
+        },
+        {
+          "en": "Hospital marketing",
+          "ne": "अस्पताल मार्केटिङ"
+        },
+        {
+          "en": "Quality consulting",
+          "ne": "गुणस्तर परामर्श"
+        }
+      ]
+    }
+  ],
+  "services": [
+    "large-business-setups",
+    "management-consulting",
+    "strategic-planning"
+  ]
+}

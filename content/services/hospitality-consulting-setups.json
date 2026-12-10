@@ -1,0 +1,219 @@
+{
+  "key": "Hospitality Consulting & Setups",
+  "order": 40,
+  "name": {
+    "en": "Hospitality Consulting & Setups",
+    "ne": "आतिथ्य परामर्श र स्थापना"
+  },
+  "line": {
+    "en": "Feasibility, concept, operator and the first season.",
+    "ne": "सम्भाव्यता, अवधारणा, सञ्चालक र पहिलो सिजन।"
+  },
+  "headline": {
+    "en": "From a floor plan to a full dining room.",
+    "ne": "भुइँ नक्साबाट भरिएको डाइनिङ हलसम्म।"
+  },
+  "intro": {
+    "en": "Hotels, restaurants and food courts: market and demand studies, concept development, operator search, and asset management once you are trading.",
+    "ne": "होटल, रेस्टुरेन्ट र फुड कोर्ट: बजार र माग अध्ययन, अवधारणा, सञ्चालक खोजी र सञ्चालनपछि सम्पत्ति व्यवस्थापन।"
+  },
+  "image": "/uploads/services/hospitality-consulting-setups/image.jpg",
+  "imageAlt": {
+    "en": "Restaurant tables laid with glasses and menus, ready for service",
+    "ne": "गिलास र मेनु राखेर सेवाका लागि तयार रेस्टुरेन्टका टेबल"
+  },
+  "problemTitle": {
+    "en": "A beautiful room can still lose money every night.",
+    "ne": "सुन्दर कोठा पनि हरेक रात घाटामा जान सक्छ।"
+  },
+  "problemBody": {
+    "en": "Concepts get designed around taste, then discover their price point does not match the street. Operators are chosen late, on terms that are hard to unwind.",
+    "ne": "रुचिका आधारमा बनेको अवधारणाको मूल्य पछि बजारसँग मिल्दैन। सञ्चालक ढिलो र फेर्न गाह्रो सर्तमा छानिन्छ।"
+  },
+  "problemPoints": [
+    {
+      "en": "Menu and room pricing set without a demand study",
+      "ne": "माग अध्ययनविना तय मेनु र कोठाको मूल्य"
+    },
+    {
+      "en": "Operator contracts negotiated from a weak position",
+      "ne": "कमजोर अवस्थाबाट गरिएको सञ्चालक करार"
+    },
+    {
+      "en": "A strong opening followed by unmanaged costs",
+      "ne": "राम्रो सुरुवातपछि अनियन्त्रित खर्च"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Consultancy & Valuation",
+        "ne": "परामर्श र मूल्याङ्कन"
+      },
+      "items": [
+        {
+          "en": "Market studies",
+          "ne": "बजार अध्ययन"
+        },
+        {
+          "en": "Valuation",
+          "ne": "मूल्याङ्कन"
+        },
+        {
+          "en": "Demand study",
+          "ne": "माग अध्ययन"
+        },
+        {
+          "en": "Financial projections",
+          "ne": "वित्तीय प्रक्षेपण"
+        },
+        {
+          "en": "Price-point study",
+          "ne": "मूल्य बिन्दु अध्ययन"
+        },
+        {
+          "en": "Opportunity assessment",
+          "ne": "अवसर मूल्याङ्कन"
+        },
+        {
+          "en": "Concept development",
+          "ne": "अवधारणा विकास"
+        },
+        {
+          "en": "ROI analysis",
+          "ne": "लगानी प्रतिफल (ROI) विश्लेषण"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Transaction Management",
+        "ne": "कारोबार व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Seller & buyer representation",
+          "ne": "विक्रेता र क्रेता प्रतिनिधित्व"
+        },
+        {
+          "en": "Operator search & contract negotiations",
+          "ne": "सञ्चालक खोजी र करार वार्ता"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Asset Management",
+        "ne": "सम्पत्ति व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Operational support",
+          "ne": "सञ्चालन सहयोग"
+        },
+        {
+          "en": "Budget review",
+          "ne": "बजेट समीक्षा"
+        },
+        {
+          "en": "Repositioning strategies",
+          "ne": "पुनर्स्थापन रणनीति"
+        },
+        {
+          "en": "Revenue management",
+          "ne": "आम्दानी व्यवस्थापन"
+        }
+      ]
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Test the idea",
+        "ne": "विचार परीक्षण"
+      },
+      "body": {
+        "en": "Demand, price point and return, for your site rather than a generic one.",
+        "ne": "सामान्य होइन, तपाईंकै स्थानको माग, मूल्य बिन्दु र प्रतिफल।"
+      }
+    },
+    {
+      "title": {
+        "en": "Shape the concept",
+        "ne": "अवधारणा निर्माण"
+      },
+      "body": {
+        "en": "Offer, space and service model drawn together.",
+        "ne": "प्रस्ताव, स्थान र सेवा मोडेल एकसाथ।"
+      }
+    },
+    {
+      "title": {
+        "en": "Secure the operator",
+        "ne": "सञ्चालक सुनिश्चित गर्ने"
+      },
+      "body": {
+        "en": "Search, representation and contract negotiation.",
+        "ne": "खोजी, प्रतिनिधित्व र करार वार्ता।"
+      }
+    },
+    {
+      "title": {
+        "en": "Manage the asset",
+        "ne": "सम्पत्ति व्यवस्थापन"
+      },
+      "body": {
+        "en": "Operational support, budget review and revenue management after opening.",
+        "ne": "उद्घाटनपछि सञ्चालन सहयोग, बजेट समीक्षा र आम्दानी व्यवस्थापन।"
+      }
+    }
+  ],
+  "sectors": [
+    "hospitality",
+    "retail",
+    "residential"
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do you help with food courts inside malls?",
+        "ne": "के मलभित्रको फुड कोर्टमा सहयोग गर्नुहुन्छ?"
+      },
+      "a": {
+        "en": "Yes. Our selected clients include food courts in Kathmandu, and the work connects directly with our retail and mall services.",
+        "ne": "हो। हाम्रा चयनित ग्राहकमा काठमाडौंका फुड कोर्ट छन्, र यो काम रिटेल र मल सेवासँग सिधै जोडिन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "We already operate. Can you still help?",
+        "ne": "हामी सञ्चालनमा छौं। अझै सहयोग गर्न सक्नुहुन्छ?"
+      },
+      "a": {
+        "en": "Asset management covers operational support, budget review, repositioning and revenue management for businesses that are already trading.",
+        "ne": "सम्पत्ति व्यवस्थापनअन्तर्गत चालु व्यवसायका लागि सञ्चालन सहयोग, बजेट समीक्षा, पुनर्स्थापन र आम्दानी व्यवस्थापन पर्छन्।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do success-based payments work?",
+        "ne": "सफलतामा आधारित भुक्तानी कसरी काम गर्छ?"
+      },
+      "a": {
+        "en": "Part of our fee is tied to results. What counts as a result, and how it is measured, is worked out for your engagement before the work begins.",
+        "ne": "हाम्रो शुल्कको एक भाग नतिजासँग जोडिएको हुन्छ। नतिजा के मानिने र कसरी मापन गर्ने भन्ने काम सुरु हुनुअघि तपाईंको कामअनुसार तय गरिन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "We are a small business. Is this for us?",
+        "ne": "हामी सानो व्यवसाय हौँ। के यो हाम्रा लागि हो?"
+      },
+      "a": {
+        "en": "Yes. Our clients range from the owner of a single retail store to mall developers and large conglomerates. The programme is scoped to your business and your budget.",
+        "ne": "हो। एउटा खुद्रा पसलका धनीदेखि मल विकासकर्ता र ठूला व्यावसायिक समूहसम्म हाम्रा ग्राहक हुन्। कार्यक्रम तपाईंको व्यवसाय र बजेटअनुसार तय हुन्छ।"
+      }
+    }
+  ],
+  "gallery": []
+}

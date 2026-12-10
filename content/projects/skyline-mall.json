@@ -1,0 +1,19 @@
+{
+  "key": "Skyline Mall",
+  "order": 100,
+  "name": "Skyline Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

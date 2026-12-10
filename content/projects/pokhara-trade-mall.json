@@ -1,0 +1,19 @@
+{
+  "key": "Pokhara Trade Mall",
+  "order": 50,
+  "name": "Pokhara Trade Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "Pokhara",
+    "ne": "पोखरा"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

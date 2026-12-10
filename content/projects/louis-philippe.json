@@ -1,0 +1,19 @@
+{
+  "key": "Louis Philippe",
+  "order": 470,
+  "name": "Louis Philippe",
+  "category": "retail",
+  "group": "fashion",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "key": "Labim Mall",
+  "order": 20,
+  "name": "Labim Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

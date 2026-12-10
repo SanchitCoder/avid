@@ -1,0 +1,19 @@
+{
+  "key": "Claire's",
+  "order": 530,
+  "name": "Claire's",
+  "category": "retail",
+  "group": "lifestyle",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

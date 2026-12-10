@@ -1,0 +1,226 @@
+{
+  "regions": [
+    {
+      "id": "kathmandu",
+      "name": {
+        "en": "Kathmandu",
+        "ne": "काठमाडौं"
+      },
+      "latitude": 27.7172,
+      "longitude": 85.324,
+      "headquarters": true,
+      "label": "ne"
+    },
+    {
+      "id": "pokhara",
+      "name": {
+        "en": "Pokhara",
+        "ne": "पोखरा"
+      },
+      "latitude": 28.2096,
+      "longitude": 83.9856,
+      "headquarters": false,
+      "label": "n"
+    },
+    {
+      "id": "narayanghat",
+      "name": {
+        "en": "Narayanghat",
+        "ne": "नारायणघाट"
+      },
+      "latitude": 27.695,
+      "longitude": 84.43,
+      "headquarters": false,
+      "label": "sw"
+    },
+    {
+      "id": "hetauda",
+      "name": {
+        "en": "Hetauda",
+        "ne": "हेटौंडा"
+      },
+      "latitude": 27.4284,
+      "longitude": 85.0322,
+      "headquarters": false,
+      "label": "se"
+    },
+    {
+      "id": "birgunj",
+      "name": {
+        "en": "Birgunj",
+        "ne": "वीरगन्ज"
+      },
+      "latitude": 27.0104,
+      "longitude": 84.877,
+      "headquarters": false,
+      "label": "s"
+    },
+    {
+      "id": "bhairahawa",
+      "name": {
+        "en": "Bhairahawa",
+        "ne": "भैरहवा"
+      },
+      "latitude": 27.5,
+      "longitude": 83.45,
+      "headquarters": false,
+      "label": "sw"
+    },
+    {
+      "id": "nepalgunj",
+      "name": {
+        "en": "Nepalgunj",
+        "ne": "नेपालगन्ज"
+      },
+      "latitude": 28.05,
+      "longitude": 81.6167,
+      "headquarters": false,
+      "label": "n"
+    },
+    {
+      "id": "biratnagar",
+      "name": {
+        "en": "Biratnagar",
+        "ne": "विराटनगर"
+      },
+      "latitude": 26.4525,
+      "longitude": 87.2718,
+      "headquarters": false,
+      "label": "sw"
+    },
+    {
+      "id": "jhapa",
+      "name": {
+        "en": "Jhapa",
+        "ne": "झापा"
+      },
+      "latitude": 26.645,
+      "longitude": 87.99,
+      "headquarters": false,
+      "label": "ne"
+    },
+    {
+      "id": "itahari",
+      "name": {
+        "en": "Itahari",
+        "ne": "इटहरी"
+      },
+      "latitude": 26.6646,
+      "longitude": 87.2747,
+      "headquarters": false,
+      "label": "n"
+    }
+  ],
+  "hubs": [
+    {
+      "id": "newyork",
+      "name": {
+        "en": "New York",
+        "ne": "न्यूयोर्क"
+      },
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "headquarters": false,
+      "label": "sw"
+    },
+    {
+      "id": "boston",
+      "name": {
+        "en": "Boston",
+        "ne": "बोस्टन"
+      },
+      "latitude": 42.3601,
+      "longitude": -71.0589,
+      "headquarters": false,
+      "label": "ne"
+    },
+    {
+      "id": "helsinki",
+      "name": {
+        "en": "Helsinki",
+        "ne": "हेलसिन्की"
+      },
+      "latitude": 60.1699,
+      "longitude": 24.9384,
+      "headquarters": false,
+      "label": "n"
+    },
+    {
+      "id": "zurich",
+      "name": {
+        "en": "Zurich",
+        "ne": "ज्युरिख"
+      },
+      "latitude": 47.3769,
+      "longitude": 8.5417,
+      "headquarters": false,
+      "label": "s"
+    },
+    {
+      "id": "delhi",
+      "name": {
+        "en": "Delhi",
+        "ne": "दिल्ली"
+      },
+      "latitude": 28.6139,
+      "longitude": 77.209,
+      "headquarters": false,
+      "label": "n"
+    },
+    {
+      "id": "ahmedabad",
+      "name": {
+        "en": "Ahmedabad",
+        "ne": "अहमदाबाद"
+      },
+      "latitude": 23.0225,
+      "longitude": 72.5714,
+      "headquarters": false,
+      "label": "sw"
+    },
+    {
+      "id": "kolkata",
+      "name": {
+        "en": "Kolkata",
+        "ne": "कोलकाता"
+      },
+      "latitude": 22.5726,
+      "longitude": 88.3639,
+      "headquarters": false,
+      "label": "s"
+    },
+    {
+      "id": "dhaka",
+      "name": {
+        "en": "Dhaka",
+        "ne": "ढाका"
+      },
+      "latitude": 23.8103,
+      "longitude": 90.4125,
+      "headquarters": false,
+      "label": "e"
+    },
+    {
+      "id": "guangzhou",
+      "name": {
+        "en": "Guangzhou",
+        "ne": "ग्वाङ्झाउ"
+      },
+      "latitude": 23.1291,
+      "longitude": 113.2644,
+      "headquarters": false,
+      "label": "ne"
+    },
+    {
+      "id": "singapore",
+      "name": {
+        "en": "Singapore",
+        "ne": "सिंगापुर"
+      },
+      "latitude": 1.3521,
+      "longitude": 103.8198,
+      "headquarters": false,
+      "label": "se"
+    }
+  ]
+}

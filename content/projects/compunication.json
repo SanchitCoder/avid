@@ -1,0 +1,17 @@
+{
+  "key": "Compunication",
+  "order": 250,
+  "name": "Compunication",
+  "category": "international",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": []
+}

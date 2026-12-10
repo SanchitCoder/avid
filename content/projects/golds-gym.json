@@ -1,0 +1,19 @@
+{
+  "key": "Gold's Gym",
+  "order": 540,
+  "name": "Gold's Gym",
+  "category": "retail",
+  "group": "lifestyle",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "key": "Hospitality",
+  "order": 30,
+  "name": {
+    "en": "Hospitality",
+    "ne": "आतिथ्य"
+  },
+  "headline": {
+    "en": "Hotels and restaurants that work on paper and at the table.",
+    "ne": "कागजमा र टेबलमा दुवैतिर चल्ने होटल र रेस्टुरेन्ट।"
+  },
+  "intro": {
+    "en": "We test demand and price points before you commit capital, find and negotiate with operators, and stay close once the doors are open.",
+    "ne": "पुँजी लगाउनुअघि हामी माग र मूल्य बिन्दु जाँच्छौं, सञ्चालक खोजी वार्ता गर्छौं, र ढोका खुलेपछि पनि साथ रहन्छौं।"
+  },
+  "image": "/uploads/sectors/hospitality/image.jpg",
+  "imageAlt": {
+    "en": "A hotel lobby with a curved timber reception counter and ringed ceiling",
+    "ne": "घुमाउरो काठको रिसेप्सन काउन्टर भएको होटल लबी"
+  },
+  "highlights": [
+    {
+      "en": "Demand study",
+      "ne": "माग अध्ययन"
+    },
+    {
+      "en": "Concept development",
+      "ne": "अवधारणा विकास"
+    },
+    {
+      "en": "Operator search & contract negotiations",
+      "ne": "सञ्चालक खोजी र करार वार्ता"
+    },
+    {
+      "en": "Revenue management",
+      "ne": "आम्दानी व्यवस्थापन"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Consultancy & Valuation",
+        "ne": "परामर्श र मूल्याङ्कन"
+      },
+      "items": [
+        {
+          "en": "Market studies",
+          "ne": "बजार अध्ययन"
+        },
+        {
+          "en": "Valuation",
+          "ne": "मूल्याङ्कन"
+        },
+        {
+          "en": "Demand study",
+          "ne": "माग अध्ययन"
+        },
+        {
+          "en": "Financial projections",
+          "ne": "वित्तीय प्रक्षेपण"
+        },
+        {
+          "en": "Price-point study",
+          "ne": "मूल्य बिन्दु अध्ययन"
+        },
+        {
+          "en": "Opportunity assessment",
+          "ne": "अवसर मूल्याङ्कन"
+        },
+        {
+          "en": "Concept development",
+          "ne": "अवधारणा विकास"
+        },
+        {
+          "en": "ROI analysis",
+          "ne": "लगानी प्रतिफल (ROI) विश्लेषण"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Transaction Management",
+        "ne": "कारोबार व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Seller & buyer representation",
+          "ne": "विक्रेता र क्रेता प्रतिनिधित्व"
+        },
+        {
+          "en": "Operator search & contract negotiations",
+          "ne": "सञ्चालक खोजी र करार वार्ता"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Asset Management",
+        "ne": "सम्पत्ति व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Operational support",
+          "ne": "सञ्चालन सहयोग"
+        },
+        {
+          "en": "Budget review",
+          "ne": "बजेट समीक्षा"
+        },
+        {
+          "en": "Repositioning strategies",
+          "ne": "पुनर्स्थापन रणनीति"
+        },
+        {
+          "en": "Revenue management",
+          "ne": "आम्दानी व्यवस्थापन"
+        }
+      ]
+    }
+  ],
+  "services": [
+    "hospitality-consulting-setups",
+    "strategic-planning",
+    "large-business-setups"
+  ]
+}

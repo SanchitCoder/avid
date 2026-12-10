@@ -1,0 +1,101 @@
+{
+  "key": "privacy",
+  "title": {
+    "en": "Privacy Policy",
+    "ne": "गोपनीयता नीति"
+  },
+  "intro": {
+    "en": "How Avid Partners, Kathmandu, Nepal, handles personal information collected through this website.",
+    "ne": "यस वेबसाइटमार्फत संकलित व्यक्तिगत जानकारी एभिड पार्टनर्स, काठमाडौं, नेपालले कसरी प्रयोग गर्छ।"
+  },
+  "sections": [
+    {
+      "heading": {
+        "en": "Information we collect",
+        "ne": "हामी संकलन गर्ने जानकारी"
+      },
+      "paragraphs": [
+        {
+          "en": "Details you send through our forms or booking tool, such as your name, company, role, country, contact details, service of interest, budget band and message.",
+          "ne": "फारम वा बुकिङमार्फत पठाइएका विवरण: नाम, कम्पनी, पद, देश, सम्पर्क, इच्छित सेवा, बजेट श्रेणी र सन्देश।"
+        },
+        {
+          "en": "If you accept analytics cookies, information about how you use the site.",
+          "ne": "तपाईंले विश्लेषण कुकी स्वीकार गर्नुभएमा साइट प्रयोगसम्बन्धी जानकारी।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Why we use it",
+        "ne": "प्रयोगको उद्देश्य"
+      },
+      "paragraphs": [
+        {
+          "en": "To reply to your enquiry, arrange appointments, prepare proposals and improve the website. We do not sell personal information.",
+          "ne": "सोधपुछको जवाफ दिन, भेट मिलाउन, प्रस्ताव तयार गर्न र वेबसाइट सुधार्न। हामी व्यक्तिगत जानकारी बेच्दैनौँ।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Service providers",
+        "ne": "सेवा प्रदायक"
+      },
+      "paragraphs": [
+        {
+          "en": "Enquiries may pass through automation and customer-relationship tools. Booking, maps, video, chat and analytics may be provided by third parties under their own terms, some of which process data outside Nepal.",
+          "ne": "सोधपुछ स्वचालन र ग्राहक सम्बन्ध प्रणालीबाट जान सक्छ। बुकिङ, नक्सा, भिडियो, च्याट र विश्लेषण तेस्रो पक्षका आफ्नै सर्तअनुसार हुन सक्छन्, जसमध्ये कतिपयले नेपाल बाहिर डेटा प्रशोधन गर्छन्।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "AI chat assistant",
+        "ne": "एआई च्याट सहायक"
+      },
+      "paragraphs": [
+        {
+          "en": "If you use the chat assistant, your messages are processed by Google (Gemini), outside Nepal, to write the replies. A summary and transcript of the conversation are sent to our team so we can follow up. Do not share sensitive information in the chat.",
+          "ne": "च्याट सहायक प्रयोग गर्दा जवाफ तयार गर्न तपाईंका सन्देश नेपाल बाहिर Google (Gemini) ले प्रशोधन गर्छ। सम्पर्क गर्न सकियोस् भनेर कुराकानीको सारांश र विवरण हाम्रो टोलीलाई पठाइन्छ। च्याटमा संवेदनशील जानकारी नलेख्नुहोस्।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Retention and security",
+        "ne": "भण्डारण र सुरक्षा"
+      },
+      "paragraphs": [
+        {
+          "en": "We keep information only as long as needed for the purpose it was given, or as required by law, and take reasonable steps to protect it.",
+          "ne": "जानकारी आवश्यक अवधि वा कानुनले तोकेसम्म मात्र राखिन्छ र सुरक्षाका उचित उपाय अपनाइन्छ।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Your rights",
+        "ne": "तपाईंका अधिकार"
+      },
+      "paragraphs": [
+        {
+          "en": "You may ask to see, correct or delete your information. This policy is intended to be read with the Constitution of Nepal's right to privacy, the Privacy Act, 2075 (2018) and the Electronic Transactions Act, 2063 (2008).",
+          "ne": "तपाईं आफ्नो जानकारी हेर्न, सच्याउन वा हटाउन अनुरोध गर्न सक्नुहुन्छ। यो नीति नेपालको संविधानको गोपनीयता हक, वैयक्तिक गोपनीयता सम्बन्धी ऐन, २०७५ र विद्युतीय कारोबार ऐन, २०६३ सँगै पढिनुपर्छ।"
+        }
+      ]
+    },
+    {
+      "heading": {
+        "en": "Contact",
+        "ne": "सम्पर्क"
+      },
+      "paragraphs": [
+        {
+          "en": "Send privacy requests through the contact page.",
+          "ne": "गोपनीयतासम्बन्धी अनुरोध सम्पर्क पृष्ठमार्फत पठाउनुहोस्।"
+        }
+      ]
+    }
+  ]
+}

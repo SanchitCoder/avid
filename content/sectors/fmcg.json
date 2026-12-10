@@ -1,0 +1,130 @@
+{
+  "key": "FMCG",
+  "order": 50,
+  "name": {
+    "en": "FMCG",
+    "ne": "एफएमसीजी"
+  },
+  "headline": {
+    "en": "Get the product on the shelf, then keep it moving.",
+    "ne": "उत्पादन सेल्फसम्म पुर्‍याउनुहोस्, अनि चलायमान राख्नुहोस्।"
+  },
+  "intro": {
+    "en": "Distribution is won district by district. We set up channels and logistics, develop products and fix the processes behind them, across Kathmandu and the regional markets from Nepalgunj to Jhapa.",
+    "ne": "वितरण जिल्ला-जिल्लामा जितिन्छ। काठमाडौं र नेपालगन्जदेखि झापासम्मका क्षेत्रीय बजारमा हामी च्यानल र लजिस्टिक्स स्थापना गर्छौं, उत्पादन विकास गर्छौं र पछाडिका प्रक्रिया सुधार्छौं।"
+  },
+  "image": "/uploads/sectors/fmcg/image.jpg",
+  "imageAlt": {
+    "en": "A tall warehouse aisle stacked with cartons on both sides",
+    "ne": "दुवैतिर कार्टुन चाङ लगाइएको अग्लो गोदाम"
+  },
+  "highlights": [
+    {
+      "en": "Distribution channel setup",
+      "ne": "वितरण च्यानल स्थापना"
+    },
+    {
+      "en": "Logistics management",
+      "ne": "लजिस्टिक्स व्यवस्थापन"
+    },
+    {
+      "en": "New product development",
+      "ne": "नयाँ उत्पादन विकास"
+    },
+    {
+      "en": "Process improvement",
+      "ne": "प्रक्रिया सुधार"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Market & Strategy",
+        "ne": "बजार र रणनीति"
+      },
+      "items": [
+        {
+          "en": "Market analysis",
+          "ne": "बजार विश्लेषण"
+        },
+        {
+          "en": "Marketing strategy",
+          "ne": "मार्केटिङ रणनीति"
+        },
+        {
+          "en": "Financial projections",
+          "ne": "वित्तीय प्रक्षेपण"
+        },
+        {
+          "en": "Opportunity assessment",
+          "ne": "अवसर मूल्याङ्कन"
+        },
+        {
+          "en": "Concept development",
+          "ne": "अवधारणा विकास"
+        },
+        {
+          "en": "ROI analysis",
+          "ne": "लगानी प्रतिफल (ROI) विश्लेषण"
+        },
+        {
+          "en": "Repositioning strategies",
+          "ne": "पुनर्स्थापन रणनीति"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Route to Market",
+        "ne": "बजारसम्मको बाटो"
+      },
+      "items": [
+        {
+          "en": "Contract negotiations",
+          "ne": "करार वार्ता"
+        },
+        {
+          "en": "Distribution channel setup",
+          "ne": "वितरण च्यानल स्थापना"
+        },
+        {
+          "en": "Logistics management",
+          "ne": "लजिस्टिक्स व्यवस्थापन"
+        },
+        {
+          "en": "Revenue management",
+          "ne": "आम्दानी व्यवस्थापन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Product & Organisation",
+        "ne": "उत्पादन र संगठन"
+      },
+      "items": [
+        {
+          "en": "New product development",
+          "ne": "नयाँ उत्पादन विकास"
+        },
+        {
+          "en": "Process improvement",
+          "ne": "प्रक्रिया सुधार"
+        },
+        {
+          "en": "Customer satisfaction programs",
+          "ne": "ग्राहक सन्तुष्टि कार्यक्रम"
+        },
+        {
+          "en": "Change management",
+          "ne": "परिवर्तन व्यवस्थापन"
+        }
+      ]
+    }
+  ],
+  "services": [
+    "management-consulting",
+    "global-local-expansion",
+    "strategic-planning"
+  ]
+}

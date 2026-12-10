@@ -1,0 +1,19 @@
+{
+  "key": "CTC Mall",
+  "order": 120,
+  "name": "CTC Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

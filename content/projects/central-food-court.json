@@ -1,0 +1,19 @@
+{
+  "key": "Central Food Court",
+  "order": 140,
+  "name": "Central Food Court",
+  "category": "national",
+  "group": "none",
+  "location": {
+    "en": "Civil Mall",
+    "ne": "सिभिल मल"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "hospitality"
+  ]
+}

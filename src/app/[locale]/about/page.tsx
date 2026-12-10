@@ -1,14 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { siteConfig } from "@/config/site";
-import { about } from "@/content/company";
-import { team } from "@/content/team";
 import { PageHero } from "@/components/sections/PageHero";
 import { NetworkSection } from "@/components/sections/NetworkSection";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { resolveLocale } from "@/lib/params";
+import { getCompany, getSettings } from "@/lib/content";
 import { num } from "@/lib/localize";
 import { pageMetadata } from "@/lib/seo";
 
@@ -23,9 +21,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function About({ params }: Props) {
   const locale = await resolveLocale(params);
   const t = await getTranslations({ locale });
+  const about = getCompany();
+  const settings = getSettings();
   return (
     <>
-      <PageHero locale={locale} crumbs={[{ name: t("nav.about") }]} kicker={t("about.kicker")} title={t("about.title")} image="about" />
+      <PageHero locale={locale} crumbs={[{ name: t("nav.about") }]} kicker={t("about.kicker")} title={t("about.title")} image={{ src: settings.aboutImage, alt: settings.aboutImageAlt[locale] }} />
       <section aria-labelledby="story-title" className="section wrap grid gap-x-8 gap-y-8 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <h2 id="story-title" className="label border-t border-slate pt-3">{num("01", locale)} · {t("about.story")}</h2>
@@ -63,12 +63,12 @@ export default async function About({ params }: Props) {
 
       <NetworkSection locale={locale} index={5} />
 
-      {/* TODO: client to supply people & photos. Hidden until siteConfig.flags.showTeam is true. */}
-      {siteConfig.flags.showTeam && team.length > 0 && (
+      {/* Hidden until real people are added in the CMS. */}
+      {about.team.length > 0 && (
         <section aria-labelledby="team-title" className="section wrap">
           <SectionHead index={6} locale={locale} kicker={t("about.team")} title={t("about.team")} id="team-title" />
           <ul className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {team.map((p) => (
+            {about.team.map((p) => (
               <li key={p.name} className="border-t border-slate pt-4">
                 {p.photo && <img src={p.photo} alt={p.name} loading="lazy" className="mb-4 aspect-[4/5] w-full object-cover grayscale" />}
                 <h3 className="display t-4">{p.name}</h3>

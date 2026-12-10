@@ -1,0 +1,247 @@
+{
+  "key": "Retail Planning & Setups",
+  "order": 30,
+  "name": {
+    "en": "Retail Planning & Setups",
+    "ne": "रिटेल योजना र स्थापना"
+  },
+  "line": {
+    "en": "Site, tenants, fit-out and opening day, under one plan.",
+    "ne": "स्थान, भाडावाल, फिट-आउट र उद्घाटन, एउटै योजनामा।"
+  },
+  "headline": {
+    "en": "We plan the store or the mall, then we open it with you.",
+    "ne": "पसल होस् वा मल, योजना बनाउँछौं र सँगै खोल्छौं।"
+  },
+  "intro": {
+    "en": "Site selection, tenant-mix analysis, leasing, fit-out management and mall operations, for a single shop or an entire shopping centre.",
+    "ne": "एउटा पसल होस् वा पूरै सपिङ सेन्टर: स्थान छनोट, भाडावाल मिश्रण, लिजिङ, फिट-आउट र मल सञ्चालन।"
+  },
+  "image": "/uploads/services/retail-planning-setups/image.jpg",
+  "imageAlt": {
+    "en": "A finished shop interior with exposed timber trusses, product shelving and display tables",
+    "ne": "काठका ट्रस, सामानका र्याक र प्रदर्शन टेबल भएको तयार पसलको भित्री भाग"
+  },
+  "problemTitle": {
+    "en": "Empty units are expensive.",
+    "ne": "खाली सटर महँगो पर्छ।"
+  },
+  "problemBody": {
+    "en": "A mall with the wrong tenant mix, or a store on the wrong stretch of road, cannot be repaired with advertising. Most of the outcome is set before the first wall goes up.",
+    "ne": "गलत भाडावाल मिश्रण भएको मल वा गलत सडकखण्डको पसल विज्ञापनले सुध्रिँदैन। पहिलो पर्खाल उठ्नुअघि नै धेरै नतिजा तय हुन्छ।"
+  },
+  "problemPoints": [
+    {
+      "en": "Sites chosen for availability rather than catchment",
+      "ne": "बजार क्षेत्रभन्दा उपलब्धताका आधारमा छानिएको स्थान"
+    },
+    {
+      "en": "Leasing that starts too late",
+      "ne": "ढिलो सुरु हुने लिजिङ"
+    },
+    {
+      "en": "Fit-out that slips past the season it was meant to catch",
+      "ne": "लक्षित सिजनै गुम्ने गरी ढिलिने फिट-आउट"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Agency",
+        "ne": "एजेन्सी"
+      },
+      "items": [
+        {
+          "en": "Entry strategy, expansion & roll-out planning",
+          "ne": "बजार प्रवेश रणनीति, विस्तार र रोल-आउट योजना"
+        },
+        {
+          "en": "Site selection",
+          "ne": "स्थान छनोट"
+        },
+        {
+          "en": "Lease advisory",
+          "ne": "लिज परामर्श"
+        },
+        {
+          "en": "Retail leasing",
+          "ne": "रिटेल लिजिङ"
+        },
+        {
+          "en": "Shopping-centre advisory",
+          "ne": "सपिङ सेन्टर परामर्श"
+        },
+        {
+          "en": "Negotiation strategies",
+          "ne": "वार्ता रणनीति"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Project Marketing",
+        "ne": "आयोजना मार्केटिङ"
+      },
+      "items": [
+        {
+          "en": "Design consulting",
+          "ne": "डिजाइन परामर्श"
+        },
+        {
+          "en": "Trade & tenant-mix analysis",
+          "ne": "व्यापार र भाडावाल मिश्रण विश्लेषण"
+        },
+        {
+          "en": "Contractual advice",
+          "ne": "करारसम्बन्धी सल्लाह"
+        },
+        {
+          "en": "Leasing & negotiation",
+          "ne": "लिजिङ र वार्ता"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Project Management",
+        "ne": "आयोजना व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Pre-design / pre-construction consulting",
+          "ne": "डिजाइन र निर्माणपूर्व परामर्श"
+        },
+        {
+          "en": "Retail fit-out management",
+          "ne": "रिटेल फिट-आउट व्यवस्थापन"
+        },
+        {
+          "en": "Procurement & execution",
+          "ne": "खरिद र कार्यान्वयन"
+        },
+        {
+          "en": "Project monitoring",
+          "ne": "आयोजना अनुगमन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Mall Management",
+        "ne": "मल व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Design & service configurations",
+          "ne": "डिजाइन र सेवा संरचना"
+        },
+        {
+          "en": "Pre-operational consulting",
+          "ne": "सञ्चालनपूर्व परामर्श"
+        },
+        {
+          "en": "Transition management",
+          "ne": "संक्रमण व्यवस्थापन"
+        },
+        {
+          "en": "Mall operations",
+          "ne": "मल सञ्चालन"
+        },
+        {
+          "en": "Asset & facilities management",
+          "ne": "सम्पत्ति र सुविधा व्यवस्थापन"
+        }
+      ]
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Read the catchment",
+        "ne": "बजार क्षेत्र बुझ्ने"
+      },
+      "body": {
+        "en": "Who shops here, who competes for them and what rent the location can carry.",
+        "ne": "यहाँ को किन्छ, प्रतिस्पर्धी को छन् र स्थानले कति भाडा धान्छ।"
+      }
+    },
+    {
+      "title": {
+        "en": "Compose the mix",
+        "ne": "मिश्रण तयार गर्ने"
+      },
+      "body": {
+        "en": "Layout, anchor tenants and category balance, drawn before leasing begins.",
+        "ne": "लिजिङअघि नै लेआउट, एङ्कर भाडावाल र श्रेणी सन्तुलन।"
+      }
+    },
+    {
+      "title": {
+        "en": "Lease and build",
+        "ne": "लिज र निर्माण"
+      },
+      "body": {
+        "en": "Negotiation, documentation, procurement and fit-out run on one schedule.",
+        "ne": "वार्ता, कागजात, खरिद र फिट-आउट एउटै तालिकामा।"
+      }
+    },
+    {
+      "title": {
+        "en": "Open and operate",
+        "ne": "खोल्ने र चलाउने"
+      },
+      "body": {
+        "en": "Pre-operations, handover and mall or store operations after the ribbon.",
+        "ne": "उद्घाटनअघिको तयारी, हस्तान्तरण र उद्घाटनपछिको सञ्चालन।"
+      }
+    }
+  ],
+  "sectors": [
+    "retail",
+    "fmcg",
+    "hospitality"
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do you work on single stores as well as malls?",
+        "ne": "के तपाईंहरू मलसँगै एकल पसलमा पनि काम गर्नुहुन्छ?"
+      },
+      "a": {
+        "en": "Yes. Site selection, lease advice and fit-out management apply to one shop as much as to a shopping centre.",
+        "ne": "हो। स्थान छनोट, लिज सल्लाह र फिट-आउट व्यवस्थापन एउटा पसललाई पनि उत्तिकै लागू हुन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can you help bring a brand into Nepal?",
+        "ne": "के कुनै ब्रान्ड नेपाल ल्याउन सहयोग गर्नुहुन्छ?"
+      },
+      "a": {
+        "en": "Entry strategy, site selection, leasing and negotiation are part of our retail agency work, and we maintain retail brand liaison.",
+        "ne": "बजार प्रवेश रणनीति, स्थान छनोट, लिजिङ र वार्ता हाम्रो रिटेल एजेन्सी कामका भाग हुन्; हामी रिटेल ब्रान्ड समन्वय पनि गर्छौं।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do success-based payments work?",
+        "ne": "सफलतामा आधारित भुक्तानी कसरी काम गर्छ?"
+      },
+      "a": {
+        "en": "Part of our fee is tied to results. What counts as a result, and how it is measured, is worked out for your engagement before the work begins.",
+        "ne": "हाम्रो शुल्कको एक भाग नतिजासँग जोडिएको हुन्छ। नतिजा के मानिने र कसरी मापन गर्ने भन्ने काम सुरु हुनुअघि तपाईंको कामअनुसार तय गरिन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "We are a small business. Is this for us?",
+        "ne": "हामी सानो व्यवसाय हौँ। के यो हाम्रा लागि हो?"
+      },
+      "a": {
+        "en": "Yes. Our clients range from the owner of a single retail store to mall developers and large conglomerates. The programme is scoped to your business and your budget.",
+        "ne": "हो। एउटा खुद्रा पसलका धनीदेखि मल विकासकर्ता र ठूला व्यावसायिक समूहसम्म हाम्रा ग्राहक हुन्। कार्यक्रम तपाईंको व्यवसाय र बजेटअनुसार तय हुन्छ।"
+      }
+    }
+  ],
+  "gallery": []
+}

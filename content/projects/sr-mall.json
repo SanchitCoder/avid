@@ -1,0 +1,19 @@
+{
+  "key": "SR Mall",
+  "order": 110,
+  "name": "SR Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

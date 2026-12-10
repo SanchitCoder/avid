@@ -1,0 +1,186 @@
+{
+  "key": "Retail",
+  "order": 10,
+  "name": {
+    "en": "Retail",
+    "ne": "रिटेल"
+  },
+  "headline": {
+    "en": "From the first site visit to a trading mall.",
+    "ne": "पहिलो स्थलगत भ्रमणदेखि चालु मलसम्म।"
+  },
+  "intro": {
+    "en": "Whether you run one store or are developing a shopping centre in Pokhara or Biratnagar, the questions are the same: which site, which tenants, on what terms, and who runs it on opening day. We work on all four.",
+    "ne": "तपाईं एउटा पसल चलाउनुहोस् वा पोखरा वा विराटनगरमा सपिङ सेन्टर विकास गर्नुहोस्, प्रश्न उही हुन्छन्: कुन स्थान, कुन भाडावाल, कस्ता सर्त, र उद्घाटनको दिन कसले चलाउने। हामी चारैमा काम गर्छौं।"
+  },
+  "image": "/uploads/sectors/retail/image.jpg",
+  "imageAlt": {
+    "en": "Several floors of curved shopping-mall galleries around a bright atrium",
+    "ne": "उज्यालो एट्रियम वरिपरि सपिङ मलका घुमाउरा तलाहरू"
+  },
+  "highlights": [
+    {
+      "en": "Site selection",
+      "ne": "स्थान छनोट"
+    },
+    {
+      "en": "Trade & tenant-mix analysis",
+      "ne": "व्यापार र भाडावाल मिश्रण विश्लेषण"
+    },
+    {
+      "en": "Retail leasing",
+      "ne": "रिटेल लिजिङ"
+    },
+    {
+      "en": "Mall operations",
+      "ne": "मल सञ्चालन"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Agency",
+        "ne": "एजेन्सी"
+      },
+      "items": [
+        {
+          "en": "Entry strategy, expansion & roll-out planning",
+          "ne": "बजार प्रवेश रणनीति, विस्तार र रोल-आउट योजना"
+        },
+        {
+          "en": "Site selection",
+          "ne": "स्थान छनोट"
+        },
+        {
+          "en": "Lease advisory",
+          "ne": "लिज परामर्श"
+        },
+        {
+          "en": "Retail leasing",
+          "ne": "रिटेल लिजिङ"
+        },
+        {
+          "en": "Shopping-centre advisory",
+          "ne": "सपिङ सेन्टर परामर्श"
+        },
+        {
+          "en": "Leasing & sale services",
+          "ne": "लिजिङ र बिक्री सेवा"
+        },
+        {
+          "en": "Negotiation strategies",
+          "ne": "वार्ता रणनीति"
+        },
+        {
+          "en": "Investment advice & transactions",
+          "ne": "लगानी परामर्श र कारोबार"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Project Marketing",
+        "ne": "आयोजना मार्केटिङ"
+      },
+      "items": [
+        {
+          "en": "Design consulting",
+          "ne": "डिजाइन परामर्श"
+        },
+        {
+          "en": "Trade & tenant-mix analysis",
+          "ne": "व्यापार र भाडावाल मिश्रण विश्लेषण"
+        },
+        {
+          "en": "Contractual advice",
+          "ne": "करारसम्बन्धी सल्लाह"
+        },
+        {
+          "en": "Leasing & negotiation",
+          "ne": "लिजिङ र वार्ता"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Mall Management",
+        "ne": "मल व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Design & service configurations",
+          "ne": "डिजाइन र सेवा संरचना"
+        },
+        {
+          "en": "Pre-operational consulting",
+          "ne": "सञ्चालनपूर्व परामर्श"
+        },
+        {
+          "en": "Transition management",
+          "ne": "संक्रमण व्यवस्थापन"
+        },
+        {
+          "en": "Mall operations",
+          "ne": "मल सञ्चालन"
+        },
+        {
+          "en": "Asset & facilities management",
+          "ne": "सम्पत्ति र सुविधा व्यवस्थापन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Project Management",
+        "ne": "आयोजना व्यवस्थापन"
+      },
+      "items": [
+        {
+          "en": "Retail fit-out management",
+          "ne": "रिटेल फिट-आउट व्यवस्थापन"
+        },
+        {
+          "en": "Pre-design / pre-construction consulting",
+          "ne": "डिजाइन र निर्माणपूर्व परामर्श"
+        },
+        {
+          "en": "Design consulting",
+          "ne": "डिजाइन परामर्श"
+        },
+        {
+          "en": "Procurement & execution",
+          "ne": "खरिद र कार्यान्वयन"
+        },
+        {
+          "en": "Project monitoring",
+          "ne": "आयोजना अनुगमन"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Retail Capital Markets",
+        "ne": "रिटेल पुँजी बजार"
+      },
+      "items": [
+        {
+          "en": "Single-asset sale for upcoming and operational malls",
+          "ne": "आगामी र सञ्चालित मलको एकल सम्पत्ति बिक्री"
+        },
+        {
+          "en": "Sale of partially leased mall space",
+          "ne": "आंशिक रूपमा भाडामा गएको मल क्षेत्रको बिक्री"
+        },
+        {
+          "en": "Joint-development options with domestic & international mall developers",
+          "ne": "स्वदेशी र अन्तर्राष्ट्रिय मल विकासकर्तासँग संयुक्त विकास विकल्प"
+        }
+      ]
+    }
+  ],
+  "services": [
+    "retail-planning-setups",
+    "global-local-expansion",
+    "large-business-setups"
+  ]
+}

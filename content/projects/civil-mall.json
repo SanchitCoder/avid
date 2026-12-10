@@ -1,0 +1,19 @@
+{
+  "key": "Civil Mall",
+  "order": 10,
+  "name": "Civil Mall",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "Sundhara, Kathmandu",
+    "ne": "सुन्धारा, काठमाडौं"
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

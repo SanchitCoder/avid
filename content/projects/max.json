@@ -1,0 +1,19 @@
+{
+  "key": "Max",
+  "order": 480,
+  "name": "Max",
+  "category": "retail",
+  "group": "fashion",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

@@ -18,7 +18,8 @@ export async function deliver(url: string, token: string | undefined, payload: o
       signal: AbortSignal.timeout(8000),
       cache: "no-store",
     });
-    if (!res.ok) throw new Error(`Webhook responded ${res.status}`);
+    // n8n explains failures in the body, so keep the start of it in the server log.
+    if (!res.ok) throw new Error(`Webhook responded ${res.status}: ${(await res.text()).slice(0, 300)}`);
     return true;
   } catch (error) {
     console.error("Lead webhook failed:", error instanceof Error ? error.message : error);

@@ -1,0 +1,228 @@
+{
+  "key": "Global & Local Expansion",
+  "order": 50,
+  "name": {
+    "en": "Global & Local Expansion",
+    "ne": "विश्वव्यापी र स्थानीय विस्तार"
+  },
+  "line": {
+    "en": "Into Nepal, across Nepal, or out from it.",
+    "ne": "नेपालभित्र, नेपालभरि वा नेपालबाट बाहिर।"
+  },
+  "headline": {
+    "en": "New York to Narayanghat, one roll-out plan.",
+    "ne": "न्यूयोर्कदेखि नारायणघाटसम्म, एउटै विस्तार योजना।"
+  },
+  "intro": {
+    "en": "Entry strategy, site selection, roll-out planning and distribution, backed by a network in New York, Boston, Helsinki, Delhi, Kolkata and ten regions of Nepal.",
+    "ne": "बजार प्रवेश, स्थान छनोट, रोल-आउट योजना र वितरण, न्यूयोर्क, बोस्टन, हेलसिन्की, दिल्ली, कोलकाता र नेपालका दस क्षेत्रको सञ्जालसहित।"
+  },
+  "image": "/uploads/services/global-local-expansion/image.jpg",
+  "imageAlt": {
+    "en": "The Lower Manhattan skyline in New York seen across the water",
+    "ne": "पानीपारिबाट देखिएको न्यूयोर्कको लोअर म्यानह्याटन"
+  },
+  "problemTitle": {
+    "en": "The second city is not a copy of the first.",
+    "ne": "दोस्रो सहर पहिलोको प्रतिलिपि होइन।"
+  },
+  "problemBody": {
+    "en": "What worked in Kathmandu may not work in Birgunj, and what works in Delhi needs rethinking before it reaches Pokhara. Expansion fails in the differences.",
+    "ne": "काठमाडौंमा चलेको कुरा वीरगन्जमा नचल्न सक्छ, र दिल्लीको मोडेल पोखरा पुग्नुअघि फेरि सोच्नुपर्छ। विस्तार यिनै भिन्नतामा चुक्छ।"
+  },
+  "problemPoints": [
+    {
+      "en": "No local read on sites, rents or partners",
+      "ne": "स्थान, भाडा र साझेदारबारे स्थानीय बुझाइ नहुनु"
+    },
+    {
+      "en": "Distribution that thins out beyond the valley",
+      "ne": "उपत्यका बाहिर पातलिने वितरण"
+    },
+    {
+      "en": "International staff arriving without relocation support",
+      "ne": "स्थानान्तरण सहयोगविना आइपुग्ने विदेशी कर्मचारी"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Entry & roll-out",
+        "ne": "प्रवेश र विस्तार"
+      },
+      "items": [
+        {
+          "en": "Entry strategy, expansion & roll-out planning",
+          "ne": "बजार प्रवेश रणनीति, विस्तार र रोल-आउट योजना"
+        },
+        {
+          "en": "Site selection",
+          "ne": "स्थान छनोट"
+        },
+        {
+          "en": "Lease advisory",
+          "ne": "लिज परामर्श"
+        },
+        {
+          "en": "Negotiation strategies",
+          "ne": "वार्ता रणनीति"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Route to market",
+        "ne": "बजारसम्मको बाटो"
+      },
+      "items": [
+        {
+          "en": "Distribution channel setup",
+          "ne": "वितरण च्यानल स्थापना"
+        },
+        {
+          "en": "Logistics management",
+          "ne": "लजिस्टिक्स व्यवस्थापन"
+        },
+        {
+          "en": "Contract negotiations",
+          "ne": "करार वार्ता"
+        },
+        {
+          "en": "Marketing strategy",
+          "ne": "मार्केटिङ रणनीति"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "People & premises",
+        "ne": "मानिस र भवन"
+      },
+      "items": [
+        {
+          "en": "Location analysis",
+          "ne": "स्थान विश्लेषण"
+        },
+        {
+          "en": "Leasing services",
+          "ne": "लिजिङ सेवा"
+        },
+        {
+          "en": "House search & lease management",
+          "ne": "घर खोजी र लिज व्यवस्थापन"
+        },
+        {
+          "en": "Setting-in & utility services",
+          "ne": "बसोबास र उपयोगिता सेवा"
+        },
+        {
+          "en": "Orientation & city-cultural overview",
+          "ne": "सहर र संस्कृति परिचय"
+        }
+      ]
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Choose the market",
+        "ne": "बजार छनोट"
+      },
+      "body": {
+        "en": "Compare cities and regions on demand, access, cost and partner depth.",
+        "ne": "माग, पहुँच, लागत र साझेदारका आधारमा सहर र क्षेत्र तुलना।"
+      }
+    },
+    {
+      "title": {
+        "en": "Plan the roll-out",
+        "ne": "रोल-आउट योजना"
+      },
+      "body": {
+        "en": "Which location opens first, what it must prove, and what follows.",
+        "ne": "कुन स्थान पहिले, त्यसले के प्रमाणित गर्नुपर्ने, अनि के।"
+      }
+    },
+    {
+      "title": {
+        "en": "Put it on the ground",
+        "ne": "धरातलमा उतार्ने"
+      },
+      "body": {
+        "en": "Sites, leases, partners, channels and relocations handled locally.",
+        "ne": "स्थान, लिज, साझेदार, च्यानल र स्थानान्तरण स्थानीय रूपमै।"
+      }
+    },
+    {
+      "title": {
+        "en": "Review each opening",
+        "ne": "हरेक सुरुवातको समीक्षा"
+      },
+      "body": {
+        "en": "The next location is adjusted with what the last one taught.",
+        "ne": "अघिल्लो अनुभवका आधारमा अर्को स्थान समायोजन।"
+      }
+    }
+  ],
+  "sectors": [
+    "retail",
+    "fmcg",
+    "residential"
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Where is your network?",
+        "ne": "तपाईंहरूको सञ्जाल कहाँ-कहाँ छ?"
+      },
+      "a": {
+        "en": "Offices and partners in New York, Boston, Helsinki, Delhi and Kolkata, plus ten regions across Nepal with headquarters in Kathmandu.",
+        "ne": "न्यूयोर्क, बोस्टन, हेलसिन्की, दिल्ली र कोलकातामा कार्यालय तथा साझेदार, र काठमाडौं मुख्यालयसहित नेपालका दस क्षेत्र।"
+      }
+    },
+    {
+      "q": {
+        "en": "We are based outside Nepal. Can you act as our local team?",
+        "ne": "हामी नेपाल बाहिर छौं। के तपाईंहरू स्थानीय टोली बन्न सक्नुहुन्छ?"
+      },
+      "a": {
+        "en": "On-the-ground execution in Nepal is what we are built for: site work, leasing, negotiation, setup and relocation support.",
+        "ne": "नेपालमा धरातलीय कार्यान्वयन नै हाम्रो काम हो: स्थलगत अध्ययन, लिजिङ, वार्ता, स्थापना र स्थानान्तरण सहयोग।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do success-based payments work?",
+        "ne": "सफलतामा आधारित भुक्तानी कसरी काम गर्छ?"
+      },
+      "a": {
+        "en": "Part of our fee is tied to results. What counts as a result, and how it is measured, is worked out for your engagement before the work begins.",
+        "ne": "हाम्रो शुल्कको एक भाग नतिजासँग जोडिएको हुन्छ। नतिजा के मानिने र कसरी मापन गर्ने भन्ने काम सुरु हुनुअघि तपाईंको कामअनुसार तय गरिन्छ।"
+      }
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/uploads/services/global-local-expansion/gallery/0/image.jpg",
+      "caption": {
+        "en": "Helsinki",
+        "ne": "हेलसिन्की"
+      },
+      "alt": {
+        "en": "Helsinki harbour with a ferry and the white cathedral above the waterfront",
+        "ne": "फेरी र सेतो क्याथेड्रल सहितको हेलसिन्की बन्दरगाह"
+      }
+    },
+    {
+      "image": "/uploads/services/global-local-expansion/gallery/1/image.jpg",
+      "caption": {
+        "en": "Delhi",
+        "ne": "दिल्ली"
+      },
+      "alt": {
+        "en": "India Gate in New Delhi in warm evening light",
+        "ne": "साँझको न्यानो प्रकाशमा नयाँ दिल्लीको इन्डिया गेट"
+      }
+    }
+  ]
+}

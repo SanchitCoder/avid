@@ -1,0 +1,17 @@
+{
+  "key": "Perodua",
+  "order": 300,
+  "name": "Perodua",
+  "category": "international",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": []
+}

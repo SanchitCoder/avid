@@ -1,0 +1,17 @@
+{
+  "key": "Cisco",
+  "order": 350,
+  "name": "Cisco",
+  "category": "international",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": []
+}

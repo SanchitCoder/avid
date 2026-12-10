@@ -1,0 +1,19 @@
+{
+  "key": "Chhaya Center",
+  "order": 30,
+  "name": "Chhaya Center",
+  "category": "mall",
+  "group": "none",
+  "location": {
+    "en": "",
+    "ne": ""
+  },
+  "whatWeDid": {
+    "en": "",
+    "ne": ""
+  },
+  "photos": [],
+  "sectors": [
+    "retail"
+  ]
+}

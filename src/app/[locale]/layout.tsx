@@ -3,13 +3,11 @@ import { Mukta, Tiro_Devanagari_Hindi, Ysabeau } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { optional, publicContact, siteConfig, socialLinks, leadWebhook } from "@/config/site";
-import { globalHubs, nepalRegions, tagline } from "@/content/company";
-import { services } from "@/content/services";
-import { sectors } from "@/content/sectors";
+import { chatConfig, optional, publicContact, siteConfig, socialLinks, leadWebhook } from "@/config/site";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { Chat } from "@/components/integrations/Chat";
+import { ChatAssistant } from "@/components/integrations/ChatAssistant";
 import { Consent } from "@/components/integrations/Consent";
 import { Consultation } from "@/components/integrations/Consultation";
 import { LeadPopup } from "@/components/integrations/LeadPopup";
@@ -18,6 +16,7 @@ import { WhatsAppButton } from "@/components/integrations/WhatsAppButton";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { resolveLocale } from "@/lib/params";
 import { serviceOptions } from "@/lib/options";
+import { getChatbot, getNetwork, getPages, getSectors, getServices, getSettings } from "@/lib/content";
 import "../globals.css";
 
 const ysabeau = Ysabeau({ subsets: ["latin"], weight: "400", variable: "--font-ysabeau", display: "swap" });
@@ -25,7 +24,6 @@ const ysabeau = Ysabeau({ subsets: ["latin"], weight: "400", variable: "--font-y
 const mukta = Mukta({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-mukta", display: "swap" });
 const tiro = Tiro_Devanagari_Hindi({ subsets: ["devanagari"], weight: "400", variable: "--font-tiro", display: "swap", preload: false });
 
-export const dynamicParams = false;
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
 export const viewport: Viewport = { themeColor: "#1e293b" };
 
@@ -48,6 +46,11 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const provider = optional(chatProvider)?.toLowerCase();
   const chat = optional(chatId) && (provider === "crisp" || provider === "tidio") ? { provider, id: chatId } as const : null;
 
+  const services = getServices();
+  const sectors = getSectors();
+  const network = getNetwork();
+  const settings = getSettings();
+  const assistant = chatConfig().enabled;
   const org = `${siteConfig.url}/#organization`;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -58,7 +61,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         name: siteConfig.name,
         url: siteConfig.url,
         logo: `${siteConfig.url}/icon.svg`,
-        slogan: tagline.en,
+        slogan: settings.tagline.en,
         ...(socialLinks().length ? { sameAs: socialLinks().map((s) => s.url) } : {}),
       },
       {
@@ -66,12 +69,12 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         "@id": `${siteConfig.url}/#kathmandu`,
         name: siteConfig.name,
         url: `${siteConfig.url}/${locale}`,
-        image: `${siteConfig.url}/images/hero.jpg`,
+        ...(settings.heroImage ? { image: `${siteConfig.url}${settings.heroImage}` } : {}),
         parentOrganization: { "@id": org },
         address: { "@type": "PostalAddress", addressLocality: siteConfig.contact.city, addressCountry: siteConfig.contact.countryCode, ...(contact.streetAddress ? { streetAddress: contact.streetAddress } : {}) },
         ...(contact.phone ? { telephone: contact.phone } : {}),
         ...(contact.email ? { email: contact.email } : {}),
-        areaServed: [...nepalRegions.map((r) => r.name.en), ...globalHubs.map((h) => h.name.en)],
+        areaServed: [...network.regions, ...network.hubs].map((p) => p.name.en),
         knowsAbout: services.map((s) => s.name.en),
       },
     ],
@@ -85,11 +88,13 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           <Header
             services={services.map((s) => ({ href: `/services/${s.slug}`, name: s.name[locale], line: s.line[locale] }))}
             sectors={sectors.map((s) => ({ href: `/sectors/${s.slug}`, name: s.name[locale], line: s.highlights.slice(0, 3).map((h) => h[locale]).join(" · ") }))}
+            pages={getPages().filter((p) => p.showInMenu).map((p) => ({ href: `/${p.slug}`, name: p.title[locale] }))}
           />
           <main id="main" tabIndex={-1}>{children}</main>
           <Footer locale={locale} />
-          {contact.whatsapp && <WhatsAppButton number={contact.whatsapp} message={t("whatsapp.prefill")} label={t("whatsapp.label")} side={chat ? "left" : "right"} />}
-          {chat && <Chat {...chat} />}
+          {contact.whatsapp && <WhatsAppButton number={contact.whatsapp} message={t("whatsapp.prefill")} label={t("whatsapp.label")} side={assistant || chat ? "left" : "right"} />}
+          {/* The AI assistant replaces a third-party chat widget; never two bubbles. */}
+          {assistant ? <ChatAssistant greeting={getChatbot().greeting[locale]} /> : chat && <Chat {...chat} />}
           <LeadPopup canSend={Boolean(leadWebhook().url)} services={serviceOptions(locale)} contact={{ email: contact.email, phone: contact.phone }} />
           {(optional(ga4Id) || optional(hotjarId)) && <Consent gaId={optional(ga4Id)} hotjarId={optional(hotjarId)} />}
           <Consultation contact={{ email: contact.email, phone: contact.phone }} />

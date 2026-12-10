@@ -1,6 +1,6 @@
 # Avid Partners website
 
-Marketing site for Avid Partners, Kathmandu. Next.js 16 (App Router), TypeScript, Tailwind CSS 4, `next-intl` (English and Nepali). Design decisions are in [DESIGN_PLAN.md](DESIGN_PLAN.md).
+Marketing site for Avid Partners, Kathmandu. Next.js 16 (App Router), TypeScript, Tailwind CSS 4, `next-intl` (English and Nepali), Keystatic content editor, Gemini chat assistant. Design decisions are in [DESIGN_PLAN.md](DESIGN_PLAN.md).
 
 ## Setup
 
@@ -16,7 +16,7 @@ npm run dev                  # http://localhost:3000
 |---|---|
 | `npm run build` / `npm start` | Production build and server |
 | `npm run lint` / `npm run typecheck` | ESLint and TypeScript |
-| `npm run check:images` | Every image exists, is credited and has alt text (`-- --online` also checks source links) |
+| `npm run check:images` | Every photo used by the content exists and is described in both languages |
 | `npm run maps` | Regenerate the network map SVGs and point positions |
 
 ## Deploying to Vercel
@@ -27,6 +27,32 @@ npm run dev                  # http://localhost:3000
 
 Pages are statically generated, so **redeploy after changing an environment variable**.
 
+## Editing content (CMS)
+
+Run `npm run dev` and open **http://localhost:3000/keystatic**. Pages, services, sectors, portfolio, testimonials, legal text, photos, social links, map cities, chat knowledge and every heading and button can be added, edited or deleted there, in English and Nepali. Saving writes to `content/` and `public/uploads/`; commit and push to publish.
+
+| To do this | Go to |
+|---|---|
+| Add a new page (and put it in the menu or footer) | Extra pages |
+| Add or remove a service or sector | Services, Sectors |
+| Add a client logo, photos and "What we did" | Portfolio (malls, F&B, brands) |
+| Add a testimonial with a picture or video | Testimonials |
+| Set Instagram, Facebook, LinkedIn, contact details, main photos | Contact, social links & photos |
+| Teach the chat assistant | AI chat assistant |
+| Change any heading, button or label | Headings, buttons & labels |
+
+An empty Nepali box shows the English text.
+
+### Editing on the live site
+
+Without this setup the editor is switched off on a deployed site (it returns 404).
+
+1. Set `NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO=SanchitCoder/avid` in `.env.local`, run `npm run dev` and open `/keystatic`. It walks you through creating a GitHub App and writes the `KEYSTATIC_*` values to your env file.
+2. Add those values to Vercel, and add `https://YOUR-DOMAIN/api/keystatic/github/oauth/callback` as a callback URL in the GitHub App.
+3. Each editor needs a free GitHub account with write access to the repository.
+
+A save then becomes a commit, and Vercel republishes the site, usually within a few minutes.
+
 ## Environment variables
 
 A missing value never produces a fake one. The feature hides or shows a fallback.
@@ -34,36 +60,58 @@ A missing value never produces a fake one. The feature hides or shows a fallback
 | Variable | Used for | When empty |
 |---|---|---|
 | `SITE_URL` | Canonicals, sitemap, hreflang, Open Graph | Vercel's production URL, else `localhost:3000` |
-| `LEAD_WEBHOOK_URL` | The one webhook that receives **every** form | Forms say the message was **not sent**; the pop-up offers the consultation form |
+| `LEAD_WEBHOOK_URL` | The one webhook that receives every form and chat summary | Forms say the message was **not sent** |
 | `LEAD_WEBHOOK_TOKEN` | Sent as `Authorization: Bearer …` | No header |
-| `CONTACT_EMAIL`, `CONTACT_PHONE` | Footer, contact page, form fallback, JSON-LD | "To be confirmed" |
-| `WHATSAPP_NUMBER` | Floating button and contact link (include country code) | No button |
-| `OFFICE_STREET_ADDRESS`, `OFFICE_HOURS` | Contact page, JSON-LD | "Kathmandu, Nepal" and "To be confirmed" |
-| `BOOKING_URL` | Cal.com or Calendly inline embed, under the two franchise options on Contact | No calendar |
-| `MAP_EMBED_URL` | Google Maps "Embed a map" `src` | Static map of Nepal and a Google Maps link to Kathmandu |
-| `VIDEO_URL` | YouTube or Vimeo, click to load | Poster reading "Video to follow" |
-| `CHAT_PROVIDER` (`crisp` / `tidio`), `CHAT_ID` | Live chat, loaded after interaction or idle | No chat |
+| `GEMINI_API_KEY` | AI chat assistant | No chat button |
+| `CHAT_MODEL` | `gemini-3.5-flash-lite` (default) or another Gemini model such as `gemini-3.8-flash` | Default |
+| `CHAT_DAILY_LIMIT` | Site-wide cap on chat replies per day | 500 |
+| `NEXT_PUBLIC_KEYSTATIC_GITHUB_REPO`, `KEYSTATIC_*` | Editing on the live site | Editor works locally only |
+| `BOOKING_URL` | Optional Cal.com or Calendly calendar on Contact | No calendar |
+| `MAP_EMBED_URL` | Google Maps "Embed a map" `src` | Static map of Nepal |
 | `GA4_ID`, `HOTJAR_ID` | Analytics, only after consent | No analytics, no cookie banner |
-| `SOCIAL_LINKEDIN_URL`, `SOCIAL_FACEBOOK_URL`, `SOCIAL_INSTAGRAM_URL`, `SOCIAL_YOUTUBE_URL` | Footer links, JSON-LD `sameAs` | Link omitted |
+| `CHAT_PROVIDER`, `CHAT_ID` | Crisp or Tidio live chat, only if the AI assistant is off | No chat |
 | `SOCIAL_FEED_EMBED_URL` | Footer feed slot | Hidden |
 
-All of them are read in one place: [src/config/site.ts](src/config/site.ts).
+`CONTACT_EMAIL`, `CONTACT_PHONE`, `WHATSAPP_NUMBER`, `OFFICE_STREET_ADDRESS`, `OFFICE_HOURS`, `VIDEO_URL` and `SOCIAL_*_URL` are optional fallbacks: values typed in the editor win. Integration settings are read in [src/config/site.ts](src/config/site.ts).
+
+## AI chat assistant
+
+Google Gemini answers in English or Nepali from the site's content plus the notes in the editor. Three minutes after the last message, or when the visitor leaves, a summary and transcript go to the webhook with `source: "chat"`. Visitors are told this in the chat window. Requests are sent with `store: false`.
+
+**Set up:** create a key at https://aistudio.google.com/apikey and set `GEMINI_API_KEY`.
+
+**Billing is required for the live site.** Google's [terms](https://ai.google.dev/gemini-api/terms) allow only paid use when an app is offered to people in the EEA, Switzerland or the UK, and on the free tier Google may use prompts and replies to improve its products. Paid use means the key's Google Cloud project has an active billing account. The free tier is fine for testing on your computer.
+
+**Cost (estimate, not measured):** about US$0.02 to 0.03 per conversation on the default model. Limits: 20 messages per visitor per 10 minutes and `CHAT_DAILY_LIMIT` per day. The counters are per server instance, so also set a budget alert in Google Cloud.
+
+## Email and WhatsApp alerts
+
+The website sends everything to the n8n webhook; n8n sends the email and WhatsApp message. An importable workflow is in `n8n/avid-lead-notifications.json` (kept out of git because it holds personal contact details).
+
+1. In n8n, deactivate the old workflow that uses this webhook address, then import the file.
+2. **Email:** on "Email the team", add SMTP credentials (a Gmail app password works) and the sender address.
+3. **WhatsApp:** create a WhatsApp Business Platform app in Meta, add a sender number, and get a *utility* template named `new_website_lead` (language `en`) approved with this body:
+   `New {{1}} from {{2}} ({{3}}). {{4}}`
+   Add the credentials and sender ID on "WhatsApp alert", then enable that step.
+4. Activate the workflow and submit the website form once.
 
 ## Leads, CRM and automation
 
-All forms send to **one webhook**, `LEAD_WEBHOOK_URL`. Use `source` to tell them apart: `consultation`, `contact`, `cta-band` or `popup`. It is set in `.env.local`, which is not committed: **add the same variable in Vercel, then deploy.** Running the site locally with that file present sends real submissions to the webhook.
+All forms send to **one webhook**, `LEAD_WEBHOOK_URL`. Use `source` to tell them apart: `consultation`, `contact`, `cta-band`, `popup` or `chat`. It is set in `.env.local`, which is not committed: **add the same variable in Vercel, then deploy.** Running the site locally with that file present sends real submissions to the webhook.
 
-The three general forms (contact page, amber call-to-action band, pop-up) post to a server action that validates with zod, drops honeypot hits, rate-limits (5 per 10 minutes per IP) and forwards this JSON:
+The forms post to a server action that validates with zod, drops honeypot hits, rate-limits (5 per 10 minutes per IP) and forwards this JSON:
 
 ```json
 {
-  "source": "contact | cta-band | popup",
+  "source": "consultation | contact | cta-band | popup",
   "locale": "en | ne",
   "page": "/contact",
   "submittedAt": "ISO 8601",
   "lead": { "name": "", "email": "", "phone": "", "company": "", "role": "", "country": "", "service": "", "budget": "", "message": "" }
 }
 ```
+
+"Book a consultation" sends `name`, `email`, `mobile`, `telephone` (optional), `country` and `message`.
 
 `company`, `role`, `country` and `budget` are sent by the contact form only. Any non-2xx reply (or no reply within 8 s) shows the visitor an error and keeps what they typed.
 
@@ -75,77 +123,23 @@ The three general forms (contact page, amber call-to-action band, pop-up) post t
 
 The rate limiter is held in memory, so each serverless instance counts separately. For stronger protection add Vercel's firewall rules or a shared store.
 
-## Book a consultation (franchise form)
-
-Every "Book a consultation" button opens one form with two routes, **Buy a franchise** and **Develop your own franchise**. It posts to the same webhook with this JSON:
-
-```json
-{
-  "source": "consultation",
-  "franchiseType": "buy | develop",
-  "franchiseTypeLabel": "Buy a franchise",
-  "service": "service name, if opened from a service page",
-  "locale": "en | ne",
-  "page": "/contact",
-  "submittedAt": "ISO 8601",
-  "lead": { "name": "", "phone": "", "email": "", "city": "", "sector": "", "timeline": "", "contactMethod": "", "preferredDate": "YYYY-MM-DD", "preferredTime": "", "message": "" }
-}
-```
-
-| Route | Extra fields in `lead` |
-|---|---|
-| `buy` | `targetLocation`, `brand`, `budget`, `space` |
-| `develop` | `businessName`, `outlets`, `yearsOperating`, `businessLink`, `targetMarkets` |
-
-Dropdown answers arrive as English text in both languages. Optional fields arrive as empty strings. In an n8n expression the body is under `body`, for example `{{ $json.body.lead.name }}`. The visitor sees success only when the workflow answers with a 2xx status, so keep it active.
-
-Options and field choices: [src/content/consultation.ts](src/content/consultation.ts). Validation: [src/lib/consultation-schema.ts](src/lib/consultation-schema.ts).
-
 ## Analytics
 
 GA4 and Hotjar load only after "Accept". Events: `cta_click`, `consultation_open`, `form_submit`, `booking_open`, `booking_scheduled`, `whatsapp_click`, `chat_open`, `search_open`. Add `data-track="cta_click" data-label="…"` to any new button. Reporting lives in GA4.
 
 `booking_scheduled` relies on messages posted by the booking tool. Verify it with the real Calendly or Cal.com account; `booking_open` is recorded when the calendar is opened in a new tab.
 
-## Editing content
-
-Copy lives in typed files, separate from layout. `l("English", "नेपाली")` holds both languages together.
-
-| File | Contents |
-|---|---|
-| [src/content/messages/en.ts](src/content/messages/en.ts), [ne.ts](src/content/messages/ne.ts) | Interface text, section headings |
-| [src/content/services.ts](src/content/services.ts) | Six service pages and FAQs |
-| [src/content/sectors.ts](src/content/sectors.ts) | Six sectors and every capability |
-| [src/content/portfolio.ts](src/content/portfolio.ts) | Malls, clients, retail brands, case-study fields |
-| [src/content/company.ts](src/content/company.ts) | Tagline, USPs, process, vision, mission, values, network, budget bands |
-| [src/content/legal.ts](src/content/legal.ts) | Privacy, Terms, Cookies |
-| [src/content/images.ts](src/content/images.ts) | Alt text |
-| [src/content/team.ts](src/content/team.ts) | Team (empty until real people are supplied) |
-
-- **Case study:** fill `challenge`, `approach` and `outcome` for a project in `portfolio.ts`. A "Case study" disclosure then appears on its Work entry.
-- **Team:** add people to `team.ts`, photos to `public/team/`, then set `flags.showTeam = true` in `site.ts`.
-- **Photos:** replace the file in `public/images/`, update its width, height and blur placeholder in `image-manifest.ts`, its alt text in `images.ts` and its row in `CREDITS.md`.
-
-## Real client logos
-
-Put a transparent SVG, PNG or WebP in `public/clients/`, named by slug (`civil-mall.svg`, `himalayan-java.png`, `h-and-m.svg`), and rebuild. It replaces the typographic wordmark everywhere, greyscale with colour on hover. Only add logos Avid has permission to show.
-
 ## Checklist: what the client still needs to supply or approve
 
 Contact and integrations
-- [ ] Contact email and phone
-- [ ] Office street address
-- [ ] Office hours
-- [ ] WhatsApp number
-- [ ] Booking link (Cal.com or Calendly), optional
-- [ ] Approval of the franchise form options and wording
-- [ ] Google Maps embed URL
-- [ ] `LEAD_WEBHOOK_URL` added in Vercel, one test submission checked in n8n, and which CRM the workflow feeds
-- [ ] Live chat provider and ID
-- [ ] GA4 and Hotjar IDs
-- [ ] Social profile URLs and, if wanted, a feed embed
-- [ ] Production domain (`SITE_URL`)
-- [ ] Video
+- [ ] Instagram, Facebook and LinkedIn links (the icons appear once added)
+- [ ] Public contact email, phone, office address and hours
+- [ ] WhatsApp number for the website button, if wanted
+- [ ] n8n workflow imported, SMTP and WhatsApp set up, one test received
+- [ ] `GEMINI_API_KEY` with billing enabled, and a budget alert in Google Cloud
+- [ ] `LEAD_WEBHOOK_URL` in Vercel
+- [ ] Live-site editing (GitHub App)
+- [ ] Production domain (`SITE_URL`), GA4, Hotjar, map embed, video
 
 Content and approvals
 - [ ] **Tagline approval** ("Planned with rigour. Opened with you.")
@@ -157,8 +151,9 @@ Content and approvals
 - [ ] Budget bands on the contact form
 - [ ] Case studies: challenge, approach, outcome
 - [ ] Team names, roles and photos
-- [ ] Client logo files, with permission
-- [ ] Project photography (portfolio entries deliberately carry no stock photos)
+- [ ] Client logos, photos and "What we did" for each portfolio entry
+- [ ] Real testimonials with permission
+- [ ] A review of the chat assistant's real answers in English and Nepali
 
 Brand, language and legal
 - [ ] Original vector logo. The triangles were measured from the supplied raster and the wordmark was outlined from macOS Optima, which matches it closely. The raster's near-black lettering is rendered in brand slate.
@@ -169,4 +164,5 @@ Brand, language and legal
 ## Known limits
 
 - Open Graph cards use English on both locales: the image renderer cannot shape Devanagari.
-- Integrations were tested against local stand-ins. Test each once with the real accounts.
+- Integrations, including the chat assistant, were tested against local stand-ins. No real model reply has been reviewed yet.
+- The editor saves uploads into the repository, so keep videos small or use YouTube or Vimeo links.

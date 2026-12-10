@@ -1,0 +1,215 @@
+{
+  "key": "Management Consulting",
+  "order": 10,
+  "name": {
+    "en": "Management Consulting",
+    "ne": "व्यवस्थापन परामर्श"
+  },
+  "line": {
+    "en": "Fix what slows the business, then stay while the fix takes hold.",
+    "ne": "व्यवसाय रोक्ने कुरा सुधार्नुहोस्, र सुधार बस्दासम्म हामी साथ रहन्छौं।"
+  },
+  "headline": {
+    "en": "Management advice that survives contact with Monday morning.",
+    "ne": "आइतबार बिहानको वास्तविकतामा पनि टिक्ने व्यवस्थापन सल्लाह।"
+  },
+  "intro": {
+    "en": "Process, people, marketing and change, worked on inside your business with the people who have to run it.",
+    "ne": "प्रक्रिया, मानिस, मार्केटिङ र परिवर्तन: व्यवसाय चलाउने मानिससँगै, तपाईंकै संस्थाभित्र।"
+  },
+  "image": "/uploads/services/management-consulting/image.jpg",
+  "imageAlt": {
+    "en": "A team working through a plan together around a meeting table in a city office",
+    "ne": "सहरको कार्यालयमा बैठक टेबल वरिपरि योजनामा सँगै काम गर्दै टोली"
+  },
+  "problemTitle": {
+    "en": "The report is on the shelf. The problem is still on the floor.",
+    "ne": "रिपोर्ट दराजमा छ। समस्या जहाँको तहीँ।"
+  },
+  "problemBody": {
+    "en": "Many owners have paid for advice that never reached the shop floor, the front desk or the warehouse. The gap is rarely the analysis. It is who carries it out.",
+    "ne": "धेरै सञ्चालकले पसल, रिसेप्सन वा गोदामसम्म कहिल्यै नपुग्ने सल्लाहमा खर्च गरेका छन्। कमी प्रायः विश्लेषणमा होइन, लागू कसले गर्ने भन्नेमा हुन्छ।"
+  },
+  "problemPoints": [
+    {
+      "en": "Processes that depend on one or two people",
+      "ne": "एक-दुई जनामा निर्भर प्रक्रिया"
+    },
+    {
+      "en": "Growth that has outrun the organisation chart",
+      "ne": "संगठन संरचनाभन्दा अगाडि पुगेको वृद्धि"
+    },
+    {
+      "en": "Change that stalls after the first meeting",
+      "ne": "पहिलो बैठकपछि अड्किने परिवर्तन"
+    }
+  ],
+  "groups": [
+    {
+      "title": {
+        "en": "Business performance",
+        "ne": "व्यावसायिक कार्यसम्पादन"
+      },
+      "items": [
+        {
+          "en": "Market analysis",
+          "ne": "बजार विश्लेषण"
+        },
+        {
+          "en": "Process improvement",
+          "ne": "प्रक्रिया सुधार"
+        },
+        {
+          "en": "Revenue management",
+          "ne": "आम्दानी व्यवस्थापन"
+        },
+        {
+          "en": "Budget review",
+          "ne": "बजेट समीक्षा"
+        },
+        {
+          "en": "ROI analysis",
+          "ne": "लगानी प्रतिफल (ROI) विश्लेषण"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "People & change",
+        "ne": "मानिस र परिवर्तन"
+      },
+      "items": [
+        {
+          "en": "Change management",
+          "ne": "परिवर्तन व्यवस्थापन"
+        },
+        {
+          "en": "HR advisory",
+          "ne": "मानव संसाधन परामर्श"
+        },
+        {
+          "en": "Training",
+          "ne": "तालिम"
+        },
+        {
+          "en": "Quality consulting",
+          "ne": "गुणस्तर परामर्श"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Customers & market",
+        "ne": "ग्राहक र बजार"
+      },
+      "items": [
+        {
+          "en": "Marketing strategy",
+          "ne": "मार्केटिङ रणनीति"
+        },
+        {
+          "en": "Customer satisfaction programs",
+          "ne": "ग्राहक सन्तुष्टि कार्यक्रम"
+        },
+        {
+          "en": "New product development",
+          "ne": "नयाँ उत्पादन विकास"
+        },
+        {
+          "en": "Repositioning strategies",
+          "ne": "पुनर्स्थापन रणनीति"
+        }
+      ]
+    }
+  ],
+  "how": [
+    {
+      "title": {
+        "en": "Sit in the business",
+        "ne": "व्यवसायभित्र बस्ने"
+      },
+      "body": {
+        "en": "Interviews, site walks and your own numbers, before any recommendation.",
+        "ne": "कुनै सुझावअघि अन्तर्वार्ता, स्थलगत अवलोकन र तपाईंकै तथ्याङ्क।"
+      }
+    },
+    {
+      "title": {
+        "en": "Agree the few things that matter",
+        "ne": "महत्वपूर्ण थोरै कुरामा सहमति"
+      },
+      "body": {
+        "en": "A short, ranked list with an owner for each item, and the measures we will be judged on.",
+        "ne": "प्रत्येक कामको जिम्मेवार व्यक्ति र मूल्याङ्कनका सूचकसहितको छोटो प्राथमिकता सूची।"
+      }
+    },
+    {
+      "title": {
+        "en": "Run it alongside your team",
+        "ne": "टोलीसँगै लागू गर्ने"
+      },
+      "body": {
+        "en": "New processes are introduced, trained and adjusted while we are still there.",
+        "ne": "हामी साथ हुँदै नयाँ प्रक्रिया लागू, तालिम र समायोजन।"
+      }
+    },
+    {
+      "title": {
+        "en": "Measure and hand over",
+        "ne": "मापन र हस्तान्तरण"
+      },
+      "body": {
+        "en": "Results are checked against the agreed measures and your team keeps the controls.",
+        "ne": "सहमत सूचकसँग नतिजा जाँचिन्छ र नियन्त्रण तपाईंको टोलीमा रहन्छ।"
+      }
+    }
+  ],
+  "sectors": [
+    "fmcg",
+    "healthcare",
+    "publication"
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do you only write reports?",
+        "ne": "के तपाईंहरू रिपोर्ट मात्र लेख्नुहुन्छ?"
+      },
+      "a": {
+        "en": "No. Implementation is the point. A plan is one deliverable inside an engagement that continues into execution and measurement.",
+        "ne": "होइन। मूल कुरा कार्यान्वयन हो। योजना कामको एउटा भाग मात्र हो; काम कार्यान्वयन र मापनसम्म जान्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do you use a standard framework?",
+        "ne": "के तपाईंहरू तयारी ढाँचा प्रयोग गर्नुहुन्छ?"
+      },
+      "a": {
+        "en": "There are no off-the-shelf frameworks. Every engagement is built around the client.",
+        "ne": "तयारी ढाँचा हुँदैन। हरेक काम ग्राहकअनुसार तयार हुन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do success-based payments work?",
+        "ne": "सफलतामा आधारित भुक्तानी कसरी काम गर्छ?"
+      },
+      "a": {
+        "en": "Part of our fee is tied to results. What counts as a result, and how it is measured, is worked out for your engagement before the work begins.",
+        "ne": "हाम्रो शुल्कको एक भाग नतिजासँग जोडिएको हुन्छ। नतिजा के मानिने र कसरी मापन गर्ने भन्ने काम सुरु हुनुअघि तपाईंको कामअनुसार तय गरिन्छ।"
+      }
+    },
+    {
+      "q": {
+        "en": "We are a small business. Is this for us?",
+        "ne": "हामी सानो व्यवसाय हौँ। के यो हाम्रा लागि हो?"
+      },
+      "a": {
+        "en": "Yes. Our clients range from the owner of a single retail store to mall developers and large conglomerates. The programme is scoped to your business and your budget.",
+        "ne": "हो। एउटा खुद्रा पसलका धनीदेखि मल विकासकर्ता र ठूला व्यावसायिक समूहसम्म हाम्रा ग्राहक हुन्। कार्यक्रम तपाईंको व्यवसाय र बजेटअनुसार तय हुन्छ।"
+      }
+    }
+  ],
+  "gallery": []
+}
