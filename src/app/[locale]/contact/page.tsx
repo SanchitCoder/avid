@@ -29,7 +29,7 @@ export default async function Contact({ params }: Props) {
   const settings = getSettings();
   const pending = <span className="text-slate-300">{t("contact.pending")}</span>;
   const rows: [string, React.ReactNode][] = [
-    [t("contact.address"), <>{c.streetAddress ? <>{c.streetAddress}<br /></> : null}{t("hero.place")}{!c.streetAddress && <><br />{pending}</>}</>],
+    [t("contact.address"), c.streetAddress ?? <>{t("hero.place")}<br />{pending}</>],
     [t("contact.email"), c.email ? <a className="underline" href={`mailto:${c.email}`}>{c.email}</a> : pending],
     [t("contact.phone"), c.phone ? <a className="underline" href={`tel:${c.phone.replace(/\s/g, "")}`}>{c.phone}</a> : pending],
     [t("contact.whatsapp"), c.whatsapp ? <a className="underline" data-track="whatsapp_click" data-label="contact" target="_blank" rel="noopener noreferrer" href={`https://wa.me/${c.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(t("whatsapp.prefill"))}`}>{t("whatsapp.label")}</a> : pending],
@@ -74,7 +74,7 @@ export default async function Contact({ params }: Props) {
       <section id="office" aria-labelledby="office-title" className="section bg-paper">
         <div className="wrap">
           <SectionHead index={3} locale={locale} kicker={t("contact.kicker")} title={t("contact.officeTitle")} id="office-title" />
-          <div className="mt-10 lg:ml-[25%]"><OfficeMap locale={locale} url={optional(siteConfig.integrations.mapEmbedUrl)} /></div>
+          <div className="mt-10 lg:ml-[25%]"><OfficeMap locale={locale} url={optional(siteConfig.integrations.mapEmbedUrl)} address={c.streetAddress} /></div>
         </div>
       </section>
     </>

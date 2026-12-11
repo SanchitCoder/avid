@@ -659,20 +659,20 @@
       "ne": "सिधै सम्पर्क"
     },
     "officeTitle": {
-      "en": "Kathmandu office",
-      "ne": "काठमाडौं कार्यालय"
+      "en": "Our office",
+      "ne": "हाम्रो कार्यालय"
     },
     "mapFrame": {
-      "en": "Map showing the Avid Partners office in Kathmandu",
-      "ne": "काठमाडौंस्थित एभिड पार्टनर्स कार्यालय देखाउने नक्सा"
+      "en": "Map showing the Avid Partners office",
+      "ne": "एभिड पार्टनर्सको कार्यालय देखाउने नक्सा"
     },
     "mapPending": {
       "en": "Exact office address to be confirmed.",
       "ne": "कार्यालयको ठ्याक्कै ठेगाना पुष्टि हुन बाँकी।"
     },
     "mapLink": {
-      "en": "Open Kathmandu in Google Maps",
-      "ne": "Google Maps मा काठमाडौं खोल्नुहोस्"
+      "en": "Open in Google Maps",
+      "ne": "Google Maps मा खोल्नुहोस्"
     },
     "email": {
       "en": "Email",

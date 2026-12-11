@@ -39,7 +39,7 @@ Why clients choose Avid: ${[company.usps.tailor, company.usps.success, company.u
 How an engagement runs: ${company.process.map((p) => `${p.title.en} (${p.body.en})`).join(" ")}
 Regions in Nepal: ${network.regions.map((r) => r.name.en).join(", ")}.
 Cities abroad (offices and partners): ${network.hubs.map((h) => h.name.en).join(", ")}.
-Contact: Kathmandu, Nepal.${contact.email ? ` Email ${contact.email}.` : ""}${contact.phone ? ` Phone ${contact.phone}.` : ""}${contact.officeHours ? ` Office hours ${contact.officeHours}.` : ""}
+Office: ${contact.streetAddress ?? "Kathmandu, Nepal"}.${contact.email ? ` Email ${contact.email}.` : ""}${contact.phone ? ` Phone ${contact.phone}.` : ""}${contact.whatsapp ? ` WhatsApp ${contact.whatsapp}.` : ""}${contact.officeHours ? ` Office hours ${contact.officeHours}.` : ""}
 </company>
 
 <services>

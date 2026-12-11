@@ -56,7 +56,7 @@ export async function Footer({ locale }: { locale: Locale }) {
             <div>
               <h2 className={head}>{mark}{t("footer.contact")}</h2>
               <address className="not-italic">
-                <p className="text-slate-600">{contact.streetAddress && <>{contact.streetAddress}<br /></>}{t("hero.place")}</p>
+                <p className="text-slate-600">{contact.streetAddress ?? t("hero.place")}</p>
                 {contact.email && <a className={link} href={`mailto:${contact.email}`}>{contact.email}</a>}
                 {contact.phone && <a className={`${link} block`} href={`tel:${contact.phone.replace(/\s/g, "")}`}>{contact.phone}</a>}
               </address>

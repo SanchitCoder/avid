@@ -7,6 +7,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Stops `next dev` writing agent-instruction files into the repository.
   agentRules: false,
+  // The content editor moves from localhost to 127.0.0.1 when signing in with GitHub.
+  allowedDevOrigins: ["127.0.0.1"],
   // Pages and server actions read content/ from disk, so ship it with them.
   outputFileTracingIncludes: { "/*": ["./content/**/*"] },
   images: {

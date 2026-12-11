@@ -71,7 +71,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         url: `${siteConfig.url}/${locale}`,
         ...(settings.heroImage ? { image: `${siteConfig.url}${settings.heroImage}` } : {}),
         parentOrganization: { "@id": org },
-        address: { "@type": "PostalAddress", addressLocality: siteConfig.contact.city, addressCountry: siteConfig.contact.countryCode, ...(contact.streetAddress ? { streetAddress: contact.streetAddress } : {}) },
+        // The full office address names its own city (Lalitpur), so no other is asserted beside it.
+        address: { "@type": "PostalAddress", addressCountry: siteConfig.contact.countryCode, ...(contact.streetAddress ? { streetAddress: contact.streetAddress } : { addressLocality: siteConfig.contact.city }) },
         ...(contact.phone ? { telephone: contact.phone } : {}),
         ...(contact.email ? { email: contact.email } : {}),
         areaServed: [...network.regions, ...network.hubs].map((p) => p.name.en),
