@@ -121,10 +121,15 @@ export function ChatAssistant({ greeting }: { greeting: string }) {
   };
 
   if (!open) {
+    // A round chat bubble, as chat assistants usually look.
     return (
-      <button ref={toggle} type="button" onClick={show} aria-haspopup="dialog" className="on-dark fixed bottom-4 right-4 z-30 flex min-h-14 cursor-pointer items-center gap-3 border-2 border-amber px-5 font-semibold shadow-lg">
-        <span aria-hidden="true" className="tri" />
-        {t("open")}
+      <button ref={toggle} type="button" onClick={show} aria-haspopup="dialog" aria-label={t("open")} title={t("open")} className="fixed bottom-4 right-4 z-30 grid size-14 cursor-pointer place-items-center rounded-full bg-amber text-slate shadow-lg ring-2 ring-white transition-transform hover:scale-105">
+        <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">
+          <path d="M4 3.5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-5.5 4v-4H4a2 2 0 0 1-2-2v-10a2 2 0 0 1 2-2Z" fill="currentColor" />
+          <circle cx="7.5" cy="10.5" r="1.4" fill="#ffffff" />
+          <circle cx="12" cy="10.5" r="1.4" fill="#ffffff" />
+          <circle cx="16.5" cy="10.5" r="1.4" fill="#ffffff" />
+        </svg>
       </button>
     );
   }
